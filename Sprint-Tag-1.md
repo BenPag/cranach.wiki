@@ -171,7 +171,7 @@ Als Zwischenbilanz werden im Folgenden alle bisher erarbeiteten Artefakte priori
 
 ![Zwischenstand](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_131948.jpg)
 
-# Routenplan
+# Routenplan (Map)
 
 Angefangen mit dem ersten Akteur **"Laie"** wird zunächst das Ziel formuliert. Dieses lautet **"Nutzer erhält die Informationen, die ihn/sie interessieren"** und orientiert sich damit stark am _Long Time Goal_.
 
@@ -192,7 +192,7 @@ Im Anschluss werden die HMWs dem Bereich **Use** zugewiesen. Dieser Bereich ist 
 
 ![Relevanter Bereich Routenplan](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_1420511.jpg)
 
-# Blitzdemos
+# Blitzdemos (Lightning Demos)
 
 ![Big Ideas](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_163952.jpg)
 
