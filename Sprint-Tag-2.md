@@ -1,4 +1,4 @@
-# Morning Desision
+# Morning Decision
 
 ## Heat Map Vote
 
@@ -16,11 +16,84 @@ Außerdem wurden die Konzepte mit ihren vier hauptsächlichen Aussagen vermerkt.
 
 ### Tetris Cranach
 
+![Konzept Tetris Cranach](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_104757%20(1).jpg)
+
+#### Hauptaussagen
+
+* Menge der Werke durch farbliche Unterscheidungen ersichtlich.
+* Filter werden für jede Kategorie separat dauerhaft angezeigt.
+* Pop-Up Filtermöglichkeit inklusive Auswahl der Zeitspanne.
+* Parallele Anzeige von zwei Kategorien.
+
+#### Fragen
+
+* Wie können alle Kategorien gleichzeitig angezeigt werden?
+* Werden immer nur zwei Typen parallel angezeigt?
+* Wird eine Kategorie oben und eine unten angezeigt?
+* Wird die Zeitspanne über Filter definiert?
+* Wie erfolgt der Zugriff auf Detailinformationen?
+
 ### Bars & Stripes
+
+![Konzept Bars & Stripes](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_104824.jpg)
+
+#### Hauptaussagen
+
+* Kombination aus vertikalen und horizontalen Leisten.
+* Spanne für Jahreszahlen auswählbar.
+* Für jede Kategorie gibt es eine eigene Liste mit Kurzinformationen.
+* Es gibt eine Zwischenebene mit eigenen angereicherten Daten.
+
+#### Fragen
+
+* Wie findet die Auswahl statt?
+* Existieren drei Ansichten (Zeitstrahl, Semi-Detailansicht, richtige Detailansicht)?
+* Was bedeutet "Semi-Detailansicht"?
+* Werden alle Ereignisse einer Person angezeigt?
+* Was ist der Zusammenhang zwischen der vertikalen Leiste und den einzelnen Werken?
+* Was passiert, wenn sich zwei Bilder im Zeitraum überschreiten?
+* Wird es zu voll, wenn die Bilder unter dem Zeitstrahl angezeigt werden?
+* Was genau wird ausgewählt (Jahreszahlen, Werke, etc.)?
 
 ### Monte Carlo
 
+![Konzept Monte Carlo](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_113452.jpg)
+
+#### Hauptaussagen
+
+* Relevante Events/Bilder werden unterhalb der Zeitleiste angezeigt.
+* Die Detailansicht beinhaltet interne Filter.
+* Direkt über die Kurzinformationen kann der Zugriff auf geographische und detaillierte Informationen erfolgen.
+* Die Werke werden als Elemente gestackt dargestellt.
+
+#### Fragen
+
+* Gibt es Filter in der Detailansicht?
+* Was passiert, wenn es mehrere wichtige Ereignisse in einer Spalte gibt?
+* Wie können bei dem Pop Up die Bilder sichtbar sein?
+* Wie werden Bilder zu einem Vergleich hinzugefügt?
+* Wo ist die Legende zu den einzelnen Farben einsehbar?
+* Wird es zu voll, wenn die Bilder unter dem Zeitstrahl angezeigt werden?
+* Wie werden parallele Ereignisse unter dem Zeitstrahl angezeigt?
+
 ### Nobody Perfect
+
+![Konzept Nobody Perfect](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_113504.jpg)
+
+#### Hauptaussagen
+
+* Exploratives Vorgehen beim Zeitstrahl.
+* Es gibt einen Schieberegler für den dargestellten Zeitraum.
+* Die Bildinformationen haben zusätzlich zwei ausklappbare Bereiche.
+* Die Bilder werden groß innerhalb einer eigenen Leiste angezeigt.
+
+#### Fragen
+
+* Was passiert, wenn es viele Bilder im gleichen Jahr gibt?
+* Wie können über 2000 Bilder dargestellt werden?
+* Wie werden mehrere Bilder gleichzeitig dargestellt?
+* Ist der Schieber bei sehr großen Zeitspannen umständlich?
+* Wofür ist eine freie Anordnung der weiteren Informationen notwendig?
 
 ## Straw Poll Vote
 
@@ -30,6 +103,28 @@ Bevor der Entscheider seine Wahl traf, hatte jedoch jedes Gruppenmitglied die Ch
 
 # User Test Flow
 
+Für die User Test Flows wurden erst sechs **Action Steps** von jedem Gruppenmitglied notiert, die beschreiben sollten, welche Schritte ein Nutzer durchläuft, um vom Einstiegspunkt zum Ziel zu gelangen.
 
+Der Einstiegspunkt wurde einheitlich gewählt (_Zeitstrahl_) und auch an anderen Stellen gab es Überschneidungen.
+
+![User Test Flow](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_1242521.jpg)
+
+Besonders auffällig war die unterschiedliche Herangehensweise in Bezug auf den Anwendungskontext.
+Der erste und zweite User Test Flow ähneln sich stark, da beide den Bildvergleich mit einbeziehen, außerdem haben alle User Test Flows außer dem zweiten das gleiche Ziel (_Detailansicht_).
+Der dritte User Test Flow bezieht sich auf Nutzer, die die Anwendung zum ersten Mal besuchen und sich erst zurechtfinden müssen.
+Der vierte User Test Flow ist wiederum sehr allgemein und generalisiert gehalten und zielt auf erfahrene User ab, die wissen, wie sie an ihr Ziel gelangen.
+
+Im Allgemeinen werden jedoch ähnliche Action Steps durchgeführt.
+Um einen User Test Flow bestimmen zu können, konnte sich jedes Gruppenmitglied für einen Ablauf entscheiden, während der Entscheider wieder zwei Stimmen hatte. Die zweite Stimme sollte einen einzelnen Action Step aus einem beliebigen User Test Flow hervorheben. Die Wahl fiel einstimmig auf den dritten User Test Flow, da dieser am besten die Interaktion neuer Nutzer mit der Anwendung beschreibt. Auch die zweite Stimme des Entscheiders wurde aus diesem Grund und aufgrund der bereits vorhandenen Redundanzen nicht genutzt.
 
 # Storyboard
+
+Die einzelnen Action Steps des gewählten User Test Flows wurden zunächst auf dem Whiteboard als Platzhalter für das achtschrittige Storyboard angeheftet.
+
+Im weiteren Vorgehen wurde erst der erste Action Step mit Inhalten für Screens gefüllt. Danach folgte der letzte Schritt, also das Ziel. Die weiteren vier Action Steps wurden relativ ähnlich umgesetzt, zwei neue Screens wurden mit Inhalten gefüllt, indem Hover-Funktionalitäten sowie das Ausklappen des Galerie-Features aus dem **Straw Poll Vote** dargestellt wurden.
+
+![Storyboard](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_1815481.jpg)
+
+Bei den Entscheidungen für die Inhalte gab es wenig Differenzen, da diese vor allem aus dem gewählten Konzept übernommen werden konnten. Einzig bei ästhetischen Entscheidungen in Kombination mit Verständlichkeit und Kontinuität für den Nutzer gab es Diskussionsbedarf.
+
+Der Storyboard Entwurf auf dem Whiteboard wurden zur besseren Veranschaulichung sowie für weitere Iterationen zusätzlich auf Plakate übertragen. Hier spielte die farbliche Einheitlichkeit eine größere Rolle.
