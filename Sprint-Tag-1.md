@@ -171,7 +171,7 @@ Als Zwischenbilanz werden im Folgenden alle bisher erarbeiteten Artefakte priori
 
 ![Zwischenstand](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_131948.jpg)
 
-# Routenplan (Map)
+# Map
 
 Angefangen mit dem ersten Akteur **"Laie"** wird zunächst das Ziel formuliert. Dieses lautet **"Nutzer erhält die Informationen, die ihn/sie interessieren"** und orientiert sich damit stark am _Long Time Goal_.
 
@@ -186,20 +186,20 @@ Diese Akteure lassen sich grob in zwei Gruppen einteilen. Laien und SuS gehören
 
 Diese Gruppeneinteilung macht vor allem bei der Kategorie **Discover** und **Learn** einen Unterschied. Hierbei sind die normalen Benutzer eingeschränkter und haben weniger Möglichkeiten als die Experten.
 
-![Routenplan](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_141306.jpg)
+![Map](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_141306.jpg)
 
 Im Anschluss werden die HMWs dem Bereich **Use** zugewiesen. Dieser Bereich ist nicht sehr abstrakt, sondern eher relativ spezifisch an den Funktionalitäten orientiert. Dieser kritische Bereich wurde außerdem farblich markiert.
 
-![Relevanter Bereich Routenplan](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_1420511.jpg)
+![Relevanter Bereich Map](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_1420511.jpg)
 
-# Blitzdemos (Lightning Demos)
+# Lightning Demos
 
 ![Big Ideas](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_163952.jpg)
 
-Bei den Blitzdemos recherchierte zunächst jedes Guppenmitglied drei bis vier Beispiele als Inspirationsquelle.
-Hier gab es Überschneidungen bei dem behandelten Bereich der Anwendung. Von insgesamt 13 Blitzdemos behandeln sechs das Thema **Zeitstrahl**, drei das Thema Anreicherung und Vergleich von **Bildern**, zwei verschiedene Möglichkeiten zu **Filtern** und zwei die **geografischen Positionen**. Zu den Blitzdemos wurden zudem 24 _Big Ideas_ formuliert, die die konkrete Inspiration aus den Demos zusammenfassen und beschreiben, was genau für die eigene Anwendung übernommen werden könnte.
+Bei den Lightning Demos recherchierte zunächst jedes Guppenmitglied drei bis vier Beispiele als Inspirationsquelle.
+Hier gab es Überschneidungen bei dem behandelten Bereich der Anwendung. Von insgesamt 13 Lightning Demos behandeln sechs das Thema **Zeitstrahl**, drei das Thema Anreicherung und Vergleich von **Bildern**, zwei verschiedene Möglichkeiten zu **Filtern** und zwei die **geografischen Positionen**. Zu den Lightning Demos wurden zudem 24 _Big Ideas_ formuliert, die die konkrete Inspiration aus den Demos zusammenfassen und beschreiben, was genau für die eigene Anwendung übernommen werden könnte.
 
-Die Blitzdemos und ihre zugeordneten Big Ideas umfassen:
+Die Lightning Demos und ihre zugeordneten Big Ideas umfassen:
 * [Genial.ly](https://genial.ly/)
   * Bereiche in Bildern markieren und darüber weitere Informationen bieten (interaktiv).
 * [BMW](https://www.bmw.de/de/topics/gebrauchtfahrzeuge/gebrauchtwagenboerse.html)
@@ -246,7 +246,7 @@ Die vierstufige Lösungsskizze nahm mit zwei Stunden die meiste Zeit des Tages e
 
 ### Notizen
 
-Zunächst wurden anhand der Ergebnisse und Artefakte des bisherigen Verlaufs eigene Notizen erstellt.
+Zunächst wurden anhand der Ergebnisse und Artefakte des bisherigen Verlaufs eigene Notizen erstellt. Dies hatte den Zweck, sich die bisher erarbeiteten Ergebnisse nochmal ins Gedächtnis zu rufen, um eine gute Grundlage für die Lösungsideen zu haben.
 
 ### Lösungsideen
 
@@ -254,7 +254,7 @@ Im Anschluss wurde eine erste Lösungsidee skizziert.
 
 ## Crazy 8
 
-Diese Lösungsidee wurde in acht Iterationsstufen weiterentwickelt. Dieser Punkt viel den einzelnen Gruppenmitgliedern am schwersten, da relativ wenig Zeit für jede Iteration war und keine Zeit zum vorherigen Nachdenken. Aus diesem Grund mussten die Iterationen spontan erfolgen, was sich ungefähr ab der 4. Iterationsstufe als sehr schwierig herausstellte.
+Diese Lösungsidee wurde in acht Iterationsstufen weiterentwickelt oder variiert. Dieser Punkt fiel den einzelnen Gruppenmitgliedern am schwersten, da relativ wenig Zeit für jede Iteration war und keine Zeit zum vorherigen Nachdenken. Aus diesem Grund mussten die Iterationen spontan erfolgen, was sich ungefähr ab der 4. Iterationsstufe als sehr schwierig herausstellte.
 
 ## Lösungsskizze
 
@@ -262,4 +262,4 @@ Zum Abschluss des Tages wurde eine Lösungsskizze auf Basis der _Notizen_, _Lös
 
 # Fazit
 
-Aus allen Artefakten kristallisiert sich eine allgemeine Übereinstimmung in der Prioritätssetzung heraus. Am wichtigsten wird demnach die visuelle Darstellung des Zeitstrahls erachtet. Dieses Ergebnis lässt sich aus den Artefakten der _HMWs_ (**Wie können wir die Menge an Daten übersichtlich darstellen?**), dem _Long Term Goal_ (**In 2 Jahren kann ein Nutzer alle Inhalte über den Zeitstrahl erreichen und wird auf weitere Seiten verlinkt (Maps etc.)**), dem _Sprint Goal_ (**Können wir alle Informationen im Zeitstrahl übersichtlich darstellen und navigieren?**) sowie dem Ballungsgebiet der _Blitzdemos_ schließen.
+Aus allen Artefakten kristallisiert sich eine allgemeine Übereinstimmung in der Prioritätssetzung heraus. Am wichtigsten wird demnach die visuelle Darstellung des Zeitstrahls erachtet. Dieses Ergebnis lässt sich aus den Artefakten der _HMWs_ (**Wie können wir die Menge an Daten übersichtlich darstellen?**), dem _Long Term Goal_ (**In 2 Jahren kann ein Nutzer alle Inhalte über den Zeitstrahl erreichen und wird auf weitere Seiten verlinkt (Maps etc.)**), dem _Sprint Goal_ (**Können wir alle Informationen im Zeitstrahl übersichtlich darstellen und navigieren?**) sowie dem Ballungsgebiet der _Lightning Demos_ schließen.
