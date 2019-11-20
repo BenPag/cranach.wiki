@@ -36,45 +36,53 @@ Die finalen Notizen lauten wie folgt:
 
 ### User Experience
 
-* HMW 1
-* HMW 2
-* HMW 3
+* Wie können wir erst allgemeine und dann gezielte Informationen bieten? _(2 Mal)_
+* Wie können wir verhindern, dass ein Link-Wirrwarr entsteht? _(1 Mal)_
+* Wie können wir den Umbruch zwischen den Ebenen nutzerfreundlich gestalten? _(1 Mal)_
 
 ### Darstellung
 
-* HMW 1
-* HMW 2
-* HMW 3
+* Wie können wir die Menge an Daten übersichtlich darstellen? _(5 Mal)_
+* Wie können wir relevante Ereignisse/Personen einordnen? _(4 Mal)_
+* Wie können wir Lebensabschnitte von Cranach anzeigen? _(1 Mal)_
+* Wie können wir Cranach den Älteren und Cranach den Jüngeren voneinander abgrenzen? _(1 Mal)_
+* Wie können wir mobile Endgeräte unterstützen? _(1 Mal)_
 
 ### Stakeholder
 
-* HMW 1
-* HMW 2
-* HMW 3
+* Wie können wir ein für alle Stakeholder ansprechendes Design entwickeln? _(3 Mal)_
+* Wie können wir die verschiedenen Stakeholder (Laien, Experten etc.) geeignet und differenziert ansprechen? _(3 Mal)_
+* Wie können wir Außenstehende für das Projekt begeistern? _(2 Mal)_
+* Wie können wir alle verschiedenen Stakeholder in ihren Aufgaben unterstützen? _(2 Mal)_
 
-### Suche/Filter
+### Suche/Filter/Navigation
 
-* HMW 1
-* HMW 2
-* HMW 3
+* Wie können wir die gezielte Suche/Filterung unterstützen? _(5 Mal)_
+* Wie können wir eine benutzerzentrierte Verwendung des Zeitstrahls ermöglichen? _(4 Mal)_
+* Wie können wir (Such-)Ergebnisse priorisierbar machen? (Ergebnisse/Werke) _(3 Mal)_
+* Wie können wir Schwellenwerte für die Jahreszahlen bestimmen? _(1 Mal)_
+* Wie können wir die Zoomoptionen für den Zeitstrahl vernünftig auswählen? _(1 Mal)_
+* Wie können wir performant Filtern, vor allem bei neuen Kriterien? _(1 Mal)_
 
 ### Inhalte
 
-* HMW 1
-* HMW 2
-* HMW 3
+* Wie können wir automatisch Bilder, Daten, Personen etc. verknüpfen? _(5 Mal)_
+* Wie können wir aktuelle Forschungsergebnisse einbinden? _(3 Mal)_
+* Wie können wir ein Glossar zur Maltechnik, Historie der Pigmente etc. erstellen? _(3 Mal)_
+* Wie können wir mehrere Kategorien von Werken in Verbindung setzen? _(2 Mal)_
+* Wie können wir Gemälde mit Gemälden anderer Künstler Europas in Verbindung setzen? _(2 Mal)_
 
 ### Features
 
-* HMW 1
-* HMW 2
-* HMW 3
+* Wie können wir ein Merksystem für einzelne Elemente umsetzen? _(2 Mal)_
+* Wie können wir mehrere Gemälde vergleichbar machen? _(2 Mal)_
+* Wie können wir geografische Informationen anreichern? _(2 Mal)_
 
 ### Technisches
 
-* HMW 1
-* HMW 2
-* HMW 3
+* Wie können wir die Sichtbarkeit im Netz herstellen? _(4 Mal)_
+* Wie können wir viele Daten performant laden (v.a. in Bezug auf weitere externe APIs)? _(1 Mal)_
+* Wie können wir automatisch neue Gemälde aus dem Cranach Digital Archive einbeziehen? _(1 Mal)_
 
 ## Abstimmung
 
@@ -84,7 +92,7 @@ Nach der Bündelung der HMW Notizen bekam jedes Gruppenmitglied drei Stimmen in 
 2. **3 Stimmen** - "Wie können wir automatisch Bilder, Daten, Personen etc. verknüpfen?"
 3. **3 Stimmen** - "Wie können wir die verschiedenen Zielgruppen (Laien, Experten etc.) geeignet und differenziert ansprechen?"
 4. **2 Stimmen** - "Wie können wir die gezielte Suche/Filterung unterstützen?"
-5. **1 Stimme** - "Wie können wir eine benutzerzentrierte Bedienung des Zeitstrahls ermöglichen?"
+5. **1 Stimme** - "Wie können wir eine benutzerzentrierte Verwendung des Zeitstrahls ermöglichen?"
 6. **1 Stimme** - "Wie können wir geografische Informationen anreichen? (Wo befinden sich die Gemälde?)"
 
 Auffällig ist hierbei die Korrelation der Stimmen und der Redundanzen der jeweiligen HMW Notizen. Während HMW 6 eine Redundanz hat, existiert HMW 3 insgesamt drei Mal und HMW 5 sogar vier Mal. Die 1., 2. und 4. Notiz hat mit insgesamt fünf Exemplaren pro HMW die meisten Redundanzen.
