@@ -119,7 +119,7 @@ Schlussendlich waren 11 Long Term Goals vorhanden:
 * "In 2 Jahren ist die Anwendung eine Wissenssammlung für Schüler und Studenten."
 * "In 2 Jahren ist die Anwendung ein gutes Tool zur Wissensunterstützung von Experten."
 
-Auch bei den Long Term Goals wurde eine Abstimmung anhand von Klebepunkten durchgeführt. Hierbei hatte jedes Gruppenmitglied eine Stimme, das letzte Wort hatte jedoch der Entscheider. Es gab jedoch eine einstimmige Entscheidung für das Long Term Goal **"In 2 Jahren kann ein Nutzer alle Inhalte über den Zeitstrahl erreichen und wird auf weitere Seiten verlinkt (Maps etc.)"**
+Auch bei den Long Term Goals wurde eine Abstimmung anhand von Klebepunkten durchgeführt. Hierbei hatte jedes Gruppenmitglied eine Stimme, das letzte Wort hatte jedoch der Entscheider. Es gab jedoch eine einstimmige Entscheidung für das Long Term Goal "In 2 Jahren kann ein Nutzer alle Inhalte über den Zeitstrahl erreichen und wird auf weitere Seiten verlinkt (Maps etc.)". Diese Formulierung wurde im weiteren Verlauf abgeändert, um eine Generalisierung zu schaffen. Die endgültige Formulierung lautet **"Ein Nutzer erhält alle für ihn benötigten Informationen auf der ersten Anlaufstelle zum Thema Cranach"**.
 
 # Sprint Goals
 
