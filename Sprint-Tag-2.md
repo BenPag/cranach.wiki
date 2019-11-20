@@ -127,4 +127,4 @@ Im weiteren Vorgehen wurde erst der erste Action Step mit Inhalten für Screens 
 
 Bei den Entscheidungen für die Inhalte gab es wenig Differenzen, da diese vor allem aus dem gewählten Konzept übernommen werden konnten. Einzig bei ästhetischen Entscheidungen in Kombination mit Verständlichkeit und Kontinuität für den Nutzer gab es Diskussionsbedarf.
 
-Der Storyboard Entwurf auf dem Whiteboard wurden zur besseren Veranschaulichung sowie für weitere Iterationen zusätzlich auf Plakate übertragen. Hier spielte die farbliche Einheitlichkeit eine größere Rolle.
+Der Storyboard Entwurf auf dem Whiteboard wurde zur besseren Veranschaulichung sowie für weitere Iterationen zusätzlich auf Plakate übertragen. Hier spielte die farbliche Einheitlichkeit eine größere Rolle, als beim ersten Entwurf angenommen.
