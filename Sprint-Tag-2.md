@@ -2,7 +2,7 @@
 
 ## Heat Map Vote
 
-Zu Beginn des Tages wurden die am Vortag erstellten Konzepte im Raum aufgehängt bewertet.
+Zu Beginn des Tages wurden die am Vortag erstellten Konzepte im Raum platziert und bewertet.
 
 Das gesamte Verfahren lief anonym ab, es wurden also zunächst Namen für die Konzepte vergeben, daraufhin bekam jedes Gruppenmitglied eine unbestimmte Anzahl an Stimmen, mit denen die einzelnen Features bewertet werden konnten. Die maximale Anzahl an Stimmen für ein Feature lag jedoch bei **drei**.
 
