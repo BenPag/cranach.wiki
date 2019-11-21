@@ -33,6 +33,14 @@ Außerdem wurden die Konzepte mit ihren vier hauptsächlichen Aussagen vermerkt.
 * Wird die Zeitspanne über Filter definiert?
 * Wie erfolgt der Zugriff auf Detailinformationen?
 
+#### Ergebnisse
+
+Für die Features dieses Konzeptes wurden **11 Stimmen** von insgesamt 55 Stimmen vergeben (_20%_).
+
+Besonders interessant ist hier die Filterfunktion und die Idee, dass die Filter dauerhaft angezeigt werden und individuell für die einzelnen Kategorien anpassbar sind. Hierfür wurden insgesamt sechs Stimmen vergeben.
+
+Problematisch ist in erster Linie die simultane Darstellung von zwei Kategorien. Dazu wurde mehr als die Hälfte der Fragen formuliert und auch in der anschließenden Besprechung wurde hier ein großes Problempotential identifiziert.
+
 ### Bars & Stripes
 
 ![Konzept Bars & Stripes](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_104824.jpg)
@@ -40,9 +48,9 @@ Außerdem wurden die Konzepte mit ihren vier hauptsächlichen Aussagen vermerkt.
 #### Hauptaussagen
 
 * Kombination aus vertikalen und horizontalen Leisten.
-* Spanne für Jahreszahlen auswählbar.
+* Separate Zeitleisten für wichtige Events.
 * Für jede Kategorie gibt es eine eigene Liste mit Kurzinformationen.
-* Es gibt eine Zwischenebene mit eigenen angereicherten Daten.
+* Zwischenebene mit eigenen angereicherten Daten.
 
 #### Fragen
 
@@ -54,6 +62,14 @@ Außerdem wurden die Konzepte mit ihren vier hauptsächlichen Aussagen vermerkt.
 * Was passiert, wenn sich zwei Bilder im Zeitraum überschreiten?
 * Wird es zu voll, wenn die Bilder unter dem Zeitstrahl angezeigt werden?
 * Was genau wird ausgewählt (Jahreszahlen, Werke, etc.)?
+
+#### Ergebnisse
+
+Für die Features dieses Konzeptes wurden **17 Stimmen** von insgesamt 55 Stimmen vergeben (_31%_).
+
+Korrelationen gibt es einerseits bei der Idee einer separaten Zeitleiste für relevante Ereignisse, welche sechs Stimmen erhielt. Andererseits ist auch die Idee einer eigenen Liste mit Kurzinformationen unterhalb des Zeitstrahls hervorzuheben. Diese Galerie erhielt mit acht Stimmen noch mehr Zustimmung als die voran genannte Idee.
+
+Fragen wurden vor allem zum Verständnis gestellt und weniger aus einem potentiellen Problem heraus. Daraus lässt sich allerdings eine eventuelle Herausforderung bei der Nutzung durch neue Besucher der Anwendung ableiten. Beispielsweise die Bedeutung der Leiten sowie die Auswahl sorgt hierbei für Verwirrung. Im anschließenden Gespräch wurde zudem eine eventuelle Unübersichtlichkeit durch die Anzeige einzelner Artefakte unterhalb der Zeitleiste angesprochen.
 
 ### Monte Carlo
 
@@ -76,6 +92,14 @@ Außerdem wurden die Konzepte mit ihren vier hauptsächlichen Aussagen vermerkt.
 * Wird es zu voll, wenn die Bilder unter dem Zeitstrahl angezeigt werden?
 * Wie werden parallele Ereignisse unter dem Zeitstrahl angezeigt?
 
+#### Ergebnisse
+
+Für die Features dieses Konzeptes wurden **18 Stimmen** von insgesamt 55 Stimmen vergeben (_33%_). Das sind die meisten Stimmen aller Konzepte.
+
+Die größte Korrelation existiert mit Abstand bei der Darstellung des Zeitstrahls. Hierfür wurden 11 Stimmen vergeben. Besonders hervorzuheben ist die gestackte Darstellung der Artefakte mit einer farblichen Zuordnung zu den Kategorien. Auch die Kurzvorschau beim Hovern über die Artefakte sowie die Editierbarkeit der Zeitspanne direkt am Zeitstrahl wurde mit Stimmen versehen.
+
+Problempotenziale wurden besonders an zwei Stellen des Konzeptes identifiziert. Zum einen bei der Darstellung der wichtigen Ereignisse direkt unterhalb des Zeitstrahls, aber auch bei dem Feature zum Vergleichen von zwei Bildern.
+
 ### Nobody Perfect
 
 ![Konzept Nobody Perfect](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_113504.jpg)
@@ -94,6 +118,15 @@ Außerdem wurden die Konzepte mit ihren vier hauptsächlichen Aussagen vermerkt.
 * Wie werden mehrere Bilder gleichzeitig dargestellt?
 * Ist der Schieber bei sehr großen Zeitspannen umständlich?
 * Wofür ist eine freie Anordnung der weiteren Informationen notwendig?
+
+#### Ergebnisse
+
+Für die Features dieses Konzeptes wurden **9 Stimmen** von insgesamt 55 Stimmen vergeben (_16%_).
+
+Hier ist hervorzuheben, dass insgesamt zwar am wenigsten Stimmen verteilt wurden, sich diese Stimmen aber am wenigsten auf verschiedene Features verteilen.
+Vier Stimmen wurden für den Schieberegler innerhalb der Zeitleiste vergeben, die fünf restlichen Stimmen wurden der Darstellung der Bildinformationen zugewiesen.
+
+Auch die Problempotentiale sind relativ stimmig miteinander. Die meisten Fragen wurden zur Darstellung der Menge an Informationen in dem Konzept gestellt.
 
 ## Straw Poll Vote
 
