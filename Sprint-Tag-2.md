@@ -16,7 +16,7 @@ Außerdem wurden die Konzepte mit ihren vier hauptsächlichen Aussagen vermerkt.
 
 ### Tetris Cranach
 
-![Konzept Tetris Cranach](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_104757%20(1).jpg)
+![Konzept Tetris Cranach](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191120_104757%20(1).jpg)
 
 #### Hauptaussagen
 
@@ -43,7 +43,7 @@ Problematisch ist in erster Linie die simultane Darstellung von zwei Kategorien.
 
 ### Bars & Stripes
 
-![Konzept Bars & Stripes](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_104824.jpg)
+![Konzept Bars & Stripes](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191120_104824.jpg)
 
 #### Hauptaussagen
 
@@ -73,7 +73,7 @@ Fragen wurden vor allem zum Verständnis gestellt und weniger aus einem potentie
 
 ### Monte Carlo
 
-![Konzept Monte Carlo](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_113452.jpg)
+![Konzept Monte Carlo](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191120_113452.jpg)
 
 #### Hauptaussagen
 
@@ -102,7 +102,7 @@ Problempotenziale wurden besonders an zwei Stellen des Konzeptes identifiziert. 
 
 ### Nobody Perfect
 
-![Konzept Nobody Perfect](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_113504.jpg)
+![Konzept Nobody Perfect](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191120_113504.jpg)
 
 #### Hauptaussagen
 
@@ -140,7 +140,7 @@ Für die User Test Flows wurden erst sechs **Action Steps** von jedem Gruppenmit
 
 Der Einstiegspunkt wurde einheitlich gewählt (_Zeitstrahl_) und auch an anderen Stellen gab es Überschneidungen.
 
-![User Test Flow](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_1242521.jpg)
+![User Test Flow](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191120_1242521.jpg)
 
 Besonders auffällig war die unterschiedliche Herangehensweise in Bezug auf den Anwendungskontext.
 Der erste und zweite User Test Flow ähneln sich stark, da beide den Bildvergleich mit einbeziehen, außerdem haben alle User Test Flows außer dem zweiten das gleiche Ziel (_Detailansicht_).
@@ -156,7 +156,7 @@ Die einzelnen Action Steps des gewählten User Test Flows wurden zunächst auf d
 
 Im weiteren Vorgehen wurde erst der erste Action Step mit Inhalten für Screens gefüllt. Danach folgte der letzte Schritt, also das Ziel. Die weiteren vier Action Steps wurden relativ ähnlich umgesetzt, zwei neue Screens wurden mit Inhalten gefüllt, indem Hover-Funktionalitäten sowie das Ausklappen des Galerie-Features aus dem **Straw Poll Vote** dargestellt wurden.
 
-![Storyboard](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191120_1815481.jpg)
+![Storyboard](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191120_1815481.jpg)
 
 Bei den Entscheidungen für die Inhalte gab es wenig Differenzen, da diese vor allem aus dem gewählten Konzept übernommen werden konnten. Einzig bei ästhetischen Entscheidungen in Kombination mit Verständlichkeit und Kontinuität für den Nutzer gab es Diskussionsbedarf.
 
