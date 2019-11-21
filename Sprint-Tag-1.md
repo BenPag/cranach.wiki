@@ -15,7 +15,7 @@ Der bisherige Stand ist bei den Experteninterviews, welche durchgeführt wurden.
 
 Auf der Basis der vorhandenen Notizen zu den Experteninterviews wurden zunächst "How Might We"-Sätze formuliert. Dieses Vorgehen stellte sich als sehr ergiebig heraus, es wurden allerdings auch relativ schnell Redundanzen sichtbar.
 
-![How Might We Notes](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_114746.jpg)
+![How Might We Notes](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191119_114746.jpg)
 
 ## Kategorisierung
 
@@ -101,7 +101,7 @@ Auffällig ist hierbei die Korrelation der Stimmen und der Redundanzen der jewei
 
 Im nächsten Schritt wurden von jedem Gruppenmitglied zwei bis drei Long Term Goals mit dem Beginn "In 2 Jahren" verfasst und anschließend vor dem Rest der Gruppe präsentiert.
 
-![Long Term Goals Notes](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_124217.jpg)
+![Long Term Goals Notes](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191119_124217.jpg)
 
 Auffällig hierbei war das unterschiedliche Verständnis eines Long Term Goals innerhalb der Gruppe. Während in einigen LTGs die Funktionalitäten im Vordergrund stehen, liegt der Fokus bei anderen mehr auf dem Business Aspekt. Einige LTGs sind sehr generell gehalten, während andere relativ konkret formuliert sind oder sich auf die verschiedenen Stakeholdergruppen spezifizieren.
 
@@ -125,7 +125,7 @@ Auch bei den Long Term Goals wurde eine Abstimmung anhand von Klebepunkten durch
 
 Der nächste Schritt beinhaltete die Formulierung der Sprint Goals. Diese begann jeweils mit "Können wir...?", um die potenziellen Probleme zu beleuchten. Jedes Gruppenmitglied erstellte zwei bis drei Sprint Goals, so dass letztendlich 11 Sprint Goals vorhanden waren. Auch hier wurden jedoch relativ schnell Überschneidungen deutlich, die die Einteilung in fünf Gruppierungen begründete, von denen letztendlich nur die höchsten drei relevant sind. Diese Gruppierungen wurden zudem durch eine erneute Abstimmung und die finale Wahl des Entscheiders priorisiert.
 
-![Sprint Goals](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_130940.jpg)
+![Sprint Goals](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191119_130940.jpg)
 
 Besonders auffällig ist hier einerseits, dass die höchste Priorität der Sprint Goals mit der höchsten Priorität der HMWs übereinstimmt und andererseits, dass sowohl Priorität 1 als auch Priorität 2 die Darstellung behandeln.
 
@@ -169,7 +169,7 @@ Bei der letzten Gruppierung geht es um die visuelle Darstellung in Zusammenhang 
 
 Als Zwischenbilanz werden im Folgenden alle bisher erarbeiteten Artefakte priorisiert dargestellt. Die Redundanzen bei den Sprint Goals wurden zusätzlich zu einem einzelnen Satz zusammengefasst.
 
-![Zwischenstand](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_131948.jpg)
+![Zwischenstand](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191119_131948.jpg)
 
 # Map
 
@@ -186,15 +186,15 @@ Diese Akteure lassen sich grob in zwei Gruppen einteilen. Laien und SuS gehören
 
 Diese Gruppeneinteilung macht vor allem bei der Kategorie **Discover** und **Learn** einen Unterschied. Hierbei sind die normalen Benutzer eingeschränkter und haben weniger Möglichkeiten als die Experten.
 
-![Map](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_141306.jpg)
+![Map](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191119_141306.jpg)
 
 Im Anschluss werden die HMWs dem Bereich **Use** zugewiesen. Dieser Bereich ist nicht sehr abstrakt, sondern eher relativ spezifisch an den Funktionalitäten orientiert. Dieser kritische Bereich wurde außerdem farblich markiert.
 
-![Relevanter Bereich Map](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_1420511.jpg)
+![Relevanter Bereich Map](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191119_1420511.jpg)
 
 # Lightning Demos
 
-![Big Ideas](https://github.com/BenPag/cranach/blob/master/imgs/IMG_20191119_163952.jpg)
+![Big Ideas](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191119_163952.jpg)
 
 Bei den Lightning Demos recherchierte zunächst jedes Guppenmitglied drei bis vier Beispiele als Inspirationsquelle.
 Hier gab es Überschneidungen bei dem behandelten Bereich der Anwendung. Von insgesamt 13 Lightning Demos behandeln sechs das Thema **Zeitstrahl**, drei das Thema Anreicherung und Vergleich von **Bildern**, zwei verschiedene Möglichkeiten zu **Filtern** und zwei die **geografischen Positionen**. Zu den Lightning Demos wurden zudem 24 _Big Ideas_ formuliert, die die konkrete Inspiration aus den Demos zusammenfassen und beschreiben, was genau für die eigene Anwendung übernommen werden könnte.
