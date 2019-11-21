@@ -150,6 +150,14 @@ Der vierte User Test Flow ist wiederum sehr allgemein und generalisiert gehalten
 Im Allgemeinen werden jedoch ähnliche Action Steps durchgeführt.
 Um einen User Test Flow bestimmen zu können, konnte sich jedes Gruppenmitglied für einen Ablauf entscheiden, während der Entscheider wieder zwei Stimmen hatte. Die zweite Stimme sollte einen einzelnen Action Step aus einem beliebigen User Test Flow hervorheben. Die Wahl fiel einstimmig auf den dritten User Test Flow, da dieser am besten die Interaktion neuer Nutzer mit der Anwendung beschreibt. Auch die zweite Stimme des Entscheiders wurde aus diesem Grund und aufgrund der bereits vorhandenen Redundanzen nicht genutzt.
 
+Die finalen Action Steps lauten daher:
+1. User sieht Zeitstrahl
+2. Hover über einzelne Punkte für eine erste Übersicht
+3. Zoom/Navigationsversuche durch den gefüllten Zeitstrahl
+4. User begrenzt mit den Filtern den Zeitstrahl
+5. User schaut sich die Kacheln der Galerie für einen Überblick an
+6. User klickt auf einen Link und wird zum Archiv oder einer anderen Detailseite weitergeleitet
+
 # Storyboard
 
 Die einzelnen Action Steps des gewählten User Test Flows wurden zunächst auf dem Whiteboard als Platzhalter für das achtschrittige Storyboard angeheftet.
