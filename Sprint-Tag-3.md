@@ -43,7 +43,7 @@ Zusätzlich wurde ein Logo entworfen, welches allerdings noch keine Verwendung i
 
 ## Vorbereitung der User Tests
 
-Parallel fand bereits die Vorbereitung auf den vierten Sprint Tag statt. Dazu wurden zunächst verschiedene Durchführungmethoden von User Tests recherchiert, unter anderem das "[Five Act Interview auf Youtube](https://www.youtube.com/watch?v=U9ZG19XTbd4&)". Auf dieser Grundlage wurde ein allgemeines Vorgehen und einige Fragen für die User Tests definiert. Die Termine mit den Usern wurden bereits im Vorhinein abgeklärt und noch ein weiteres Mal überprüft.
+Parallel fand bereits die Vorbereitung auf den vierten Sprint Tag statt. Dazu wurden zunächst verschiedene Durchführungmethoden von User Tests recherchiert, unter anderem das "[Five Act Interview auf Youtube](https://www.youtube.com/watch?v=U9ZG19XTbd4&)". Auf dieser Grundlage wurde ein allgemeines Vorgehen und einige Fragen für die User Tests definiert. Die Termine mit den Usern wurden bereits im Vorhinein abgeklärt und noch ein weiteres Mal überprüft. Hauptsächlich wurde versucht, Befragungen mit tatsächlichen Experten der Domäne wie _Prof. Dr. Gunnar Heydenreich_ und _Prof. Dr. Susanne Wegmann_ zu organisieren, welche allerdings keinen Termin in dem spezifizierten Zeitraum hatten. Aus diesem Grund wurden Personen der Stakeholdergruppe "Kunstinteressierte/Laien" für die User Tests ausgewählt.
 
 Die User für den vierten Tag des Sprints sind:
 * Prof. Dr. Martin Eisemann
