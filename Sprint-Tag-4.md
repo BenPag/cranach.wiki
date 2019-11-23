@@ -45,7 +45,21 @@ Das eigenständige Testen des Prototyps dauerte hier besonders lang.
 * "irrelevante" Daten werden bei den Ereignissen in den Hintergrund gerückt
 * neue Daten nicht ersichtlich
 * Textumbrüche in der Galerie
-
+* kein Zusammenhang zwischen aktuell/potentiell sichtbaren Elementen erkennbar
+* Zeitstrahl sollte an Viewport angepasst werden
+* Buttons ohne Funktion werden nicht ausgegraut
+* Iconwahl missverständlich
+* zu viel Test anstatt Icons
+* Buttonpositionen
+* nicht gesamte Karten klickbar
+* keine Priorisierung der Suchergebnisse
+* Filter nicht dauerhaft sichtbar
+* Objekte im Zeitstrahl nicht klickbar
+* kein Drag möglich
+* keine Animationen vorhanden
+* Kartenproportionen
+* Ort missverständlich
+* Präferenzen werden nicht gespeichert
 
 # User Test Matthias Groß
 
