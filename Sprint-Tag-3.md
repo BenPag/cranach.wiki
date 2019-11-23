@@ -49,6 +49,5 @@ Die User für den vierten Tag des Sprints sind:
 * Prof. Dr. Martin Eisemann
 * Alexander Dobrynin
 * Matthias Groß
-* Simon Schulte
 
 [Leitfaden User Tests](https://github.com/BenPag/cranach/blob/master/wiki/docs/Cranach%20User%20Tests.pdf)
