@@ -102,7 +102,7 @@ Der zweite User Test wurde mit dem wissenschaftlichen Mitarbeiter _Matthias Gro�
 * "People don't read"
 * keine Landing Page
 
-## zus채tzliche Ideen
+## Zus채tzliche Ideen
 
 * AR/VR Erweiterung
 * Raumnavigation bei der Verwendung in Museen
@@ -137,7 +137,7 @@ Der dritte User Test wurde mit dem Professor _Dr. Martin Eisemann_ durchgef체hrt
 * Bezug zwischen Ereignissen und Zeitstrahl nicht ersichtlich
 * keine Konsistenz
 
-## zus채tzliche Ideen
+## Zus채tzliche Ideen
 
 * Gegen체berstellung von Bildern
 
