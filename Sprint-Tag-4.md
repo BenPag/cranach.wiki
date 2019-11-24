@@ -143,4 +143,12 @@ Der dritte User Test wurde mit dem Professor _Dr. Martin Eisemann_ durchgeführt
 
 # Auswertung
 
+Die Ergebnisse wurden, aufgeteilt in positive und negative Anmerkungen, auf einer Matrix dargestellt und dazu in Kategorien unterteilt.
+
+![User Test Matrix](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191122_160606.jpg)
+
+Allgemein ist zu erkennen, dass vor allem Anmerkungen zu der Übersichtlichkeit gemacht wurden. Auf den ersten Blick sieht es außerdem aus, als würden die negativen Anmerkungen deutlich überwiegen. Dies ist zum einen darauf zurück zu führen, dass den Usern gesagt wurde, negative Anmerkungen wären besonders erwünscht, andererseits ist bei der genaueren Betrachtung der Anmerkungen erkennbar, dass die positiven Anmerkungen zwar weniger in der Menge sind, aber allgemeinere Themen umfassen. Beispielsweise ist der Gesamteindruck sowie die Erlernbarkeit und die Visualisierung immer positiv bewertet, die negativen Anmerkungen befassen sich mehr mit Kleinigkeiten.
+
+Des Weiteren wurden einige Gemeinsamkeiten, aber auch Unterschiede bei den User Tests festgestellt, die sehr interessant für die Evaluierung und die Rücksprache mit dem Project Owner sind.
+
 # Präsentation der Ergebnisse
