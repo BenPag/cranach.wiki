@@ -63,7 +63,83 @@ Das eigenständige Testen des Prototyps dauerte hier besonders lang.
 
 # User Test Matthias Groß
 
+Der zweite User Test wurde mit dem wissenschaftlichen Mitarbeiter _Matthias Groß_ durchgeführt. Das Interview führte _Dominik Deimel_.
+
+## Positive Anmerkungen
+
+* Übersichtlichkeit
+* minimalistisches Design
+* Navigation über Inputs
+* bekannte Strukturen
+* Range Auswahl bei Timeline
+* gute explorative Nutzung
+* gute Erlernbarkeit für Laien
+* Icon Platzierung
+* verständliche Informationskarten
+* Rückschlüsse möglich
+
+## Negative Anmerkungen
+
+* viele Datenpunkte zu einem Bild
+* Informationen beim Hover verdecken den Rest des Zeitstrahls
+* kein Range Slider
+* evtl. andere Scrollmenge
+* ggf. Probleme bei großer Datenmenge
+* keine Pictogramme bei den Informationskarten
+* undeutliche Buttonverwendung
+* keine Inverse für Range Auswahl
+* Range + Reset Zoom ist nicht ersichtlich
+* bei Klick auf Datenpunkte keine Weiterleitung zu Kartenelement
+* Informationskarten nicht komplett anklickbar
+* kein Glossar
+* Legende nicht als Filter erkennbar
+* Logo nicht als Reset Zoom verwendbar
+* Informationstext sollte nicht benötigt werden
+* keine Skalierung der Datenpunkte
+* keine Weiterleitung bei Klick auf Ereignis
+* Ort missverständlich
+* viel Text bei Informationsbutton
+* "People don't read"
+* keine Landing Page
+
+## zusätzliche Ideen
+
+* AR/VR Erweiterung
+* Raumnavigation bei der Verwendung in Museen
+
 # User Test Prof. Dr. Martin Eisemann
+
+Der dritte User Test wurde mit dem Professor _Dr. Martin Eisemann_ durchgeführt. Das Interview führte _Anja Bertels_.
+
+## Positive Anmerkungen
+
+* Highlights bei Hover
+* Farbgebung der Galerie
+* leichte Erlernbarkeit
+* guter Gesamteindruck
+* Rückschlüsse möglich
+* Designprinzipien erfüllt
+* Law of Practice
+
+## Negative Anmerkungen
+
+* keine statische Positionierung der Ereignisse
+* Bildausschnitte schlecht gewählt
+* Skalierbarkeit
+* Kartenproportionen
+* andere Punktdichte bei Zoom ist verwirrend
+* Tooltip Position
+* Galerie nicht komplett einklappbar
+* Filter Sinnhaftigkeit
+* kein Drag möglich
+* Verwirrende Verwendung der Drop Down Pfeile (invertiert?)
+* Ort missverständlich
+* Bezug zwischen Ereignissen und Zeitstrahl nicht ersichtlich
+* keine Konsistenz
+
+## zusätzliche Ideen
+
+* Gegenüberstellung von Bildern
 
 # Auswertung
 
