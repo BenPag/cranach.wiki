@@ -147,9 +147,11 @@ Die Ergebnisse wurden, aufgeteilt in positive und negative Anmerkungen, auf eine
 
 ![User Test Matrix](https://github.com/BenPag/cranach/blob/master/wiki/imgs/IMG_20191122_160606.jpg)
 
-Allgemein ist zu erkennen, dass vor allem Anmerkungen zu der Übersichtlichkeit gemacht wurden. Auf den ersten Blick sieht es außerdem aus, als würden die negativen Anmerkungen deutlich überwiegen. Dies ist zum einen darauf zurück zu führen, dass den Usern gesagt wurde, negative Anmerkungen wären besonders erwünscht, andererseits ist bei der genaueren Betrachtung der Anmerkungen erkennbar, dass die positiven Anmerkungen zwar weniger in der Menge sind, aber allgemeinere Themen umfassen. Beispielsweise ist der Gesamteindruck sowie die Erlernbarkeit und die Visualisierung immer positiv bewertet, die negativen Anmerkungen befassen sich mehr mit Kleinigkeiten.
+Allgemein ist zu erkennen, dass vor allem Anmerkungen zu der Übersichtlichkeit gemacht wurden. Auf den ersten Blick sieht es außerdem aus, als würden die negativen Anmerkungen deutlich überwiegen. Dies ist zum einen darauf zurück zu führen, dass den Usern gesagt wurde, negative Anmerkungen wären besonders erwünscht, andererseits ist bei der genaueren Betrachtung der Anmerkungen erkennbar, dass die positiven Anmerkungen zwar weniger in der Menge sind, aber allgemeinere Themen umfassen. Beispielsweise ist der Gesamteindruck sowie die Erlernbarkeit und die Visualisierung immer positiv bewertet, die negativen Anmerkungen befassen sich mehr mit Kleinigkeiten sowie möglichen Funktionserweiterungen oder -ergänzungen.
 
 Des Weiteren wurden einige Gemeinsamkeiten, aber auch Unterschiede bei den User Tests festgestellt, die sehr interessant für die Evaluierung und die Rücksprache mit dem Project Owner sind.
+
+Allgemein wurde der Prototyp sehr gut angenommen und vor allem für Laien als hilfreich erachtet und bildet somit eine gute Basis für die weitere Arbeit an dem Konzept.
 
 # Präsentation der Ergebnisse
 
