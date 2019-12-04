@@ -1,6 +1,6 @@
 # Einführung
 
-Vor dem ersten User Test, der für 11 Uhr angesetzt war, wurde noch einmal der Leitfaden sowie das allgemeine Vorgehen besprochen. Parallel wurden weitere Optimierungen am Prototypen vorgenommen.
+Vor dem ersten User Test, der für 11 Uhr angesetzt war, wurde noch einmal der Leitfaden sowie das allgemeine Vorgehen besprochen. Parallel wurden kleine Optimierungen am Prototypen vorgenommen.
 
 Die User Tests wurden von _Dominik Deimel_ und _Anja Bertels_ durchgeführt. Sie wurden außerdem über die Anwendung [Zoom](zoom.us) übertragen, so dass _Dennis Dubbert_ und _Benjamin Pagelsdorf_ ebenso an den Ergebnissen teilhaben konnten und in der Lage waren, diese zu protokollieren.
 
@@ -109,7 +109,7 @@ Der zweite User Test wurde mit dem wissenschaftlichen Mitarbeiter _Matthias Gro�
 
 # User Test Prof. Dr. Martin Eisemann
 
-Der dritte User Test wurde mit dem Professor _Dr. Martin Eisemann_ durchgeführt. Das Interview führte _Anja Bertels_.
+Der dritte User Test wurde mit dem Professor _Dr. Martin Eisemann_ durchgeführt. Das Interview führte _Anja Bertels_. Dieser war als Experte für Visualistik außerdem ein idealer Ansprechpartner für die Darstellung des Zeitstrahls.
 
 ## Positive Anmerkungen
 
