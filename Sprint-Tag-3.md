@@ -25,7 +25,7 @@ Für den eigentlichen Programmierteil wurde der Prototyp in zwei Bereiche “_Vi
 
 Die Galerie setzt sich aus mehreren Informationskarten zusammen, die dynamisch an den Bildschirm angepasst werden und zur Datenquelle des Metropolitan Museum of Art weiterleiten.
 
-Abschhließend fand die Zusammenführung der beiden Bereiche statt sowie deren Synchronisation miteinander.		
+Abschließend fand die Zusammenführung der beiden Bereiche statt sowie deren Synchronisation miteinander. Das bedeutet, Manipulationen innerhalb des Zeiststrahls spiegeln sich zeitgleich in der Galerie wider.	
 
 ### Gestaltung
 
