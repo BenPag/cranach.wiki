@@ -109,7 +109,7 @@ Der zweite User Test wurde mit dem wissenschaftlichen Mitarbeiter _Matthias Gro�
 
 # User Test Prof. Dr. Martin Eisemann
 
-Der dritte User Test wurde mit dem Professor _Dr. Martin Eisemann_ durchgeführt. Das Interview führte _Anja Bertels_. Dieser war als Experte für Visualistik außerdem ein idealer Ansprechpartner für die Darstellung des Zeitstrahls.
+Der dritte User Test wurde mit dem Professor _Dr. Martin Eisemann_ durchgeführt. Dieser war als Experte für Visualistik außerdem ein idealer Ansprechpartner für die Darstellung des Zeitstrahls. Das Interview führte _Anja Bertels_. 
 
 ## Positive Anmerkungen
 
