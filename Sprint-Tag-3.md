@@ -2,7 +2,7 @@
 
 Um die Ergebnisse der letzten Tage zusammenzufassen, jedem Gruppenmitglied wieder in Erinnerung zu rufen sowie eventuell Verbesserung durch Input von Außenstehenden zu erhalten, wurden _Long Term Goal_ sowie _Storyboard_ im Plenum vorgestellt.
 
-Anschließend teilte sich die Gruppe in zwei Teams für das Prototyping auf. _Benjamin Pagelsdorf_ und _Dennis Dubbert_ übernahmen die Programmierung des Prototypen, während _Dominik Deimel_ und _Anja Bertels_ für alle anderweitig anfallenden Aufgaben verantwortlich waren.
+Anschließend teilte sich die Gruppe in zwei Teams für das Prototyping auf. _Benjamin Pagelsdorf_ und _Dennis Dubbert_ übernahmen die Programmierung des Prototypen, während _Dominik Deimel_ und _Anja Bertels_ für alle anderweitig anfallenden Aufgaben, wie die Aufbereitung der Daten und den Entwurf eines Logos, verantwortlich waren.
 
 ## Prototyping
 
