@@ -37,7 +37,7 @@ Außerdem wurden die Navigationselemente für den Zeitstrahl neu strukturiert. D
 
 Die Navigationselemente, die über dem Zeitstrahl angeordnet sind (_Suche, Filter und Legende_), wurden zudem neu angeordnet.
 Die Legende sollte ursprünglich durch eine eigene Schaltfläche aufgerufen werden können und die einzelnen Kategorien erläutern. Die anzuzeigenden Kategorien sollten wiederum unter der Filter-Schaltfläche spezifiert werden. Diese Funktionalitäten wurden nun zusammengefasst und unterhalb des Zeitstrahls dargestellt.
-Die Filter-Schaltfläche soll trotzdem verschiedene Filteroptionen beinhalten, während die Schaltfläche für die Legende nun allgemeine Informationen zur Nutzung der Anwendung beinhalten soll. Diese Schaltfläche befindet sich außerdem auf der rechten Seite über dem Zeitstrahl, anstatt mittig darüber. Dies hat rein ästhetische Gründe.
+Die Filter-Schaltfläche soll trotzdem verschiedene Filteroptionen beinhalten, während die Schaltfläche für die Legende (i) nun allgemeine Informationen zur Nutzung der Anwendung beinhalten soll. Diese Schaltfläche befindet sich außerdem auf der rechten Seite über dem Zeitstrahl, anstatt mittig darüber. Dies hat rein ästhetische Gründe.
 
 Zusätzlich wurde ein Logo entworfen, welches allerdings noch keine Verwendung im Prototyp findet.
 
