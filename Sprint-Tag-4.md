@@ -6,7 +6,7 @@ Die User Tests wurden von _Dominik Deimel_ und _Anja Bertels_ durchgeführt. Sie
 
 Übertragen wurde sowohl der Bildschirm, auf dem der User sich aktuell befand, aber auch die auf den User gerichtete Kamera, um die Interaktionen besser einordnen zu können. Um eventuell aufkommende Fragen klären zu können, wurden die Übertragungen jeweils aufgezeichnet.
 
-Alle Interviews begannen mit einigen Auflockerungs- und Einstiegsfragen zu den Usern und ihrem allgemeinen Verständnis von Kunst und Lucas Cranach. Danach wurde den Usern der Prototyp präsentiert und sie hatten die Möglichkeit, diesen explorativ zu testen. Hingewiesen wurde darauf, möglichst viel zu den Aktionen zu sagen. Bei Bedarf wurden einige Aufgaben gestellt oder Bereiche angesprochen, auf die der User nicht eingegangen ist. Abschließend wurden einige Fragen zum Gesamteindruck und der Übersichtlichkeit gestellt.
+Alle Interviews begannen mit einigen Auflockerungs- und Einstiegsfragen zu den Usern und ihrem allgemeinen Verständnis von Kunst und Lucas Cranach. Danach wurde den Usern der Prototyp präsentiert und sie hatten die Möglichkeit, diesen explorativ zu testen. Hingewiesen wurde darauf, möglichst viel zu den Aktionen zu sagen. Bei Bedarf wurden einige Aufgaben gestellt oder Bereiche angesprochen, auf die der User nicht eingegangen ist. Abschließend wurden Fragen zum Gesamteindruck und der Übersichtlichkeit gestellt.
 
 # User Test Alexander Dobrynin
 
