@@ -151,7 +151,7 @@ Allgemein ist zu erkennen, dass vor allem Anmerkungen zu der Übersichtlichkeit 
 
 Des Weiteren wurden einige Gemeinsamkeiten, aber auch Unterschiede bei den User Tests festgestellt, die sehr interessant für die Evaluierung und die Rücksprache mit dem Project Owner sind.
 
-Allgemein wurde der Prototyp sehr gut angenommen und vor allem für Laien als hilfreich erachtet und bildet somit eine gute Basis für die weitere Arbeit an dem Konzept.
+Allgemein wurde der Prototyp sehr gut angenommen und vor allem für Laien als hilfreich erachtet. Er bildet somit eine gute Basis für die weitere Arbeit an dem Konzept, die zunächst eine Rücksprache mit einem Experten beinhaltet.
 
 # Präsentation der Ergebnisse
 
