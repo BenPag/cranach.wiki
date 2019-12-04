@@ -19,7 +19,7 @@ Parallel wurde das Git Repository vorbereitet.
 Als JavaScript Framework wurde [Vue.js](https://vuejs.org/) genutzt, während [Vuetify](https://vuetifyjs.com/en/) das Design Framework darstellte. Für die Implementierung des Zeitstrahls wurde die Diagrammbibliothek [Highcharts](https://www.highcharts.com/) genutzt.
 Die Daten für den Prototyp werden von der [öffentlichen Schnittstelle](https://metmuseum.github.io/) des Metropolitan Museum of Art bezogen.
 
-Für den eigentlichen Programmierteil wurde der Prototyp in zwei Bereiche “_Visualisierung des Zeitstrahls_” und “_Galerie_” unterteilt, welche von jeweils einem Gruppenmitglied bearbeitet wurden. Bei Problemen oder Rückfragen fand ein Austausch mit allen Gruppenmitgliedern statt. Das Grundgerüst des Zeitstrahls ließ sich sehr schnell implementieren, der Fokus lag anschließend vorerst auf den visuell aufwendigen Elementen. Im Anschluss wurden Funktionen wie der Zoomfaktor hinzugefügt. Abschließend wurden die Filter überarbeitet.
+Für den eigentlichen Programmierteil wurde der Prototyp in zwei Bereiche “_Visualisierung des Zeitstrahls_” und “_Galerie_” unterteilt, welche von jeweils einem Gruppenmitglied bearbeitet wurden. Bei Problemen oder Rückfragen fand ein Austausch mit allen Gruppenmitgliedern statt. Das Grundgerüst des Zeitstrahls ließ sich sehr schnell implementieren, der Fokus lag anschließend auf dem Feinschliff der visuellen Elemente. Im Anschluss wurden Interaktionsmöglichkeiten wie ein Zoom hinzugefügt. Abschließend wurden die Filter überarbeitet.
 
 ![Galerie Prototyp](https://github.com/BenPag/cranach/blob/master/wiki/imgs/Gallery_2.png)
 
