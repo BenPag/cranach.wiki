@@ -152,3 +152,5 @@ Allgemein ist zu erkennen, dass vor allem Anmerkungen zu der Übersichtlichkeit 
 Des Weiteren wurden einige Gemeinsamkeiten, aber auch Unterschiede bei den User Tests festgestellt, die sehr interessant für die Evaluierung und die Rücksprache mit dem Project Owner sind.
 
 # Präsentation der Ergebnisse
+
+[Endpräsentation](https://github.com/BenPag/cranach/blob/master/presentations/Sprint_Cranach.pdf)
