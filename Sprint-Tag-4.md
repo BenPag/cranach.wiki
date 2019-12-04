@@ -2,7 +2,7 @@
 
 Vor dem ersten User Test, der für 11 Uhr angesetzt war, wurde noch einmal der Leitfaden sowie das allgemeine Vorgehen besprochen. Parallel wurden kleine Optimierungen am Prototypen vorgenommen.
 
-Die User Tests wurden von _Dominik Deimel_ und _Anja Bertels_ durchgeführt. Sie wurden außerdem über die Anwendung [Zoom](zoom.us) übertragen, so dass _Dennis Dubbert_ und _Benjamin Pagelsdorf_ ebenso an den Ergebnissen teilhaben konnten und in der Lage waren, diese zu protokollieren.
+Die User Tests wurden von _Dominik Deimel_ und _Anja Bertels_ durchgeführt. Hierbei wurde von einer Person das Interview geführt, während die andere Person das Gespräch protokollierte. Sie wurden außerdem über die Anwendung [Zoom](zoom.us) übertragen, so dass _Dennis Dubbert_ und _Benjamin Pagelsdorf_ ebenso an den Ergebnissen teilhaben konnten und in der Lage waren, diese zu protokollieren.
 
 Übertragen wurde sowohl der Bildschirm, auf dem der User sich aktuell befand, aber auch die auf den User gerichtete Kamera, um die Interaktionen besser einordnen zu können. Um eventuell aufkommende Fragen klären zu können, wurden die Übertragungen jeweils aufgezeichnet.
 
@@ -10,7 +10,7 @@ Alle Interviews begannen mit einigen Auflockerungs- und Einstiegsfragen zu den U
 
 # User Test Alexander Dobrynin
 
-Der erste User Test wurde mit dem wissenschaftlichen Mitarbeiter _Alexander Dobrynin_ durchgeführt. Das Interview führte _Anja Bertels_.
+Der erste User Test wurde mit dem wissenschaftlichen Mitarbeiter _Alexander Dobrynin_ durchgeführt. Dieser ist in den Bereichen Lehre, Forschung und Softwareentwicklung tätig. Das Interview führte _Anja Bertels_.
 
 Das eigenständige Testen des Prototyps dauerte hier besonders lang. 
 
@@ -63,7 +63,7 @@ Das eigenständige Testen des Prototyps dauerte hier besonders lang.
 
 # User Test Matthias Groß
 
-Der zweite User Test wurde mit dem wissenschaftlichen Mitarbeiter _Matthias Groß_ durchgeführt. Das Interview führte _Dominik Deimel_.
+Der zweite User Test wurde mit dem wissenschaftlichen Mitarbeiter _Matthias Groß_ durchgeführt. Er ist vorwiegend in Lehre und DevOps-Bereichen tätig. Bei der Lehre spezialisiert er sich auf Bereiche der Computergrafik. Das Interview führte _Dominik Deimel_.
 
 ## Positive Anmerkungen
 
