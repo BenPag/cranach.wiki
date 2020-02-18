@@ -1,5 +1,14 @@
-# Konzept
+### Konzept
 * [Einführung](https://github.com/BenPag/cranach/wiki/01---Einf%C3%BChrung)
+* [Stakeholder]()
+* [Anforderungen]()
+* [Design & Prototyp / PoC's](https://github.com/BenPag/cranach/wiki/Design-&-Prototypen--(PoCs)) 
+* [Architektur & Technologie-Stack](https://github.com/BenPag/cranach/wiki/Architektur-&-Technologie-Stack)
+* [Ausblick]()
 
-# Weitere Artefakte
+### Weitere Artefakte
+* [Allgemeine Interviews](https://github.com/BenPag/cranach/wiki/Allgemeine-Interviews)
+* [Design Sprint](https://github.com/BenPag/cranach/wiki/Design-Sprint)
+* [User Tests](https://github.com/BenPag/cranach/wiki/User-Tests)
 * [Datenstrukturen der CDA API](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API)
+* [Filter, Suche & Anreicherung](https://github.com/BenPag/cranach/wiki/Filter,-Suche-&-Anreicherungen)
