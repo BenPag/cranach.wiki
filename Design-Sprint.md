@@ -1,6 +1,6 @@
 Zu Beginn des Projektes wurde eine Sprint-Woche genutzt, um grundlegende Konzepte zu erarbeiten und zu testen. Hierbei wurde der Design-Sprint 2.0 gewählt, welcher lediglich aus vier Tagen besteht. Jeder Tag wurde hierbei am jeweiligen Abend direkt dokumentiert und so dessen Ergebnisse für weitere Konzept-Schritte festgehalten. Die Dokumentationen sind hier zu finden:
 
-* [Tag 1](Sprint-Tag-1.md)
-* [Tag 2](Sprint-Tag-2.md)
-* [Tag 3](Sprint-Tag-3.md)
-* [Tag 4](Sprint-Tag-4.md)
+* [Tag 1](https://github.com/BenPag/cranach/wiki/Sprint-Tag-1)
+* [Tag 2](https://github.com/BenPag/cranach/wiki/Sprint-Tag-2)
+* [Tag 3](https://github.com/BenPag/cranach/wiki/Sprint-Tag-3)
+* [Tag 4](https://github.com/BenPag/cranach/wiki/Sprint-Tag-4)
