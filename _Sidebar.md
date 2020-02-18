@@ -7,7 +7,7 @@
 * [Ausblick]()
 
 ### Weitere Artefakte
-* [Stakeholder]()
+* [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
 * [Allgemeine Interviews](https://github.com/BenPag/cranach/wiki/Allgemeine-Interviews)
 * [Design Sprint](https://github.com/BenPag/cranach/wiki/Design-Sprint)
 * [User Tests](https://github.com/BenPag/cranach/wiki/User-Tests)
