@@ -1,5 +1,5 @@
 ### Konzept
-* [Einführung](https://github.com/BenPag/cranach/wiki/01---Einf%C3%BChrung)
+* [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
 * [Stakeholder]()
 * [Anforderungen](https://github.com/BenPag/cranach/wiki/Anforderungen)
 * [Design & Prototyp / PoC's](https://github.com/BenPag/cranach/wiki/Design-&-Prototypen--(PoCs)) 
