@@ -45,13 +45,6 @@
 * Das System muss fähig sein, eine Filterung der Werke nach der Zeitspanne ihrer Entstehung durchzuführen.
 * Das System sollte fähig sein, eine Filterung der Werke nach ihrer Stakeholdergruppe durchzuführen.
 
-## Navigation
-
-* Das System muss dem Nutzer die Möglichkeit bieten, durch den Zeitstrahl zu navigieren.
-* Das System muss dem Nutzer die Möglichkeit bieten, mit Hilfe einer Zoom-Funktion durch den Zeitstrahl zu navigieren.
-* Das System sollte dem Nutzer die Möglichkeit bieten, mit Hilfe eines Schiebereglers durch den Zeitstrahl zu navigieren.
-* Das System sollte dem Nutzer die Möglichkeit bieten, mit Hilfe einer Pan-Funktion durch den Zeitstrahl zu navigieren.
-* Das System muss dem Nutzer die Möglichkeit bieten, mit Hilfe einer manuellen Eingabe durch den Zeitstrahl zu navigieren.
 
 ## Glossar
 
@@ -63,6 +56,8 @@
 
 ## Funktionalitäten
 
+* Das System muss dem Nutzer die Möglichkeit bieten, mit Hilfe verschiedener gängiger Strukturen durch den Zeitstrahl zu navigieren.
+* Das System muss fähig sein, die einzelnen Seitenelemente miteinander zu synchronisieren.
 * Das System sollte dem Nutzer die Möglichkeit bieten, einen direkten Bildvergleich durchzuführen.
 * Das System kann dem Nutzer die Möglichkeit bieten, Favoriten zu markieren, speichern und schnell anzuzeigen.
 * Das System kann fähig sein, eine Übersicht mit aktuellen Standorten der Werke darzustellen.
@@ -70,7 +65,7 @@
 * Das System muss dem Nutzer die Möglichkeit bieten, eine ausführliche Darstellung innerhalb der Galerie einzusehen.
 * Das System muss fähig sein, aktive Filter stets sichtbar darzustellen.
 * Das System muss dem Nutzer die Möglichkeit bieten, Filter schnell zurückzusetzen.
-* Das System kann dem Nutzer die Möglichkeit bieten, zwischen einem Light und Dark Theme zu wechseln.
+* Das System kann dem Nutzer die Möglichkeit bieten, die generelle Farbgebung der Seite zu ändern.
 * Das System muss dem Nutzer die Möglichkeit bieten, zwischen den Sprachen deutsch und englisch zu wechseln.
 * Das System sollte fähig sein, eine gezielte Anreicherung zu spezifischen Bildern durchzuführen.
 * Das System kann fähig sein, neue Werke hervorzuheben.
@@ -85,9 +80,9 @@
 * Das System muss fähig sein, einen Computer als Endgerät zu unterstützen.
 * Das System sollte fähig sein, ein Tablet als Endgerät zu unterstützen.
 * Das System kann fähig sein, ein Smartphone als Endgerät zu unterstützen.
-* Das System muss fähig sein, ein allgemeines Publikum zu unterstützen.
+* Das System muss fähig sein, ein allgemeines Publikum anzusprechen.
 * Das System muss fähig sein, verschiedene Stakeholdergruppen gezielt und geeignet anzusprechen.
-* Das System sollte fähig sein, die Sichtbarkeit im Netz zu verbessern.
+* Das System sollte fähig sein, durch eine verbesserte Sichtbarkeit im Netz gefunden zu werden.
 * Das System muss Ladezeiten und Interaktionszeiten von maximal einer Sekunde einhalten.
 * Das System sollte fähig sein, dynamische Elemente darzustellen.
 * Das System muss fähig sein, zwischen verschiedenen Kategorien zu unterscheiden.
@@ -98,5 +93,5 @@
 ## Rahmenbedingungen
 
 * Das System muss fähig sein, den gegeben Styleguide des CDA zu befolgen.
-* Das System muss fähig sein einen Zeitstrahl darzustellen.
+* Das System muss fähig sein, einen Zeitstrahl darzustellen.
 * Das System muss fähig sein, eine Anreicherung auf der allgemeinen Kontextebene durchzuführen.
