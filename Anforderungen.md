@@ -64,7 +64,7 @@
 * Das System kann fähig sein, den Werdegang von Werken darzustellen.
 * Das System muss dem Nutzer die Möglichkeit bieten, eine ausführliche Darstellung innerhalb der Galerie einzusehen.
 * Das System muss fähig sein, aktive Filter stets sichtbar darzustellen.
-* Das System muss dem Nutzer die Möglichkeit bieten, Filter schnell zurückzusetzen.
+* Das System muss dem Nutzer die Möglichkeit bieten, Filter und Suchen schnell zurückzusetzen.
 * Das System kann dem Nutzer die Möglichkeit bieten, die generelle Farbgebung der Seite zu ändern.
 * Das System muss dem Nutzer die Möglichkeit bieten, zwischen den Sprachen deutsch und englisch zu wechseln.
 * Das System sollte fähig sein, eine gezielte Anreicherung zu spezifischen Bildern durchzuführen.
@@ -74,6 +74,8 @@
 
 ## Allgemeines
 
+* Das System muss fähig sein, den unterliegenden Kontext der Anwendung bildhaft zu veranschaulichen
+* Das System muss fähig sein, dem Nutzer unverzüglich mitzuteilen dass seine Aktion registriert wurde. 
 * Das System muss fähig sein, die wichtigsten Informationen zu einem Werk auf einen Blick bereitzustellen.
 * Das System muss fähig sein, die Informationen verständlich, anschaulich und übersichtlich bereitzustellen.
 * Das System muss fähig sein, eine explorative Informationsbeschaffung zu ermöglichen.
