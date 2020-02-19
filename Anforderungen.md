@@ -80,7 +80,7 @@
 * Das System muss fähig sein, die Informationen verständlich, anschaulich und übersichtlich bereitzustellen.
 * Das System muss fähig sein, eine explorative Informationsbeschaffung zu ermöglichen.
 * Das System muss fähig sein, eine gezielte Informationsbeschaffung zu ermöglichen.
-* Das System muss fähig sein, je nach unterstütztem Endgerät eine spezifische Darstellung bereitzustellen.
+* Das System muss fähig sein, je nach unterstütztem Endgerät eine nutzungsspezifische Darstellung bereitzustellen.
 * Das System muss fähig sein, einen Computer als Endgerät zu unterstützen.
 * Das System sollte fähig sein, ein Tablet als Endgerät zu unterstützen.
 * Das System kann fähig sein, ein Smartphone als Endgerät zu unterstützen.
