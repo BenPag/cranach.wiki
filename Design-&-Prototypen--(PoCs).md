@@ -15,7 +15,7 @@ Im Kern der Anwendung liegt der Zeitstrahl, welcher die Werke zu den jeweiligen 
   <img src="images/zeitstrahl.png">
 </kbd>
 
-## Visualisierung der Werke
+## <a name="werke"></a>Visualisierung der Werke
 ### Bedeutung und Darstellung
 Die Visualisierung der Werke bildet den Hauptaspekt des Zeitstrahls. Im Gegensatz zum CDA werden die Werke nicht nur in ihren eigenen Kategorien präsentiert, sondern alle Kategorien in einer Visualisierung dargestellt. So werden Vergleiche zwischen diesen, sowie allgemeine Rückschlüsse über die jeweilige Zeitspanne ermöglicht. Da ein Zeitstrahl wenig Fläche bietet und mehrere tausend Werke vorhanden sind, gilt es hier die vorhandene Fläche bestmöglich auszunutzen um eine übersichtliche Darstellung zu gewährleisten. So wurde sich für die Darstellung in einem Scatterplot entschieden, wobei die X-Achse die Jahreszahlen darstellt. Jedes Werk ist nun ein kleines Quadrat in dieser Visualisierung, wobei Werke die in einem Jahr entstanden sind, übereinander angeordnet werden und so einem Balken-Diagramm ähneln bzw. aussehen wie die Ausschläge eines Equalizers. Hohe Ausschläge stellen somit ein sehr produktives Jahr dar. Da die Entstehungszeiten der Werke selten (nie) eindeutig sind und vorwiegend als Zeitspanne angegeben wurden, muss ein Werk in dieser Darstellung in jedem Jahr dieser Zeitspanne auftauchen (Daten können aus dem Attribut **dating** der CDA Datenstruktur entnommen werden). Wichtig ist hier zudem, dass die Werke einer Kategorie jeweils gruppiert sind, also sich vertrikale Abschnitte ergeben (Für die Reihenfolge der vertikalen Anordnung in einer Kategorie kann das Attribut **sortingNumber** der CDA Datenstruktur als Vorlage dienen). So ist ersichtlich, in welchen Jahren sich Cranach auf welche Arten von Werken fokussiert hat, bzw. ob dies überhaupt der Fall war. Dies ergibt jedoch auch, dass die Visualisierung stark von der verfügbaren vertikalen Fläche (Höhe) abhängt und diese im Design bedacht werden muss. Die Zuordnung eines Werks wird zudem durch die Einfärbung des Datenpunktes in der jeweiligen Kategoriefarbe unterstützt. Um diese Zuordnung nachvollziehen zu können, sollte sie in einer Legende erläutert werden. Die Größe der Datenpunkte muss in Abhängigkeit von der verfügbaren Fläche gewählt werden, sodass sich diese nicht überschneiden. Durch diese Art der Visualisierung wird bereits eine Informationsanreicherung geschaffen, da die Werke so miteinander in Bezug gebracht werden können und zuvor unbemerkte Muster / Pattern sichtbar gemacht werden könnten.
 
@@ -30,22 +30,33 @@ Die Visualisierung der Werke bildet den Hauptaspekt des Zeitstrahls. Im Gegensat
 	* **Auftraggeber:** Der ursprüngliche Auftraggeber eines Werks (aus dem Attribut **???** der CDA Datenstruktur)
 * **Click:** Ein Klick auf den Datenpunkt soll die [Gallerie](#gallerie) der zugehörigen Kategorie öffnen und zu der Informationskarte des Werks "scrollen".
 
-#### Graph / Zeitstrahl
+#### <a name="graph-werke"></a>Graph / Zeitstrahl
+Sämtliche Aktionen in dieser Grafik müssen mit der [Grafik der Ereignisse](#ereignisse) synchronisiert werden.
+
 * **Zoom:** Auswahl eines Teilbereiches der Visualisierung durch eine Drag-Aktion. Hierdurch wird ein Zoom auf den markierten Bereich angestoßen, welcher sowohl X- als auch Y-Achse betrifft. Durch diesen Zoom nimmt auch die Größe der Datenpunkte zu, sodass der Visualisierte Bereich bestmöglich ausgenutzt wird und die Datenpunkte leichter ausgewählt werden können. Ist die Größe eines Datenpunktes ausreichend, so wird das Bild des zugehörigen Werks dargestellt (mit einer Umrandung in der jeweiligen Kategoriefarbe).
 * **Move:** Wurde der Bereich der Visualisierung eingegrenzt (Zoom), so muss es dem Nutzer möglich sein, diesen Sichtbereich mithilfe einer Pan-Aktion zu verschieben (X- als auch Y-Achse). Damit sich die Aktionen nicht behindern, muss eine Möglichkeit geschaffen werden, zwischen diesen zu wechseln (z.B. ein Switch). Alternativ können zudem Pfeiltasten für solch eine Aktion angeboten werden.
 
-#### Legende
+#### <a name="legende-werke"></a>Legende
 * **Hover:** Wird der Mauszeiger über eine Kategorie in der Legende bewegt, so sollte die entsprechende Kategorie in der Visualisierung hervorgehoben werden (z.B. durch das Ausgrauen der anderen Datenpunkte). Hierdurch wird eine Interaktionsmöglichkeit mit dieser Legende ersichtlich und die Fokussierung einer Kategorie ermöglicht.
 * **Click:** Wird auf eine Kategorie in der Legende geklickt, so wird diese Kategorie aus der Visualisierung entfernt und der Legendenpunkt ausgegraut. Bei wiederholtem Klick erscheint diese Kategorie wieder. So können gezielte Eingrenzungen vorgenommen werden um die Übersichtlichkeit der Visualisierung durch das entfernen unbenötigter Informationen zu steigern.
 
-## Visualisierung der Ereignisse
+## <a name="ereignisse"></a>Visualisierung der Ereignisse
 ### Bedeutung und Darstellung
+Dieser Abschnitt widmet sich der Anreicherung des allgemeinen Kontextes der Werke. Hier werden in Form von Linien-Diagrammen die wichtigsten Ereignisse der Hauptakteure und des allgemeinen Geschehens visualisiert. Als Hauptakteure gelten hier Lucas Cranach der Ältere, da dessen Werke im Fokus stehen, Lucas Cranach der Jüngere, da er die Arbeit seines Vaters fortsetzte und Martin Luther, da er in starkem Bezug zu Lucas Cranach dem Älteren stand. Jeder dieser Akteure stellt einen eigenen Zeitstrahl dar, wobei ihre Lebensereignisse jeweils einen Punkt auf dieser "Lebenslinie" darstellen. Wichtig ist, dass diese Visualisierung mit dem zuvor genannten Zeitstrahl synchronisiert wird, also sämtliche Eingrenzungen der X-Achse / Zeit ebenfalls übernommen werden. Da auch die horizontale Skalierung und Position der Jahreswerte abgeglichen wird, benötigt diese Darstellung keine weitere (dargestellte) Zeitachse. Alle für diese Visualisierung benötigten Daten wurden bereits in Zusammenarbeit mit Gunnar Heydenreich gesammelt und sind [hier](https://github.com/BenPag/cranach/tree/master/prototype/v1.0/src/utils) aufzufinden.
+
+Eine mögliche Ergänzungen ist hier [Hans Cranach](http://lucascranach.org/lucas-cranach#b1), der erste Sohn Cranach des Älteren, welcher früh verstarb, jedoch auch in der Werkstatt des Vaters eine Lehre begann. Weiterhin könnte das Leben von [Albrecht von Brandenburg](https://de.wikipedia.org/wiki/Albrecht_von_Brandenburg) interessant sein, welcher als Luthers "Gegenspieler" gilt. Hier ist historisch besonders interessant, dass Cranach der Ältere parallel Aufträge von Martin Luther und Albrecht von Brandenburg erhielt.
 
 ### Interaktionen
 
 #### Datenpunkte
 
+* **Hover:** Wird der Mauszeiger über einen Datenpunkt bewegt, so werden alle Ereignisse anderer "Lebenslinien" ausgegraut um den aktuellen hervorzuheben. Zudem erscheint eine Karte, welche die Jahreszahl des Ereignisses, sowie einen kurzen Text zu diesem Ereignis darstellt.
+
+#### Graph / Zeitstrahl
+Sämtliche Aktionen in dieser Grafik müssen mit der [Grafik der Werke](#werke) synchronisiert werden. Zudem sind die Interaktionen identisch zu denen des [Graphen der Werke](#graph-werke), nur dass hier lediglich die X-Achse / Horizontale betroffen ist.
+
 #### Legende
+Auch die Interaktion mit der Legende dieser Visualisierung ist identisch zu der zuvor genannten [Legende](#legende-werke), nur dass hier die "Lebenslinien" betroffen sind.
 
 ## Zeitspannen-Auswahl
 Bildhaft damit kontext und interesse
