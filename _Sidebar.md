@@ -8,8 +8,10 @@
 
 ### Weitere Artefakte
 * [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
+* [Interviewleitfaden](https://github.com/BenPag/cranach/wiki/Interviewleitfaden)
 * [Allgemeine Interviews](https://github.com/BenPag/cranach/wiki/Allgemeine-Interviews)
 * [Design Sprint](https://github.com/BenPag/cranach/wiki/Design-Sprint)
+* [User Test Leitfaden](https://github.com/BenPag/cranach/wiki/User-Test-Leitfaden)
 * [User Tests](https://github.com/BenPag/cranach/wiki/User-Tests)
 * [Vollständige Auflistung der Anforderungen]()
 * [Datenstrukturen der CDA API](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API)
