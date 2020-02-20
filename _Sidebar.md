@@ -13,7 +13,6 @@
 * [Allgemeine Interviews](https://github.com/BenPag/cranach/wiki/Allgemeine-Interviews)
 * [Design Sprint](https://github.com/BenPag/cranach/wiki/Design-Sprint)
 * [User Test Leitfaden](https://github.com/BenPag/cranach/wiki/User-Test-Leitfaden)
-* [Design Sprint User Tests](https://github.com/BenPag/cranach/wiki/Design-Sprint-User-Tests)
 * [User Test](https://github.com/BenPag/cranach/wiki/User-Test)
 * [Datenstrukturen der CDA API](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API)
 * [Filter, Suche & Anreicherung](https://github.com/BenPag/cranach/wiki/Filter,-Suche-&-Anreicherungen)
