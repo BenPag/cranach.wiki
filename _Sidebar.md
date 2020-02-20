@@ -8,6 +8,7 @@
 
 ### Weitere Artefakte
 * [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
+* [Anforderungen](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Anforderungen)
 * [Interviewleitfaden](https://github.com/BenPag/cranach/wiki/Interviewleitfaden)
 * [Allgemeine Interviews](https://github.com/BenPag/cranach/wiki/Allgemeine-Interviews)
 * [Design Sprint](https://github.com/BenPag/cranach/wiki/Design-Sprint)
