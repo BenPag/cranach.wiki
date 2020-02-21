@@ -149,8 +149,8 @@ Die Ergebnisse wurden, aufgeteilt in positive und negative Anmerkungen, auf eine
 
 # Positive Anmerkungen
 
-|                              | Alexander Dobrynin                              | Matthias Groß                              | Martin Eisemann                              |
-|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|
+|                              | Alexander Dobrynin| Matthias Groß                              | Martin Eisemann                              |
+|----------------------------------------------|-----------------|----------------------------------------------|----------------------------------------------|
 | Übersichtlichkeit | Zeitstrahl im Vordergrund, Skalierung, kaum Text im oberen Bereich, Galerie peripher sichtbar                                                                                                                                                                           | Übersichtlichkeit, minimalistisches Design | Highlights bei Hover, Farbgebung Galerie |
 | Navigation | / | Navigation über Inputs, Drag bei Timeline, bekannte Strukturen | / |
 | Funktionalität | Hover im Zeitstrahl, Zoom auf X-Achse beschränkt, Range auf Zeitstrahl auswählen | / | Reset Zoom gefunden |
