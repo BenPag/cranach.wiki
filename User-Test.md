@@ -1,9 +1,3 @@
-# Alexander Dobrynin
-
-# Matthias Groß
-
-# Martin Eisemann
-
 # Gunnar Heydenreich
 
 Der Prototyp macht einen sehr guten Eindruck und überzeugt durch Übersichtlichkeit, eine geeignete Farbwahl und einer selbsterklärenden Herangehensweise. Beim Testen fielen einige Dinge besonders positiv und andere eher negativ auf, außerdem wurden gemeinsam Verbesserungsvorschläge erarbeitet.
