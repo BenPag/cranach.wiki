@@ -11,3 +11,74 @@ Inhaltlich bietet sich eine Erweiterung des Ereigniszeitstrahls um weitere Perso
 In Bezug auf die graphische Oberfläche gibt es einige Verbesserungsvorschläge, die das Benutzererlebnis verbessern können. Zur optischen Abgrenzung bietet sich ein Banner mit Gemälden von Lucas Cranach an, außerdem können die dargestellten Elemente der Gemälde und Zeichnungen innerhalb des Graphen bei einer bestimmten Vergrößerungsstufe zu Vorschaubildern der tatsächlichen Werke werden anstatt als geometrische Formen dargestellt zu werden. Der Hintergrund der Seite kann außerdem durch ein dynamisches, transparentes Gemälde Cranachs veranschaulicht werden. Generell sollte das Design der Seite mit dem restlichen Cranach Digital Archive abgeglichen und dementsprechend angepasst werden. Eventuell bietet sich für einige Kategorien ein Switch zwischen Light und Dark Theme an, ebenso muss ein Language Switch berücksichtigt werden. Da immer die Anwendung auf einem Tablet als Endgerät im Hinterkopf behalten werden muss, kann des Weiteren über horizontale Slides zwischen Graph und Galerie nachgedacht werden. Weitere Verbesserungsvorschläge sind die Anzeige als Vollbild, sobald ein Bild angeklickt wird sowie die Anzeige der Filter als Banner, die separat entfernt werden können.
 
 # Fazit
+
+## Übersichtlichkeit
+
+### Positiv
+
+* sehr übersichtlich
+* Funktionsleiste sehr verständlich
+* Funktionsleiste nicht zu überladen
+
+### Negativ
+
+* Galerie mit ihren Veränderungen nicht sofort erkennbar
+* Piktogramme zu dominant und teilweise nicht aussagekräftig
+* Anordnung der Ereigniszeitstrahlen ungünstig (evtl. unterhalb des Graphen)
+* Optische Abgrenzung fehlt (evtl. durch Banner mit Gemälden Cranachs)
+* Schlechte Anpassung für Tablet (evtl. durch horizontale Slides)
+* Keine Vollbildanzeige bei Klick
+* Keine dauerhafte Anzeige der Filter
+
+## Navigation
+
+### Positiv
+
+* Vergrößern eines Zeitraums mithilfe einer mausgesteuerten Auswahl gut verständlich
+
+### Negativ
+
+* Optionen der explorativen/gezielten Suche müssen deutlicher gemacht werden
+* Filter nicht eindeutig erkennbar
+* Kategorien nicht eindeutig erkennbar
+* Ein Schieberegler wurde für den Zeitraum erwartet
+* Möglichkeit zum Zurücksetzen durch Klick auf Haussymbol wurde erwartet
+* Pfeile zum Verschieben eines Zeitraums nicht sofort erkennbar
+* Darstellung der Elemente bei großer Datenmenge evtl. nicht flüssig
+* Suche auch für Jahreszahlen
+* Ergänzung der Filter durch CDA fehlt
+* Switch der Elemente im Graphen zu Vorschaubildern fehlt
+
+## Funktionalität
+
+### Negativ
+
+* Ereigniszeitstrahl für zu wenig Personen
+* Priorisierung (beste 100 Bilder) fehlt
+* Light/Dark Theme Switch fehlt
+* Language Switch fehlt
+
+## Gesamteindruck
+
+### Positiv
+
+* geeignete Farbwahl
+* selbsterklärende Herangehensweise
+
+### Negativ
+
+* Hintergrund undynamisch (evtl. durch bewegtes, transparentes Gemälde als Hintergrundbild)
+* Design nicht an CDA angepasst
+
+## Kontext
+
+### Positiv
+
+* Metadaten und ihre Anzeige sehr gut
+* aktueller Standort sehr wichtig
+
+## Sonstiges
+
+### Positiv
+
+* Hilfe-Funktion muss nicht verwendet werden
