@@ -28,12 +28,8 @@ Die Visualisierung der Werke bildet den Hauptaspekt des Zeitstrahls. Im Gegensat
 ### Interaktionen
 
 #### Datenpunkte
-* **Hover:** Bei einer Hover-Aktion soll der jeweilige Datenpunkt durch einen Größenzuwachs und das Ausgrauen der Punkte anderer Kategorien hervorgehoben werden. Zudem soll eine Informationskarte zu dem jeweiligen Werk erscheinen. Als wichtige Informationen wurden hier folgende Eigenschaften identifiziert:
-	* **Titel:** Der Titel des Werks (aus dem Attribut **titles** der CDA Datenstruktur)
-	* **Bild:** Ein Bild des Werks (aus dem Attribut **images** der CDA Datenstruktur)
-	* **Medium:** Das Material / Medium des Werks (aus dem Attribut **medium** der CDA Datenstruktur)
-	* **Aufenthaltsort:** Der momentane Aufenthaltsort des Werks (aus dem Attribut **locations** oder **provenance** der CDA Datenstruktur)
-	* **Auftraggeber:** Der ursprüngliche Auftraggeber eines Werks (aus dem Attribut **???** der CDA Datenstruktur)
+* **Hover:** Bei einer Hover-Aktion soll der jeweilige Datenpunkt durch einen Größenzuwachs und das Ausgrauen der Punkte anderer Kategorien hervorgehoben werden. Zudem soll eine Informationskarte zu dem jeweiligen Werk erscheinen. Wichtige Informationen sind hier der Titel des Werks, dessen Kategorie und ein Bild des Werks. Damit diese Informationskarte nicht zu überfüllt wirkt, sollten neben diesen Informationen maximal 3-4 weitere Attribute angezeigt werden. Da unterschiedlichste Stakeholder mit ebenso unterschiedlichen Informationswünschen in dieser Anwendung berücksichtigt werden müssen, sollte die Kombination der angezeigten Informationen hierbei von dem Nutzer angepasst werden können (z.B. über einen Einstellungs-Reiter in der [Navigation](#nav)). Wichtige Attribute eines Werks sind [hier]() definiert.
+
 * **Click:** Ein Klick auf den Datenpunkt soll die [Gallerie](#gallerie) der zugehörigen Kategorie öffnen und zu der Informationskarte des Werks "scrollen".
 
 #### <a name="graph-werke"></a>Graph / Zeitstrahl
@@ -94,12 +90,21 @@ Dieses Element dient der schnellen und gezielten Auswahl einer Zeitspanne mithil
 
 #### Bilderreihe
 * **Click:** Wird ein Klick auf die Bilderreihe ausgeübt, ohne den Mauszeiger zu bewegen, so wird die Jahreszahl / der Griff des Schiebereglers aktualisiert, welcher sich näher an der Mausposition befindet.
-* **Pan:** Wird ein Klick auf die Bilderreihe ausgeübt und der Mauszeiger dazu bewegt, so gilt dies als Interaktion mit dem Balken des Schiebereglers und somit die ganze Zeitspanne verschoben.
+* **Pan:** Wird ein Klick auf die Bilderreihe ausgeübt und der Mauszeiger dazu bewegt, so gilt dies als Interaktion mit dem Balken des Schiebereglers und es wird die ganze Zeitspanne verschoben.
 
 ### Bemerkungen
 Dieses Element wurde als PoC bereits besonders detailliert umgesetzt und kann, bei weiterer Verwendung von Vue.js und Vuetify, direkt übernommen werden (der Code ist [hier](https://github.com/BenPag/cranach/tree/master/prototype/sliderPoc) einsehbar).
 
-# Navigation
+# <a name="nav"></a>Navigation
+
+<kbd>
+	<img src="images/navigation-all.png">
+</kbd>
+
+### Bedeutung und Darstellung
+
+
+### Interaktionen
 
 # <a name="gallerie"></a>Gallerie
 sortingNumber
