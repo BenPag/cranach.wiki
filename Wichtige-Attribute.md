@@ -1,8 +1,41 @@
-Hier werden die wichtigsten Informationen zu einem Werk beschrieben, sowie deren korrespondierenden Attribute der [CDA-Datenstruktur](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API) aufgezeigt.
+Nicht jedes Attribut der CDA-Datenstrukturen muss dargestellt werden. Ziel der Anwendung ist die Einführung in das Thema, sowie das Wecken des Interesses der Nutzer und die Schaffung eines ersten Überblicks. Weitere / tiefere Informationen werden erst auf Nachfrage über die Weiterleitung zum CDA geboten. Somit gilt es die Attribute zu ermitteln, welche auf den ersten Blick für unterschiedliche Stakeholder den meisten Nährwert besitzen. Hier werden nun die wichtigsten dieser Informationen zu einem Werk aufgelistet, sowie deren korrespondierenden Attribute der [CDA-Datenstruktur](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API) aufgezeigt.
 
-* **Titel:** Der Titel des Werks (aus dem Attribut **titles** der CDA Datenstruktur)
-* **Bild:** Ein Bild des Werks (aus dem Attribut **images** der CDA Datenstruktur)
-* **Medium:** Das Material / Medium des Werks (aus dem Attribut **medium** der CDA Datenstruktur)
-* **Aufenthaltsort:** Der momentane Aufenthaltsort des Werks (aus dem Attribut **locations** oder **provenance** der CDA Datenstruktur)
-* **Auftraggeber:** Der ursprüngliche Auftraggeber eines Werks (aus dem Attribut **???** der CDA Datenstruktur)
-* **Entstehungszeit:**
+## Hauptattribute für eine Darstellung
+
+* **ID:** Die einzigartige ID des Werks, aus dem Attribut **objectId** der CDA-Datenstruktur.
+
+* **Kategorie:** Die Kategorie des Werks, aus dem Attribut **classification.classification** der CDA-Datenstruktur.
+
+* **Titel:** Der Titel des Werks, aus dem Attribut **titles** der CDA-Datenstruktur.
+
+* **Bild:** Ein Bild des Werks, aus dem Attribut **images** der CDA-Datenstruktur.
+
+* **Medium:** Das Material / Medium des Werks, aus dem Attribut **medium** der CDA-Datenstruktur.
+
+* **Aufenthaltsort:** Der momentane Aufenthaltsort des Werks, aus dem Attribut **locations** oder **repository** der CDA-Datenstruktur.
+
+* **Auftraggeber:** Der ursprüngliche Auftraggeber des Werks, aus dem Attribut **???** der CDA-Datenstruktur.
+
+* **Künstler:** Der Ersteller / Künstler des Werks, aus den Attributen **involvedPersons** und **involvedPersonsNames** der CDA-Datenstruktur. Das Attribut **role** der Person muss Künstler / Artist sein.
+
+* **Entstehungszeit:** Die Daten, von wann bin wann ein Werk entstanden ist bzw. hätte entstehen können, aus dem Attribut **dating** der CDA-Datenstruktur.
+
+* **Größe:** Die Dimensionen eines Werks, aus dem Attribut **structuredDimension** der CDA-Datenstruktur. Das Attribut **structuredDimension** ist leider oft Fehlerhaft (Breite oder Höhe ist 0), sodass in diesen Fällen auf das Attribut **dimensions** zurückgegriffen werden muss (Dimensionen aus dem Text extrahieren).
+
+* **Besitzer:** Der momentane Besitzer des Werks, aus dem Attribut **owner** der CDA-Datenstruktur.
+
+* **Signatur:** Die Signatur des Werks, aus dem Attribut **signature** der CDA-Datenstruktur.
+
+* **Inschrift:** Die Inschrift des Werks, aus dem Attribut **inscription** der CDA-Datenstruktur.
+
+* **Markierungen:** Weitere spezielle Markierungen auf einem Werk, aus dem Attribut **markings** der CDA-Datenstruktur.
+
+## Weitere potentielle Attribute
+
+Diese Attribute stellen optionale Werte dar, welche jedoch nur selten oder in einzelnen Datensätzen / Kategorien vorhanden sind:
+
+* **Top-100:** Gehört ein Werk zu den Top-100? Aus dem Attribut **isBestOf** der CDA-Datenstrukturen. Nur bei Gemälden vorhanden.
+
+* **Auflage:** Die Auflage eines Werks, aus dem Attribut **classification.condition** der CDA-Datenstruktur. Nur bei Graphics / Drucken vorhanden.
+
+* **Beschreibung:** Eine Beschreibung des Werks, aus den Attributen **description** und **additionalTextInformation** der CDA-Datenstruktur. Gehört zu den näheren Informationen, welche ggf. besser nur im CDA angezeigt weden.
