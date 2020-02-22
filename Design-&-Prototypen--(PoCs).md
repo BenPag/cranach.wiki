@@ -28,9 +28,9 @@ Die Visualisierung der Werke bildet den Hauptaspekt des Zeitstrahls. Im Gegensat
 ### Interaktionen
 
 #### Datenpunkte
-* **Hover:** Bei einer Hover-Aktion soll der jeweilige Datenpunkt durch einen Größenzuwachs und das Ausgrauen der Punkte anderer Kategorien hervorgehoben werden. Zudem soll eine Informationskarte zu dem jeweiligen Werk erscheinen. Wichtige Informationen sind hier der Titel des Werks, dessen Kategorie und ein Bild des Werks. Damit diese Informationskarte nicht zu überfüllt wirkt, sollten neben diesen Informationen maximal 3-4 weitere Attribute angezeigt werden. Da unterschiedlichste Stakeholder mit ebenso unterschiedlichen Informationswünschen in dieser Anwendung berücksichtigt werden müssen, sollte die Kombination der angezeigten Informationen hierbei von dem Nutzer angepasst werden können (z.B. über einen Einstellungs-Reiter in der [Navigation](#nav)). Wichtige Attribute eines Werks sind [hier]() definiert.
+* **Hover:** Bei einer Hover-Aktion soll der jeweilige Datenpunkt durch einen Größenzuwachs und das Ausgrauen der Punkte anderer Kategorien hervorgehoben werden. Zudem soll eine Informationskarte zu dem jeweiligen Werk erscheinen. Wichtige Informationen sind hier der Titel des Werks, dessen Kategorie und ein Bild des Werks. Damit diese Informationskarte nicht zu überfüllt wirkt, sollten neben diesen Informationen maximal 3-4 weitere Attribute angezeigt werden. Da unterschiedlichste Stakeholder mit ebenso unterschiedlichen Informationswünschen in dieser Anwendung berücksichtigt werden müssen, sollte die Kombination der angezeigten Informationen hierbei von dem Nutzer angepasst werden können (z.B. über einen Einstellungs-Reiter in der [Navigation](#nav)). Wichtige Attribute eines Werks sind [hier](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute) definiert. Als Grundeinstellung sollten **Entstehungszeit**, **Künstler** und **Auftraggeber** genutzt werden. Aufgrund der [Stakeholder-Tabelle](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) können zudem vorgefertigte Templates erstellt werden, welche einem Nutzer die Auswahl erleichtern.
 
-* **Click:** Ein Klick auf den Datenpunkt soll die [Gallerie](#gallerie) der zugehörigen Kategorie öffnen und zu der Informationskarte des Werks "scrollen".
+* **Click:** Ein Klick auf den Datenpunkt soll die [Galerie](#galerie) der zugehörigen Kategorie öffnen und zu der Informationskarte des Werks "scrollen".
 
 #### <a name="graph-werke"></a>Graph / Zeitstrahl
 Sämtliche Aktionen in dieser Grafik müssen mit der [Grafik der Ereignisse](#ereignisse) synchronisiert werden.
@@ -43,7 +43,7 @@ Sämtliche Aktionen in dieser Grafik müssen mit der [Grafik der Ereignisse](#er
 * **Click:** Wird auf eine Kategorie in der Legende geklickt, so wird diese Kategorie aus der Visualisierung entfernt und der Legendenpunkt ausgegraut. Bei wiederholtem Klick erscheint diese Kategorie wieder. So können gezielte Eingrenzungen vorgenommen werden um die Übersichtlichkeit der Visualisierung durch das entfernen unbenötigter Informationen zu steigern.
 
 ### Bemerkungen
-Die größte Herausforderung stellt hier die Performance der Visualisierung dar. Wird diese aktualisiert, so sollte auf Animationen und andere zusätzliche Berechnungen verzichtet werden. Unter diesem Aspekt stellt auch die Anpassung der Datenpunkte bei einem Zoom eine Herausforderung dar. Hier muss bestimmt werden, ab wann Werke direkt in diesen Datenpunkten angezeigt werden können und wie das dynamische Laden der Bilder effizient geschehen kann. Höchste Priorität hat hierbei die verzugsfreie Anzeige von Änderungen, sowie die Synchronisation mit den anderen Strukturelementen.
+Die größte Herausforderung stellt hier die Performance der Visualisierung dar. Wird diese aktualisiert, so sollte auf Animationen und andere zusätzliche Berechnungen verzichtet werden. Unter diesem Aspekt stellt auch die Anpassung der Datenpunkte bei einem Zoom eine Herausforderung dar. Hier muss bestimmt werden, ab wann Bilder der Werke direkt in diesen Datenpunkten angezeigt werden können und wie das dynamische Laden der Bilder effizient geschehen kann. Zudem dürfen die Datenpunkte Funktionen wie Zoom und Pan nicht beeinträchtigen. Höchste Priorität hat hierbei die verzugsfreie Anzeige von Änderungen, sowie die Synchronisation mit den anderen Strukturelementen.
 
 Eine weitere Herausforderung ist die Darstellung von interaktiven Möglichkeiten. Ein Nutzer sollte ohne textuelle Hilfestellung alle Interaktionsmöglichkeiten verstehen und nutzen können. Um der Visualisierung soviel Fläche wie nur möglich zuordnen zu können, sollten solche Hinweise möglichst nicht durch weitere Elemente geschehen, sondern durch bestehende Elemente und deren Zusammenspiel hervor gehen.
 
@@ -102,9 +102,31 @@ Dieses Element wurde als PoC bereits besonders detailliert umgesetzt und kann, b
 </kbd>
 
 ### Bedeutung und Darstellung
+Die Navigationsleiste bietet Zugang zu allen Navigationspunkten und Einstellungspunkten. Hierzu zählen die Suche, Filter, ein Reset-Knopf, die [Galerien](#galerie) der unterschiedlichen Kategorien, einer Information und möglichen weiteren Navigationspunkten. Sie muss zu jeder Zeit erreichbar sein. Im neuen Design des CDA erscheinen ausgewählte Inhalte / Seiten stets von der rechten Seite, sodass sich diese Navigationsleiste auch auf dieser Seite der Anwendung befindet und darin gewählte Inhalte ebenfalls von rechts hinein bewegen.
 
+### Interaktionen
+* **Hover:** Bei einem Hover sollte der jeweilige Navigationspunkt hervorgehoben werden.
+* **Click:** Der aktivierte Navigationspunkt wird farblich oder durch die Veränderung des jeweiligen Icons hervorgerufen. Die auf den Klick folgende Aktion variiert je nach ausgewähltem Punkt.
+	* **Suche:** Es öffnet / schließt sich der Such-Reiter (siehe Bild), in welchem dem Nutzer eine Volltextsuche, sowie weitere gezielte Suchen für unterschiedliche Attribute eines Werks angeboten werden (alle benötigten Suchen sind [hier](https://github.com/BenPag/cranach/wiki/Filter,-Suche-&-Anreicherungen) einsehbar). Ist ein anderer Reiter der Navigation aktiv, so wird dieser zuvor geschlossen. Sobald Suchfelder befüllt und somit aktiviert wurden, so ist die Anzahl aktiver Suchen über dem Navigationssymbol anzuzeigen. Auf diese Weise erhält ein Nutzer stets Feedback darüber, dass seine Anzeige eingegrenzt wurde. Überschreiten die angebotenen Suchen die verfügbare vertikale Fläche, so muss der Reiter vertikal scrollbar sein.
+	* **Filter:** Es öffnet / schließt sich der Filter-Reiter (siehe Bild), in welchem dem Nutzer unterschiedliche Filter, z.B. nach Kategorien oder einer Zeitspanne, angeboten werden (alle benötigten Filter sind [hier](https://github.com/BenPag/cranach/wiki/Filter,-Suche-&-Anreicherungen) einsehbar). Ist ein anderer Reiter der Navigation aktiv, so wird dieser zuvor geschlossen. Sobald Filter genutzt wurden, so ist die Anzahl aktiver Filter über dem Navigationssymbol anzuzeigen. Auf diese Weise erhält ein Nutzer stets Feedback darüber, dass seine Anzeige eingegrenzt wurde. Überschreiten die angebotenen Filter die verfügbare vertikale Fläche, so muss der Reiter vertikal scrollbar sein.
+	* **Reset:** Alle Filter und Suchen werden zurückgesetzt.
+	* **Kategorien:** Diese Navigationsreiter stellen die vorhandenen Kategorien von Werken dar. Für eine Zuordnung müssen sie somit die Kategoriefarbe aufgreifen. Weiterhin stellen sie die momentane Anzahl aktiver / nicht herausgefilterter Werke dieser Kategorie dar. In der Visualisierung erscheinen Werke in Abhängigkeit von ihrer Entstehungszeit mehrfach, sodass ein Nutzer die genaue Anzahl momentaner Werke über diese Reiter stets erkennen muss. Bei einem Klick öffnet / schließt sich die [Galerie](#galerie) der jeweiligen Kategorie. 
+	* **Information:** Im momentanen Design erscheint ein Overlay, jedoch sollte auch hier ein Reiter erscheinen wie bei den Filtern und der Suche, um ein einheitliches Design zu gewährleisten. Dieser Informationsreiter erläutert Interaktionsmöglichkeiten und die Bedeutung der einzelnen Elemente (für den Fall, dass ein Nutzer dies nicht aus dem Kontext schließen kann).
+	* **Einstellungen:** Dieser Navigationspunkt ist im momentanen Design noch nicht vorhanden. Hier erscheint ein Reiter, über welchen sich beispielsweise die Informationskombinationen für Galerie-Karten und Hover-Informationskarten der Visualisierung vornehmen lassen. Attribute, welche hierfür angeboten werden sollten, können [hier](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute) eingesehen werden. Weiterhin könnte sich hier ein Knopf für den Wechsel zwischen einem hellen und einem dunklen Design und Knöpfe für ähnliche Aktionen befinden.
+
+### Bemerkungen
+Es sollte zu jeder Zeit nur ein Navigationspunkt aktiv / geöffnet sein. Wird ein Galerie-Reiter geöffnet, so sollte sich der bisher aktive Galerie-Reiter schließen. Die Suche und Filter sollten sich jedoch auch bei geöffneter Galerie nutzen lassen, da sie hier für eine gezielte Suche benötigt werden. Wichtig ist die stetige Synchronisation mit den Visualisierungen. So wird bei einem Zoom beispielsweise auch der Zeitspannen-Filter angepasst. Eine Verzögerung der Aktualisierung sollte weitestgehend verrmieden werden.
+
+
+# <a name="galerie"></a>Galerie
+
+<kbd>
+  <img src="images/galerie.png">
+</kbd>
+
+### Bedeutung und Darstellung
 
 ### Interaktionen
 
-# <a name="gallerie"></a>Gallerie
+### Bemerkugen
 sortingNumber
