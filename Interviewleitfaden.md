@@ -1,3 +1,5 @@
+Um ein erstes Verständnis der Domäne zu erhalten, wurden anfängliche Interviews mit verschiedenen Stakeholdern geführt. Zu diesem Zweck wurde ein Interviewleitfaden entwickelt, mit dem das Themengebiet möglichst breitgefächert abgedeckt werden kann und ein erster Fokus gefunden wird.
+
 # Allgemeines
 
 * Kennen Sie vergleichbare Projekte?

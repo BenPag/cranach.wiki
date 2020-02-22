@@ -1,3 +1,5 @@
+Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert und priorisiert werden. Diese basieren auf Vorüberlegungen sowie Interviews mit verschiedenen Stakeholdern. Die Priorisierung erfolgt anhand der Kategorien "muss", "sollte" und "kann", wobei im Folgenden nur die wichtigsten Anforderungen ("muss") spezifiziert werden. Der Fokus des Konzepts wird auf die Erfüllung dieser Anforderungen gelegt.
+
 # Funktional
 
 ## Allgemein
