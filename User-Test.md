@@ -1,3 +1,5 @@
+Um den verbesserten Prototyp weiter zu verifizieren, wurde ein User Test mit Prof. Dr. Gunnar Heydenreich durchgeführt. Dieser hatte den Prototyp zur Grundlage, der im Rahmen des Design Sprints drei User Tests unterzogen wurde und daraufhin mithilfe der User Test Ergebnisse überarbeitet wurde. Dazu wurde der User Test Leitfaden verwendet, in erster Linie wurde jedoch auch ein Fokus auf den Gesamteindruck sowie bereits identifizierte Problemstellen gelegt. Auch die Funktionalitäten, die in den vorangegangenen User Tests am häufigsten kritisiert wurden, sollten hierbei genau betrachtet werden.
+
 # Gunnar Heydenreich
 
 Der Prototyp macht einen sehr guten Eindruck und überzeugt durch Übersichtlichkeit, eine geeignete Farbwahl und einer selbsterklärenden Herangehensweise. Beim Testen fielen einige Dinge besonders positiv und andere eher negativ auf, außerdem wurden gemeinsam Verbesserungsvorschläge erarbeitet.
