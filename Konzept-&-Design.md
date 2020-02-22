@@ -60,6 +60,8 @@ Die größte Herausforderung stellt hier die Performance der Visualisierung dar.
 
 Eine weitere Herausforderung ist die Darstellung von interaktiven Möglichkeiten. Ein Nutzer sollte ohne textuelle Hilfestellung alle Interaktionsmöglichkeiten verstehen und nutzen können. Um der Visualisierung soviel Fläche wie nur möglich zuordnen zu können, sollten solche Hinweise möglichst nicht durch weitere Elemente geschehen, sondern durch bestehende Elemente und deren Zusammenspiel hervor gehen.
 
+Es kann zudem überlegt werden, ob die Hover-Informationskarten mit den [Galerie-Karten](#galerie) abgestimmt werden, sie also identisch aussehen. Dies hätte den Vorteil eines harmonischeren und abgestimmteren Gesamteindruckes. Da diese Karten jedoch etwas mehr Fläche in Anspruch nehmen, muss hier getestet werden, ob die verfügbare Fläche der Visualisierung ausreichend ist. Die Interaktion mit der Visualisierung darf hierdurch nicht beeinträchtigt werden.
+
 ## <a name="ereignisse"></a>Visualisierung der Ereignisse
 
 <kbd>

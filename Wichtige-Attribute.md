@@ -2,7 +2,7 @@ Nicht jedes Attribut der CDA-Datenstrukturen muss dargestellt werden. Ziel der A
 
 ## Hauptattribute für eine Darstellung
 
-* **ID:** Die einzigartige ID des Werks, aus dem Attribut **objectId** der CDA-Datenstruktur.
+* **ID:** Die einzigartige ID des Werks, aus dem Attribut **objectId** der CDA-Datenstruktur. Lediglich für technische Implementierung.
 
 * **Kategorie:** Die Kategorie des Werks, aus dem Attribut **classification.classification** der CDA-Datenstruktur.
 
@@ -16,7 +16,7 @@ Nicht jedes Attribut der CDA-Datenstrukturen muss dargestellt werden. Ziel der A
 
 * **Auftraggeber:** Der ursprüngliche Auftraggeber des Werks, aus dem Attribut **???** der CDA-Datenstruktur.
 
-* **Künstler:** Der Ersteller / Künstler des Werks, aus den Attributen **involvedPersons** und **involvedPersonsNames** der CDA-Datenstruktur. Das Attribut **role** der Person muss Künstler / Artist sein.
+* **Künstler:** Der Ersteller / Künstler des Werks, aus den Attributen **involvedPersons** und **involvedPersonsNames** der CDA-Datenstruktur. Das Attribut **role** der Person muss Künstler / Artist sein. Es können mehrere Künstler vorhanden sein.
 
 * **Entstehungszeit:** Die Daten, von wann bin wann ein Werk entstanden ist bzw. hätte entstehen können, aus dem Attribut **dating** der CDA-Datenstruktur.
 
