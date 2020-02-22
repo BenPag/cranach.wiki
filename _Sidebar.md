@@ -2,7 +2,7 @@
 * [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
 * [Stakeholder](https://github.com/BenPag/cranach/wiki/Stakeholder)
 * [Anforderungen](https://github.com/BenPag/cranach/wiki/Anforderungen)
-* [Design & Prototyp / PoC's](https://github.com/BenPag/cranach/wiki/Design-&-Prototypen--(PoCs)) 
+* [Konzept & Design](https://github.com/BenPag/cranach/wiki/Konzept-&-Design) 
 * [Architektur & Technologie-Stack](https://github.com/BenPag/cranach/wiki/Architektur-&-Technologie-Stack)
 * [Fazit / Ausblick](https://github.com/BenPag/cranach/wiki/Fazit)
 
