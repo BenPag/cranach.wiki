@@ -170,7 +170,7 @@ benötigt, da sie nicht in Gänze auf der Karte visualisiert werden können.
 
 * **Bild Click:** Das Bild wird über ein Modal im Vollbild angezeigt.
 
-### Bemerkugen
+### Bemerkungen
 Die Sortierung der Werke könnte über einen weiteren Navigationspunkt angeboten werden. Als Anhaltspunkt für die anfängliche Sortierung kann hier das **sortingNumber**-Attribut der CDA-Datenstruktur genommen werden.
 
 Spezielle Herausforderungen stellen hier die Bilder der Werke dar. Diese zu laden kann zu unerwünschten Verzögerungen führen, sodass eine geeignet Strategie mit Lazy-Loading gefunden werden muss. Weiterhin muss ermittelt werden, welche Bildausschnitte sichtbar sein sollten bzw. wie Bilder zu integrieren / darzustellen sind.
