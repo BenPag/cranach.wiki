@@ -1,3 +1,5 @@
+Im Folgenden werden die weniger priorisierten Anforderungen aufgelistet. Diese können in die Kategorien "sollte" und "kann" aufgeteilt werden, wobei "kann" weniger priorisiert wird als "sollte". Die Erfüllung dieser Anforderungen ist erst zu fokussieren, wenn alle Anforderungen der Kategorie "muss" vollständig erfüllt sind.
+
 # Funktional
 
 ## Wichtige Informationen
