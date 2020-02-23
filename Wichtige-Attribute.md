@@ -24,18 +24,18 @@ Nicht jedes Attribut der CDA-Datenstrukturen muss dargestellt werden. Ziel der A
 
 * **Besitzer:** Der momentane Besitzer des Werks, aus dem Attribut **owner** der CDA-Datenstruktur.
 
-* **Signatur:** Die Signatur des Werks, aus dem Attribut **signature** der CDA-Datenstruktur.
-
-* **Inschrift:** Die Inschrift des Werks, aus dem Attribut **inscription** der CDA-Datenstruktur.
-
-* **Markierungen:** Weitere spezielle Markierungen auf einem Werk, aus dem Attribut **markings** der CDA-Datenstruktur.
-
 ## Weitere potentielle Attribute
 
-Diese Attribute stellen optionale Werte dar, welche jedoch nur selten oder in einzelnen Datensätzen / Kategorien vorhanden sind:
+Diese Attribute stellen optionale Werte dar, welche jedoch nur selten oder in einzelnen Datensätzen / Kategorien vorhanden sind oder nur für sehr spezifische Personen interressant sein könnten:
 
 * **Top-100:** Gehört ein Werk zu den Top-100? Aus dem Attribut **isBestOf** der CDA-Datenstrukturen. Nur bei Gemälden vorhanden.
 
 * **Auflage:** Die Auflage eines Werks, aus dem Attribut **classification.condition** der CDA-Datenstruktur. Nur bei Graphics / Drucken vorhanden.
 
 * **Beschreibung:** Eine Beschreibung des Werks, aus den Attributen **description** und **additionalTextInformation** der CDA-Datenstruktur. Gehört zu den näheren Informationen, welche ggf. besser nur im CDA angezeigt weden.
+
+* **Signatur:** Die Signatur des Werks, aus dem Attribut **signature** der CDA-Datenstruktur.
+
+* **Inschrift:** Die Inschrift des Werks, aus dem Attribut **inscription** der CDA-Datenstruktur.
+
+* **Markierungen:** Weitere spezielle Markierungen auf einem Werk, aus dem Attribut **markings** der CDA-Datenstruktur.
