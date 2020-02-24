@@ -13,4 +13,29 @@ Der Vorteil des Projektes ergibt sich eindeutig aus der bereits vorhandenen Date
 
 (Bild noch hinzufügen!)
 
-Zu Beginn wurden verschiedene Funktionen, welche im Business Modell behandelt wurden, in die Spalten "Analogs" und "Antilogs" einsortiert. Hierbei werden nur Punkte behandelt welche sich als neu für die Gruppe herausstellen. Die Spalte "Analogs" umfasst dabei alles was von anderen Produkten gelernt werden kann und sich bereits als funktionsfähig heraus gestellt hat. Besonders nennenswert ist hier die Verknüpfung von verschiedenen Datensätzen innerhalb verschiedener Wikipedia Artikel. Die Spalte "Antilogs" umfasst alles was neu auf dem Markt ist und nicht durch anderen Produkte gelernt werden kann. Zusätzlich werden alle Punkte hier über die X-Achse nach ihrer Unsicherheit und über die Y-Achse nach ihrer Wichtigkeit angeordnet. Einer der wichtigsten Punkte ist hierbei "Verwaltung von Daten" behandelt. Dieses Problem ergibt sich aus der großen Menge an Datensätzen. Die Anti
+Zu Beginn wurden verschiedene Funktionen, welche im Business Modell behandelt wurden, in die Spalten "Analogs" und "Antilogs" einsortiert. Hierbei werden nur Punkte behandelt welche sich als neu für die Gruppe herausstellen. Die Spalte "Analogs" umfasst dabei alles was von anderen Produkten gelernt werden kann und sich bereits als funktionsfähig heraus gestellt hat. Besonders nennenswert ist hier die Verknüpfung von verschiedenen Datensätzen innerhalb verschiedener Wikipedia Artikel. Die Spalte "Antilogs" umfasst alles was neu auf dem Markt ist und nicht durch anderen Produkte gelernt werden kann. Zusätzlich werden alle Punkte hier über die X-Achse nach ihrer Unsicherheit und über die Y-Achse nach ihrer Wichtigkeit angeordnet. Einer der wichtigsten Punkte ist hierbei "Verwaltung von Daten" behandelt. Dieses Problem ergibt sich aus der großen Menge an Datensätzen. Innerhalb der "Antilogs" gibt es zudem noch den Bereich "Test Focus", in welche, die Punkte aufgenommen werden, welche eine hohe Unsicherheit besitzen aber dennoch sehr wichtig für das Projekt sind. Hierbei wurde die Darstellung, Strukturierung und die allgemeine Navigation festgelegt.
+Aus den Spalten "Analogs" und "Antilogs" wurden dann Fragen und Hypothesen abgeleitet. Diese sollten mit Hilfe von Experimenten beantwortet werden. 
+Der Fokus lag hier auf den Fragen:
+
+* Wie kann eine Verknüpfung von Quellen / Daten / historischem Kontext umgesetzt werden? 
+* Wie können die Daten übersichtlich und benutzerorientiert dargestellt und strukturiert werden?
+
+Als Experimente wurden hier ein Proof of Concept und die Anfertigung eine Papier-Prototypen mit anschließenden Experteninterviews festgelegt. 
+
+
+**Lean Offerings**
+
+(Bild noch hinzufügen!)
+
+Beim letzten Template handelt es sich um "Lean Offerings", welches sich mit Anforderungen den Anforderungen eines Prototypen befasst. Zu Beginn müssen  Hypothesen / Fragen des vorherigen Templates ausgewählt werden, welche nur durch die Realisierung eines Prototypen beantwortet werden können.
+Hierzu wurden folgende Hypothesen / Fragen ausgewählt:
+
+* Wie kann eine Verknüpfung von Quellen / Daten / historischem Kontext umgesetzt werden? 
+* Ist eine automatische Generierung von Tags anhand der vorhandenen Daten möglich?
+* Wie können die Daten übersichtlich, individualisierbar und benutzerorientiert dargestellt und strukturiert werden?
+
+Im Anschluss wurden die zugehörigen funktionalen Anforderungen aufgestellt. Wichtig sind hierbei 
+
+
+
+ 
