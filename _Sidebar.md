@@ -7,8 +7,8 @@
 * [Fazit / Ausblick](https://github.com/BenPag/cranach/wiki/Fazit)
 
 ### Weitere Artefakte
-* [Business Design Workshop](https://github.com/BenPag/cranach/wiki/Business-Design-Workshop)
 * [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming)
+* [Business Design Workshop](https://github.com/BenPag/cranach/wiki/Business-Design-Workshop)
 * [Vollständige Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
 * [Anforderungen](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Anforderungen)
 * [Interviewleitfaden](https://github.com/BenPag/cranach/wiki/Interviewleitfaden)
