@@ -1,12 +1,16 @@
-**Einleitung**
-
 # Erkenntnisse
 
 ## Wichtigste Stakeholder
 
+- Kunstlaien
+- Restauratoren
+
 ## Wichtigste Anforderungen
 
 ## Wichtigste Herausforderungen
+
+- Übersichtlichkeit
+- Performance
 
 ## Design und Prototyp
 
@@ -14,4 +18,5 @@
 
 # Ausblick
 
-- Galerie und Navigation überdenken
+- Galerie
+- Navigation
