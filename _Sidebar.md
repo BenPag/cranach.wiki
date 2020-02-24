@@ -18,3 +18,4 @@
 * [Datenstrukturen der CDA API](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API)
 * [Wichtige Attribute](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute)
 * [Filter & Suche](https://github.com/BenPag/cranach/wiki/Filter-&-Suche)
+* [Weitere Funktionen und Anreicherungen](https://github.com/BenPag/cranach/wiki/Weitere-Funktionen-&-Anreicherungen)
