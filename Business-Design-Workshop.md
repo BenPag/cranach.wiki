@@ -34,7 +34,16 @@ Hierzu wurden folgende Hypothesen / Fragen ausgewählt:
 * Ist eine automatische Generierung von Tags anhand der vorhandenen Daten möglich?
 * Wie können die Daten übersichtlich, individualisierbar und benutzerorientiert dargestellt und strukturiert werden?
 
-Im Anschluss wurden die zugehörigen funktionalen Anforderungen aufgestellt. Wichtig sind hierbei 
+Im Anschluss wurden die zugehörigen funktionalen Anforderungen aufgestellt. Wichtig sind hierbei besonders die "Must haves". 
+Dazu zählen:
+* Eine strukturierte und übersichtliche Darstellung von Informationen
+* Eine Suchfunktion anhand verschiedener Kriterien
+* Verknüpfung von Bildern mit Bildinformationen
+* Verknüpfung von Bildern mit historischen Bildinformationen
+
+Die wichtigsten Anforderungen entsprechen der ursprünglichen Vision des Projektes und gehen unter anderem aus den Ergebnissen des "Business Model" hervor. 
+
+![Bild](https://github.com/BenPag/cranach/blob/master/wiki/docs/Cranach%20User%20Tests.pdf)
 
 
 
