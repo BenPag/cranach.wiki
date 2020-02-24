@@ -6,7 +6,7 @@ Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert 
 
 * Das System muss dem Nutzer die Möglichkeit bieten, eine Suche auf Grundlage eines Volltextes durchzuführen.
 * Das System muss dem Nutzer die Möglichkeit bieten, eine Suche auf Grundlage einzelner Attribute durchzuführen.
-* Das System muss fähig sein, historische Ereignisse mit weiteren Daten anzureichern.
+* Das System muss fähig sein, Elemente mit weiteren kontextbezogenen Daten anzureichern.
 * Das System muss dem Nutzer die Möglichkeit bieten, biografische Details der wichtigsten Akteure einzusehen.
 * Das System muss fähig sein, unterschiedliche Werktypen in einer gemeinsamen Ansicht bereitzustellen.
 * Das System muss dem Nutzer die Möglichkeit bieten, ohne Umwege die Details einzusehen.
@@ -62,7 +62,7 @@ Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert 
 ## Rahmenbedingungen
 
 * Das System muss fähig sein, als Ergänzung des CDA genutzt zu werden.
-* Das System muss fähig sein, den gegeben Styleguide des CDA zu befolgen.
+* Das System muss fähig sein, den gegebenen Styleguide des CDA zu befolgen.
 * Das System muss dem Nutzer die Möglichkeit bieten, eine Weiterleitung zum CDA zu nutzen um weiterreichende Informationen zu einem Werk zu erhalten.
 * Das System muss fähig sein, einen Zeitstrahl darzustellen.
 * Das System muss fähig sein, eine Anreicherung auf der allgemeinen Kontextebene durchzuführen.
