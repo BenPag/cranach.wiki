@@ -74,6 +74,17 @@ Werke werden zu unterschiedlichen Zwecken und für die Verwendung in variirenden
 
 Dieser Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier der Zweck eines Weks im Fließtext erwähnt werden kann.
 
+### Top 100:
+Als Nutzer kann man schnell von der Anzahl der Datenpunkte übermannt und abgeschreckt werden. Hier sollte eine Möglichkeit bestehen, die Auswahl schnell auf die prägnantesten Werke zu reduzieren. Gerade als Kunstlaie bietet dies einen einfacheren Zugang zu dieser Thematik.
+
+Dieser Filter kann auf das **isBestOf**-Attribut der CDA-Datenstruktur zugreifen und jene Werke mit dem Wert "false" herausfiltern.
+
+
+### Untersuchungstechniken & Bestandteile
+Das CDA bietet bereits zwei Filter zu Untersuchungstechniken und den Bestandteilen eines Werks. Diese sind jedoch vorwiegend auf Kunstexperten ausgelegt, da sie ohne Vorkenntnisse keinerlei Informationsgewinn darstellen. Sie können übernommen werden, besitzen unter den Filtern jedoch eine geringere Priorität.
+
+Diese Filter können auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier Hinweise im Fließtext erwähnt werden können. Die Art des Bestandteils wird jedoch auch oft in anderen Attributen erwähnt, sodass hier alle Felder mit Fließtext überprüft werden sollten.
+
 ## Suche
 Aufgrund der Masse an Daten und ihren möglichen Ausprägungen können nicht alle Alternativen pro Filter aufgelistet werden. Deshalb sollten für den Großteil dieser Filter auch Suchfelder angeboten werden, welche eine noch gezieltere und flexiblere Suche ermöglichen, sowie die Kombination mehrerer Suchfelder / -begriffe. Ebenso gibt es viele Felder in dem Datensatz, welche keine ersichtlichen Gemeinsamkeiten teilen, jedoch auch einen Nährwert für die Durchsuchung bieten. Dies sind vorwiegend Attribute mit Fließtext. 
 
