@@ -2,7 +2,7 @@ Nicht jedes Attribut der CDA-Datenstrukturen muss dargestellt werden. Ziel der A
 
 ## Hauptattribute für eine Darstellung
 
-* **ID:** Die einzigartige ID des Werks, aus dem Attribut **objectId** der CDA-Datenstruktur. Lediglich für technische Implementierung.
+* **ID / Inventory Number:** Einzigartige IDs des Werks, aus den Attributen **objectId** und **inventoryNumber** der CDA-Datenstruktur. Vorwiegend für technische Implementierungen, jedoch auch für die Anzeige und Filter / Suchen geeignet.
 
 * **Kategorie:** Die Kategorie des Werks, aus dem Attribut **classification.classification** der CDA-Datenstruktur.
 

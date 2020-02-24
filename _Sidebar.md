@@ -16,4 +16,4 @@
 * [User Test](https://github.com/BenPag/cranach/wiki/User-Test)
 * [Datenstrukturen der CDA API](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API)
 * [Wichtige Attribute](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute)
-* [Filter, Suche & Anreicherung](https://github.com/BenPag/cranach/wiki/Filter,-Suche-&-Anreicherungen)
+* [Filter & Suche](https://github.com/BenPag/cranach/wiki/Filter-&-Suche)

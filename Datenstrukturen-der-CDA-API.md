@@ -97,7 +97,7 @@ Hier fehlen momentan noch die Links zu den Bilddateien. Diese werden jedoch noch
 * **isBestOf: Boolean** -> Gehört das Gemälde zu den “Top 100” ?
 
 # Graphics
-Graphics gibt es in zwei unterschiedlich benannten JSON-Dateien, Real und Virtual. Real steht hierbei für die (Druck-) Vorlagen, wobei Virtual die gedruckten Grafiken darstellt. Bei den Strukturen von Real und Virtual sind leichte Unterschiede der Enum-Werte zu finden (dennoch werden sie unten zusammengefasst, die Unterschiede jedoch genannt). Für eine Visualisierung werden hiervon vorwiegend die Real-Versionen interessant sein, da die Verbindung zu den Virtual-Versionen bereits im CDA geschaffen wurden und so Dopplungen vermieden werden.
+Graphics gibt es in zwei unterschiedlich benannten JSON-Dateien, Real und Virtual. Virtual steht hierbei für die (Druck-) Vorlagen, wobei Real die gedruckten Grafiken darstellt. Bei den Strukturen von Real und Virtual sind leichte Unterschiede der Enum-Werte zu finden (dennoch werden sie unten zusammengefasst, die Unterschiede jedoch genannt). Für eine Visualisierung werden hiervon vorwiegend die Virtual-Versionen interessant sein, da die Verbindung zu den Real-Versionen bereits im CDA geschaffen wurde und so Dopplungen vermieden werden. Zudem beinhalten die Real-Versionen meist keine Bildreferenzen, sodass eine Darstellung nicht möglich wäre. Da jedoch einige der Attribute nur in einem der beiden Datensätze vorhanden ist, muss zunächst eine Zusammenführung zu vollständigen Datensätzen vorgenommen werden. Hier sollten die Virtual-Werke als Grundlage genommen werden. Fehlen hier Attribute, so sollten diese aus dem entsprechenden Werk der Real-Version entnommen und angereichert werden.
 
 ## Unterschiede zu Paintings:
 * Root-Attribute secondaryReferences und isBestOf fehlen.
@@ -199,7 +199,7 @@ Könnte für Anreicherungen nützlich sein (wenn Informationen Filterbar sind)
 	* **element: String? / Enum?** -> Wenn vorhanden immer “Maßstab CDA” / Oft vorhanden / Scheint weniger interessant zu sein
 	* **width: String?** -> Bei Real nie vorhanden (“0.00” oder null), bei Virtual 2 Mal (ansonsten “0.00” oder null)
 	* **height: String?** -> Bei Real ca zur Hälfte vorhanden, bei Virtual meist (ansonsten wie bei width)
-* **images: Array?** -> Bilder zu diesem Werk
+* **images: Array?** -> Bilder zu diesem Werk / Bei Real sehr selten vorhanden.
 	* **infos: Object**
 	* **maxDimensions: Object**
 		* **width: Number** -> In Pixel
