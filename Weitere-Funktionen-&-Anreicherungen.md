@@ -21,7 +21,7 @@ Im Konzept wude bisher vorwiegend die Anreicherung des allgemeinen Kontexts foku
 ### Wert
 Der Wert eines Werks ist für Kunstlaien, als auch Kunstexperten interessant sein. Hier gilt es eine Möglichkeit zu finden, diesen Wert anzureichern, da diesbezüglich keinerlei Informationen im Datensatz vorhanden sind. 
 
-### Austellungsverlauf
+### Ausstellungsverlauf
 Aus den Attributen **exhibitionHistory** und **locations** lässt sich die Austellungs-Historie eines Werks erschließen. Dieser Verlauf könnte mithilfe einer Karte angezeigt / veranschaulicht werden.
 
 ### Aktuelle Literatur & Forschung
