@@ -10,7 +10,7 @@ Nicht jedes Attribut der CDA-Datenstrukturen muss dargestellt werden. Ziel der A
 
 * **Bild:** Ein Bild des Werks, aus dem Attribut **images** der CDA-Datenstruktur.
 
-* **Medium:** Das Material / Medium des Werks, aus dem Attribut **medium** der CDA-Datenstruktur.
+* **Medium:** Das Material / Medium des Werks, aus dem Attribut **medium** der CDA-Datenstruktur. Bei Grafiken oft im Attribut-**objectName**.
 
 * **Aufenthaltsort:** Der momentane Aufenthaltsort des Werks, aus dem Attribut **locations** oder **repository** der CDA-Datenstruktur.
 
