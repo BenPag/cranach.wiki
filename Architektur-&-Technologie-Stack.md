@@ -31,5 +31,3 @@ Allgemein ist für die im Konzept genannten Anforderungen eine einfache Client-S
 ### Bestandteile
 
 ### Technologiestack
-
-Sämtliche Abschnitte des Frontends müssen hierbei synchronisiert werden und basieren auf derselben Datenbasis, sodass eine Microfrontend
