@@ -47,9 +47,9 @@ Folgend werden alle für das Konzept benötigten Ressourcen aufgelistet und ihr 
 ```json
 [
   {
-    categoryName: "Name der Kategorie",
-    color: "Farbe der Kategorie",
-    data: [Werk-Objekt]
+    "categoryName": "Name der Kategorie",
+    "color": "Farbe der Kategorie",
+    "data": [{ }] // Werk-Objekte
   }
 ]
 ```
@@ -73,12 +73,12 @@ Diese Ressource stellt die Ereignisse der allgemeinen Kontextanreicherung dar. H
 ```json
 [
   {
-    eventType: "Name des Akteurs",
-    color: "Farbe der Ereignisse dieses Akteurs",
-    data: [
+    "eventType": "Name des Akteurs",
+    "color": "Farbe der Ereignisse dieses Akteurs",
+    "data": [
     	{
-    		x: "Datum des Ereignisses",
-    		title: "Beschreibung des Ereignisses"
+    		"x": "Datum des Ereignisses",
+    		"title": "Beschreibung des Ereignisses"
     	}
     ]
   }
@@ -100,10 +100,10 @@ Die in der Zeitspannen-Auswahl als Hintergrund zu nutzenden Werke. Neben der GET
 ```json
 [
   {
-    from: "Anfangsdatum der Erstellung",
-    to: "Anfangsdatum der Erstellung",
-    title: "Titel des Werks",
-    images: Objekt wie in der CDA-Datenstruktur,
+    "from": "Anfangsdatum der Erstellung",
+    "to": "Anfangsdatum der Erstellung",
+    "title": "Titel des Werks",
+    "images": { } // Objekt wie in der CDA-Datenstruktur,
   }
 ]
 ```
@@ -123,9 +123,9 @@ Die in der Zeitspannen-Auswahl als Hintergrund zu nutzenden Werke. Neben der GET
 ```json
 [
   {
-    categoryName: "KategorieName",
-    color: "KategorieFarbe",
-    data: [Werk-Objekt]
+    "categoryName": "KategorieName",
+    "color": "KategorieFarbe",
+    "data": [Werk-Objekt]
   }
 ]
 ```
