@@ -1,35 +1,5 @@
-# Erkenntnisse
+Im Allgemeinen zeigte sich das prototypenbasierte Vorgehen des Konzepts als sehr ergiebig. Durch die Menge an Feedback konnten Übereinstimmungen und Abweichungen in Bezug auf die verschiedenen Stakeholder identifiziert werden, wodurch das Konzept iterativ verbessert wurde. Aus diesem Grund ist der aktuelle Prototyp aus den Interviews gut gefestigt und mehrfach durch verschiedene Stakeholder verifiziert.
 
-- vorgehen mit prototypenbasierter Herangehensweise sehr ergiebig
-  - viel Feedback
-  - Übereinstimmungen/Abweichungen
-  - immer was neues
-- was wurde bisher gemacht (funktionstüchtiger Prototyp f. Interviews)
-  - vom Konzept gut geeignet und sicher
-  - Interviews haben gut verifiziert
-  - Verbesserungen
-    - Design (testweise)
-    - Überarbeitung anhand von Cranach Design
-    - Icondesign wichtig (kontextbezogen)
-  - Struktur & Design nochmal zusammenfassen
-    - Visualisierung
-    - performanter
-    - Navigationsleiste
-- Frontend lastiges Tool
-- kein schwerwiegendes Backend
-- größter Aufwand: Design
-- keine komplizierten Funktionen
-- jedes Strukturelement miteinander synchronisieren
-- mehr Überlegungen bei Anreicherungen u. Funktionen
-  - optional
-  - Favoriten, zusätzliche Ebene
+Bei der Verbesserung des Prototypen sollte der Fokus in erster Linie auf dem Design liegen, da dieses vorerst testweise umgesetzt wurde und im weiteren Verlauf anhand des Styleguides zum CDA angepasst werden muss. In diesem Rahmen ist vor allem die Auswahl der Icons wichtig, da diese kontextbezogen sein müssen und nicht standardisiert verwendet werden können. Des Weiteren gibt es Verbesserungsbedarf bei der Visualisierung, insbesondere bezüglich der Performanz und der Navigationsübersichtlichkeit. Da der Prototyp in seiner aktuellen Form sehr frontendlastig ist kein schwerwiegendes Backend beinhaltet, ist der größte Aufwand jedoch voraussichtlich bei der Verbesserung des Designs zu finden, das Übersichtlichkeit und eine große Datenmenge vereinbaren muss, während verschiedene Stakeholder gleichermaßen angesprochen werden. Weitere Möglichkeiten zur Umsetzung dieser Kriterien sind im Kapitel [Struktur & Design](https://github.com/BenPag/cranach/wiki/Struktur-&-Design) nachzulesen.
 
-# Ausblick
-
-- Galerie
-- Navigation
-- beispielhaft weitere Dinge nennen
-  - Favoriten
-  - Login (Mobile)
-  - Anpassung mobile Version
-- Anfang alle Endgeräte, durch Interviews: erstmal nur PC
+Zusätzlich zur Verbesserung der bisherigen Ergebnisse und Vorlagen gibt es außerdem einige zusätzliche Anreicherungen und Funktionalitäten, die für die Implementierung vorgesehen werden. Diese sind im Kapitel [Weitere Funktionen & Anreicherungen](https://github.com/BenPag/cranach/wiki/Weitere-Funktionen-&-Anreicherungen) sowie im Backlog zu finden.
