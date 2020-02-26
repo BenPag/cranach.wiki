@@ -107,7 +107,7 @@ Vorschaubilder, welche für eine Bildleiste genutzt werden können (z.B. für di
 * **404:** Es wurden keine Bilder gefunden (sollte jedoch nie auftreten).
 
 #### <u>/ metadata (GET)</u>
-Für eine Visualisierung benötigte Metadaten. Hierzu zählen die Angabe der maxamimal abzubildenden Zeitspanne, sowie Daten zu vorhandenen Kategorien und Ereignissen. Da diese von dem Datensatz abhängig sind, wird auch hier nur eine GET-Operation benötigt.
+Für eine Visualisierung benötigte Metadaten. Hierzu zählen die Angabe der maximal abzubildenden Zeitspanne, sowie Daten zu vorhandenen Kategorien und Ereignissen. Da diese von dem Datensatz abhängig sind, wird auch hier nur eine GET-Operation benötigt.
 
 ##### _Response:_
 ```jsonc
