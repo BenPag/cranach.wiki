@@ -40,61 +40,55 @@ In den meisten Anwendungen wird ein Adapter für die verwendete Datenbank benöt
 ### <a name="ressourcen"></a>Ressourcen
 Folgend werden alle für das Konzept benötigten Ressourcen aufgelistet und ihr Zweck sowie ihre Strukur beschrieben. Diese Auflistung ist noch sehr kurz, da noch keine Werk spezifischen Operationen benötigt werden. Weitere Ressourcen sind jedoch für einige Funktionen des [Ausblicks](https://github.com/BenPag/cranach/wiki/Weitere-Funktionen-&-Anreicherungen) benötigt und sollten dann bedacht und integriert werden.
 
-#### <u>/artworks (GET)</u>
-Über diese Ressource kann ein Nutzer alle überarbeiteten Werke erhalten, welche hierbei nach Kategorien eingeteilt sind. Da Werke stets dem CDA entnommen werden und keine manuelle Bearbeitung angedacht ist, reicht hier eine GET-Operation. 
+#### <u>/ works (GET)</u>
+Über diese Ressource kann ein Nutzer alle überarbeiteten Werke erhalten. Da Werke stets dem CDA entnommen werden und keine manuelle Bearbeitung angedacht ist, reicht hier eine GET-Operation. 
 
 ##### _Response:_
 ```json
 [
-  {
-    "categoryName": "Name der Kategorie",
-    "color": "Farbe der Kategorie",
-    "data": [{ }] // Werk-Objekte
-  }
+  	{ 
+  		// Objekt pro Werk
+	}
 ]
 ```
 Werk-Objekte setzen sich hierbei aus den [wichtigen Attributen für eine Dastellung](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute), den für [Suchen](https://github.com/BenPag/cranach/wiki/Filter-&-Suche) benötigten Attributen sowie dem **properties**-Attribut (siehe [hier](#processor)) zusammen, welches auf Filter optimierte Strings enthält.
 
 ##### _Query-Parameter:_
 * **category:** Die Ausgabe kann auf eine Kategorie beschränkt werden. Bei Performance-Problemen können so die Kategorien nacheinander geladen und visualisiert werden damit der Nutzer ein schnelles Feedback erhält. Ist dieser Parameter nicht angegeben, so werden alle Kategorien angefragt.
-* **Limit / Offset:** Eine Pagination um die Visualisierung schrittweise Laden zu können und so ein schnelleres Feedback zu ermöglichen. Das Limit definiert hierbei die maximale Anzahl an Werken pro Kategorie und das Offset ab welchem Index hierbei begonnen werden soll.
+* **Limit / Offset:** Eine Pagination um die Visualisierung schrittweise Laden zu können und so ein schnelleres Feedback zu ermöglichen. Das Limit definiert hierbei die maximale Anzahl an Werken und das Offset ab welchem Index hierbei begonnen werden soll. Kann für maximale Optimierung mit dem **category**-Parameter verbunden werden.
 
-Zusätzlich könnten hier weitere Filter-und Such-Begriffe übergeben werden, jedoch  sollten diese vorwiegend im Frontend getätigt werden, da die Übertragungsrate /-zeit eine Performance beeinträchtigen könnte.
+Zusätzlich könnten hier weitere Filter-und Such-Begriffe übergeben werden, jedoch  sollten Filter und Suchen vorwiegend im Frontend statt finden, da die Übertragungsrate /-zeit eine Performance beeinträchtigen könnte.
 
 ##### _Status-Codes:_
-* **200:** Werke wurden gefunden und Anfrage war erfolgreich.
+* **200:** Werke wurden gefunden und die Anfrage war erfolgreich.
 * **404:** Die über den **category**-Parameter angegebene Kategorie wurde nicht gefunden oder das Offset liegt außerhalb des vorhandenen Index-Bereiches.
 
 
-#### <u>/events (GET / POST / PUT / DELETE)</u>
-Diese Ressource stellt die Ereignisse der allgemeinen Kontextanreicherung dar. Hierbei wird ein Array zurückgegeben, welches pro Akteur alle Ereignisse beinhaltet. Neben der GET-Operation werden hier auch eine POST-, PUT- und DELETE- Operationen angeboten. Da ein gewöhnlicher Nutzer jedoch keine Daten verändern darf, können POST, PUT und DELETE nur mit einem Administrationsschlüssel im ausgeführt werden.
+#### <u>/ events (GET / POST / PUT / DELETE)</u>
+Diese Ressource stellt die Ereignisse der allgemeinen Kontextanreicherung dar. Hierbei wird ein Array zurückgegeben, welches alle Ereignisse beinhaltet. Neben der GET-Operation werden hier auch eine POST-, PUT- und DELETE- Operationen angeboten. Da ein gewöhnlicher Nutzer jedoch keine Daten verändern darf, können POST, PUT und DELETE nur mit einem Administrationsschlüssel ausgeführt werden.
 
 ##### _Response:_
 ```json
 [
-  {
-    "eventType": "Name des Akteurs",
-    "color": "Farbe der Ereignisse dieses Akteurs",
-    "data": [
-    	{
-    		"x": "Datum des Ereignisses",
-    		"title": "Beschreibung des Ereignisses"
-    	}
-    ]
-  }
+	{
+		"x": "Datum des Ereignisses",
+		"title": "Beschreibung des Ereignisses",
+		"type": "Kategorie des Events / Name des Akteurs",
+	}
 ]
 ```
 
 ##### _Query-Parameter:_
+* **type:** Die Ausgabe kann auf einen Typ von Ereignissen beschränkt werden. Bei Performance-Problemen können so die Kategorien nacheinander geladen und visualisiert werden damit der Nutzer ein schnelles Feedback erhält. Ist dieser Parameter nicht angegeben, so werden alle Kategorien angefragt.
 * **api_key:** Angabe des Administrationsschlüssels.
 
 ##### _Status-Codes:_
-* **200:** Ereignisse wurden gefunden und Anfrage war erfolgreich.
+* **200:** Ereignisse wurden gefunden und die Anfrage war erfolgreich.
 * **401:** Der angegeben Administrationsschlüssel ist inkorrekt bei einer POST-, PUT- oder DELETE Operation.
-* **404:** Es wurden keine Ereignisse gefunden (sollte jedoch nie auftreten).
+* **404:** Es wurden keine Ereignisse gefunden bzw. der Typ ist invalide.
 
-#### <u>/background_images (GET / POST / PUT / DELETE)</u>
-Die in der Zeitspannen-Auswahl als Hintergrund zu nutzenden Werke. Neben der GET-Operation werden hier auch eine POST-, PUT- und DELETE- Operationen angeboten. Da ein gewöhnlicher Nutzer jedoch keine Daten verändern darf, können POST, PUT und DELETE nur mit einem Administrationsschlüssel im ausgeführt werden.
+#### <u>/ preview_images (GET / POST / PUT / DELETE)</u>
+Vorschaubilder, welche für eine Bildleiste genutzt werden können (z.B. für die Zeitspannen-Auswahl als Hintergrund). Neben der GET-Operation werden hier auch eine POST-, PUT- und DELETE- Operationen angeboten. Da ein gewöhnlicher Nutzer jedoch keine Daten verändern darf, können POST, PUT und DELETE nur mit einem Administrationsschlüssel im ausgeführt werden.
 
 ##### _Response:_
 ```json
@@ -103,7 +97,7 @@ Die in der Zeitspannen-Auswahl als Hintergrund zu nutzenden Werke. Neben der GET
     "from": "Anfangsdatum der Erstellung",
     "to": "Anfangsdatum der Erstellung",
     "title": "Titel des Werks",
-    "images": { } // Objekt wie in der CDA-Datenstruktur,
+    "images": { } // Objekt wie im images-Attribut der CDA-Datenstruktur,
   }
 ]
 ```
@@ -112,29 +106,47 @@ Die in der Zeitspannen-Auswahl als Hintergrund zu nutzenden Werke. Neben der GET
 * **api_key:** Angabe des Administrationsschlüssels.
 
 ##### _Status-Codes:_
-* **200:** Bildeer wurden gefunden und Anfrage war erfolgreich.
+* **200:** Bilder wurden gefunden und die Anfrage war erfolgreich.
 * **401:** Der angegeben Administrationsschlüssel ist inkorrekt bei einer POST-, PUT- oder DELETE Operation.
 * **404:** Es wurden keine Bilder gefunden (sollte jedoch nie auftreten).
 
-#### <u>/timespan (GET)</u>
-
+#### <u>/ metadata (GET)</u>
+Für eine Visualisierung benötigte Metadaten. Hierzu zählen die Angabe der maxamimal abzubildenden Zeitspanne, sowie Daten zu vorhandenen Kategorien und Ereignissen. Da diese von dem Datensatz abhängig sind, wird auch hier nur eine GET-Operation benötigt.
 
 ##### _Response:_
 ```json
 [
   {
-    "categoryName": "KategorieName",
-    "color": "KategorieFarbe",
-    "data": [Werk-Objekt]
+    "minDate": "Minimum Datum des Datensatzes und der Ereignisse",
+    "maxDate": "Maximum Datum des Datensatzes und der Ereignisse",
+    "categories": [
+		{
+			"name": "Kategoriename / Identifikator",
+				// Kann für das dynamische Laden der Kategorien genutzt werden
+			"color": "Farbe der Kategorie",
+			"workAmount": 100
+				// Anzahl der Werke in dieser Kategorie (z.B. für Pagination)
+		}
+	],
+    "events": [
+    	{
+			"name": "Kategoriename / Identifikator",
+			"color": "Farbe der Ereignisse",
+		}
+    ]
   }
 ]
 ```
 
 ##### _Query-Parameter:_
+Hier werden keine Query-Parameter benötigt
 
 ##### _Status-Codes:_
+* **200:** Metadaten wurden gefunden und die Anfrage war erfolgreich.
+* **404:** Es wurden keine Metadaten gefunden (sollte jedoch nie auftreten).
 
 ### Technologiestack
+Aufgrund des einfachen Aufbaus und der Kapselung des Backends ist hier kein spezieller Technologiestack notwendig. Die Auswahl kann somit aufgrund von Erfahrungswerten getroffen werden.
 
 ### Erweiterungen
 Stellt sich die Kommunikation über die REST-Schnittstelle als nicht performant genug heraus, so kann über eine Socket-Alternative nachgedacht werden, über welche Daten dynamisch nachgeladen werden können. Werden zudem [weitere Funktionen und Anreicherungen](https://github.com/BenPag/cranach/wiki/Weitere-Funktionen-&-Anreicherungen) implementiert, so könnte die Auslagerung der jeweiligen Aufgabe auf einen entsprechenden Service sinnvoll sein. Werden weitere Anreicherungen einzelner Werke benötigt, so könnten diese in Form einer Middleware zwischen dem Fetchen der Daten und dem Speichern der überarbeiteten Datensätze in die bestehende Architektur integriert werden.
