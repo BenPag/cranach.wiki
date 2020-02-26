@@ -45,11 +45,7 @@ Folgend werden alle für das Konzept benötigten Ressourcen aufgelistet und ihr 
 
 ##### _Response:_
 ```json
-[
-  	{ 
-  		// Objekt pro Werk
-	}
-]
+[{ /* Objekt pro Werk */ }]
 ```
 Werk-Objekte setzen sich hierbei aus den [wichtigen Attributen für eine Dastellung](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute), den für [Suchen](https://github.com/BenPag/cranach/wiki/Filter-&-Suche) benötigten Attributen sowie dem **properties**-Attribut (siehe [hier](#processor)) zusammen, welches auf Filter optimierte Strings enthält.
 
