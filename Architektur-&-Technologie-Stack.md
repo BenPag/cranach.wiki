@@ -24,6 +24,9 @@ Die folgende Darstellung zeigt einen ersten Entwurf der wichtigsten Bestandteile
 	</kbd>
 </p>
 
+#### <u>Logic</u>
+Sämtliche für die Routen / Ressourcen benötigte Logik. Hier werden Anfragen entgegengenommen, Query-Parameter überprüft, Daten mithilfe des DB-Adapters aus der Datenbank gezogen und formatiert an den Client zurückgegeben.
+
 #### <u>CDA-Fetcher</u>
 Der CDA-Fetcher ist für sämtliche Anfragen an das CDA zuständig. Beim Start des Backends und in regelmäßigen Abständen greift es auf die CDA-Schnittstelle zu, um den Datensatz der Anwendung auf dem neusten Stand zu halten. Sollte die CDA-Schnittstelle auch Hooks anbieten (noch unbekannt da diese noch nicht veröffentlicht wurde), so können stattdessen diese genutzt werden.
 
@@ -187,3 +190,8 @@ Allgemein ist auch hier die Auswahl des Technologiestacks nach Präferenz und Er
 Als CSS-Framework wurde hier zudem [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start) genutzt, welches auf den Prinzipien des Material-Designs und dem Flexbox-Ansatz aufbaut. Es enthält eine große Auswahl von vorgefertigten und anpassbaren UI-Komponenten, deren Stil in Interviews durchgehend als positiv empfunden wurde. Zudem ist auch hier eine ausführliche Dokumentation einsehbar, welche reich an Code-Beispielen und Erläuterungen ist.
 
 Letztlich wurden Visualisierungen im Prototypen mit der Bibliothek [Highcharts](https://www.highcharts.com/) umgesetzt, hier speziell mit dem Vue-Modul [highcharts-vue](https://github.com/highcharts/highcharts-vue). Dieses Modul ermöglichte eine schnelle prototypische Entwicklung der Visualisierungen, bot jedoch nicht genügend Anpassungmöglichkeiten (z.B. als Größe von Datenpunkten nur Radius verfügbar und keine getrennte Eingabe von Höhe und Breite möglich). Deshalb sollte bei der Implementierung des Konzepts auf die Nutzung von SVG-Elementen oder einer anderen Bibliothek zurückgegriffen werden. Hier bietet sich [d3.js](https://d3js.org/) an, da es eine hohe Kontrolle und Anpassbarkeit der Darstellung bietet, sowie viele unterstützende Funktionen bereitstellt. Zudem finden sich hierzu viele Lehrbücher, eine ausführliche Dokumentation und viele Beispielimplementierungen auf der Homepage. Für aktuelle Frontend-Frameworks werden einige Überführungen der Bibliothek angeboten, sodass native Funktionen wie two-way databindings nutzbar sind (für Vue beispielsweise [v-chart-plugin](https://github.com/ignoreintuition/v-chart-plugin)).
+
+## Implementierungshinweise
+Bei der Implementierung kann durch die hohe Modularität parallel mit Front- und Backend begonnen werden. Im Backend gilt es zunächst die Aufbereitung des Datensatzes zu fokussieren. Da die CDA-Schnittstelle noch nicht bereit gestellt wurde, sollte das Team hier zunächst auf die angebotenen [JSON-Dateien](https://github.com/lucascranach/importer/tree/master/docs/json) zugegreifen. Wurde die Logik hierfür fertig gestellt, so kann der DB-Adapter geplant, implementiert und an den Data-Processor angebunden werden. Die Logik der Ressourcen ist nun implementierbar. Schließlich kann der CDA-Fetcher ergänzt werden, sobald die Schnittstelle bereit steht.
+
+Im Frontend sollte zunächst eine Grundstruktur mit Platzhaltern für die Komponenten erstellt werden. Anschließend gilt es zunächst die Visualisierungen und anschließend Galerie und Navigation einzubinden. Utils werden automatisch parallel zur Schaffung der Komponenten entstehen. Als letztes sollten Filter und Suchen integriert, sowie die Anbindung zum Backend geschaffen werden. Vor dieser Anbindung kann auch hier mit den vorliegenden [JSON-Dateien](https://github.com/lucascranach/importer/tree/master/docs/json) gearbeitet werden.
