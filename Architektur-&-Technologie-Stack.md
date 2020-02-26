@@ -80,7 +80,7 @@ Diese Ressource stellt die Ereignisse der allgemeinen Kontextanreicherung dar. H
 * **api_key:** Angabe des Administrationsschlüssels.
 
 ##### _Status-Codes:_
-* **200:** Ereignisse wurden gefunden und die Anfrage war erfolgreich.
+* **200, 201, 204:** Ereignisse wurden gefunden / erstellt / bearbeitet / gelöscht und die Anfrage war erfolgreich.
 * **401:** Der angegeben Administrationsschlüssel ist inkorrekt bei einer POST-, PUT- oder DELETE Operation.
 * **404:** Es wurden keine Ereignisse gefunden bzw. der Typ ist invalide.
 
@@ -103,7 +103,7 @@ Vorschaubilder, welche für eine Bildleiste genutzt werden können (z.B. für di
 * **api_key:** Angabe des Administrationsschlüssels.
 
 ##### _Status-Codes:_
-* **200:** Bilder wurden gefunden und die Anfrage war erfolgreich.
+* **200, 201, 204:** Bilder wurden gefunden / erstellt / bearbeitet / gelöscht und die Anfrage war erfolgreich.
 * **401:** Der angegeben Administrationsschlüssel ist inkorrekt bei einer POST-, PUT- oder DELETE Operation.
 * **404:** Es wurden keine Bilder gefunden (sollte jedoch nie auftreten).
 
