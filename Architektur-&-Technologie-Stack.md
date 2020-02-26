@@ -24,17 +24,17 @@ Die folgende Darstellung zeigt einen ersten Entwurf der wichtigsten Bestandteile
 	</kbd>
 </p>
 
-#### CDA-Fetcher
+#### <u>CDA-Fetcher</u>
 Der CDA-Fetcher ist für sämtliche Anfragen an das CDA zuständig. Beim Start des Backends und in regelmäßigen Abständen greift es auf die CDA-Schnittstelle zu, um den Datensatz der Anwendung auf dem neusten Stand zu halten. Sollte die CDA-Schnittstelle auch Hooks anbieten (noch unbekannt da diese noch nicht veröffentlicht wurde), so können stattdessen diese genutzt werden.
 
 Nach jeder Abfrage werden die erhaltenen Daten an den Data-Processor weitergeleitet.
 
-#### <a name="processor"></a>Data-Processor
+#### <a name="processor"></a><u>Data-Processor</u>
 Der Data-Processor ist für die Anpassung der Datenstrukturen zuständig. Er reduziert die Daten zu jedem Werk auf eine als notwendig erachtete Sub-Menge. Hierzu zählen die [zur Darstellung benötigten Daten](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute), sowie jene für [Suchen und Filter](https://github.com/BenPag/cranach/wiki/Filter-&-Suche) (siehe [Ressourcen](#ressourcen)). Weiterhin sollten fehlerhafte Ausprägungen soweit möglich ausgebessert werden (Hinweise hierfür werden in der Dokumentation der [CDA-Datenstrukturen](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API) und der [Filter / Suchen](https://github.com/BenPag/cranach/wiki/Filter-&-Suche) gegeben). Letztlich sollte der Data-Processor eine Optimierung der Werke für Suchen und Filter vollziehen. Hierfür kann er beispielsweise ein weiteres Attribut **properties** hinzufügen, welches in einem Array für jeden Filter die zutreffenden Auswahlmöglichkeiten beinhaltet. So müssten Filter lediglich dieses Attribut kontrollieren.
 
 Nach der Umstrukturierung und Anreicherung der Daten werden diese mithilfe des DB-Adapters in die Datenbank eingespeist.
 
-#### DB-Adapter
+#### <u>DB-Adapter</u>
 In den meisten Anwendungen wird ein Adapter für die verwendete Datenbank benötigt, welcher eine reduzierte und an den Anwendungskontext optimierte Funktionsmenge für den Datenbankzugriff bereitstellt. Dieser Adapter wird sowohl für das Setzen, als auch für die Suche der gespeicherten Daten genutzt. Er sollte sowohl für Routen als auch für den Data-Processor erreichbar sein.
 
 ### <a name="ressourcen"></a>Ressourcen
@@ -146,12 +146,43 @@ Aufgrund des einfachen Aufbaus und der Kapselung des Backends ist hier kein spez
 Stellt sich die Kommunikation über die REST-Schnittstelle als nicht performant genug heraus, so kann über eine Socket-Alternative nachgedacht werden, über welche Daten dynamisch nachgeladen werden können. Werden zudem [weitere Funktionen und Anreicherungen](https://github.com/BenPag/cranach/wiki/Weitere-Funktionen-&-Anreicherungen) implementiert, so könnte die Auslagerung der jeweiligen Aufgabe auf einen entsprechenden Service sinnvoll sein. Werden weitere Anreicherungen einzelner Werke benötigt, so könnten diese in Form einer Middleware zwischen dem Fetchen der Daten und dem Speichern der überarbeiteten Datensätze in die bestehende Architektur integriert werden.
 
 ## Frontend
+Das Frontend stellt in dieser Anwendung die größte Herausforderung dar. Hier müssen alle Daten vom Backend erfagt und darfestellt werden, wobei Übersichtlichkeit und Performance sicherzustellen sind. Ebenso Gilt hier eine vollständige Synchronisation als Pflicht. Alle Aufgaben, Strukturelemente und Interaktionsmuster können [hier](https://github.com/BenPag/cranach/wiki/Struktur-&-Design) nachgelesen werden.
+
+### Bestandteile
+Aufgrund der bisherigen Erfahrungen mit dem Prototypen ist folgend eine beispielhafte Architektur des Frontends gegeben. Sie basiert auf der Umsetzung mit einem komponentenbasierten Framework wie Vue oder React, jedoch können entsprechende Module in jeder Art von Framework umgesetzt werden. Hierbei wurde besonders eine hohe Modularität beachtet. Allgemein besteht das Frontend momentan nur aus einem einzigen View, weshalb diese in der Abbildung nicht gesondert aufgelistet werden.
+
 <p align="center">
 	<kbd>
   		<img width="70%" src="images/frontend.png">
 	</kbd>
 </p>
 
-### Bestandteile
+#### <u>Components</u>
+Hier befinden sich alle Strukturelemente des Frontends. Auch wenn diese synchronisiert werden müssen, so sollten sie der Übersichtlichkeit- und Wartungs halber in eigene Komponenten ausgelagert werden. Unter dem Punkt "Navigation" werden in dieser Darstellung ebenfalls die Reiter für Filter, Suche, Einstellungen und Hilfestellungen zusammengefasst, wobei diese wie die Galerie ebenfalls in eigenständige Komponenten ausgelagert werden können (und bei wachsender Komplexität auch sollten).
+
+Die bisherigen Komponenten des [Prototyps](https://github.com/BenPag/cranach/tree/master/prototype/v1.0/src/components) können hierbei als Vorlage dienen, sollten jedoch überarbeitet werden. Lediglich die Zeitspannen-Auswahl befindet sich in einem ausgereiften Zustand und kann so übernommen werden.
+
+#### <a name="store"></a><u>Store</u>
+Der Store stellt ein zentrales Modul dar, welches sämtliche darzustellende Datensätze verwaltet. Jede Komponente greift auf diese Daten zu, wodurch bei Änderungen eine automatische Synchronisierung erreicht wird. Da es die Daten verwaltet, ist dieses Modul auch für die Kommunikation mit dem Backend zuständig, wobei hierfür ebenfalls ein [Helfer-Modul](#utils) angelegt werden kann.
+
+#### <a name="utils"></a><u>Utils</u>
+Die Utils stellen Helfer-Module dar, welche häufig genutzte Methoden bereitstellen, sodass diese nicht redundant in den einzelnen Komponenten implementiert werden müssen.
+
+##### _Filter:_
+Bietet die funktionale Implementierung der Filter an, welche aus dem Navigationsreiter, jedoch auch aus den Visualisierungen erreichbar sein müssen. Für eine Filterung greift dieses Modul auf die Datensätze des [Stores](#store) zu und legen hier auch die gefilterten Werke ab.
+
+##### _Suche:_
+Bietet die funktionale Implementierung der Suche an, welche aus dem Navigationsreiter erreichbar sein müssen. Für eine Suche greift dieses Modul auf die Datensätze des [Stores](#store) zu und legen hier auch die gesuchten Werke ab.
+
+##### _Frequenz:_
+Für die Visualisierung der Werke müssen den einzelnen Datenpunkten X- und Y- Werte zugeteilt werden. Die X-Werte ergeben sich hierbei aus der Erstellungszeit eines Werks, die Y-Werte müssen jedoch berechnet werden. Hierzu zählt dieses Modul die Anzahl / Frequenz der Werke zu allen Jahren der maximalen Zeitspanne und berechnet die Y-Position anhand des Indexes, der Priorität und der Kategorie eines Werks. Die so erhaltenen Frequenzen werden zudem in der Zeitspannen-Auswahl für die Darstellung des Flächendiagramms benötigt.
+
+##### _Zeit-Rechner:_
+Innerhalb von Filtern und den Visualisierungen werden oft Zeitumrechnungen benötigt. Hierzu zählt beispielsweise die Überprüfung, ob sich ein Datum in einer Zeitspanne befindet, welchen prozentualen Anteil eine Zeitspanne von einer anderen Zeitspanne einnimmt oder wo sich ein Datum verhältnismäßig in einer Zeitspanne befindet. Diese Rechnungen werden durch dieses Modul angeboten und so redundanzen in den Komponenten und anderen Modulen vermieden. Hier ist zudem die Nutzung das Packets [momentjs](https://momentjs.com/) ratsam.
 
 ### Technologiestack
+Allgemein ist auch hier die Auswahl des Technologiestacks nach Präferenz und Erfahrung zu wählen, jedoch birgt die Nutzung von [Vue](https://vuejs.org/) einige Vorteile. Der Prototyp wurde mithilfe dieses Frameworks geschaffen, sodass einige Teilbereiche dieses Prototypen direkt übernommen werden könnten. Sind noch keine Erfahrungen mit komponentenbasierten Frameworks vorhanden, so bietet Vue zudem eine gute Dokumentation und eine steile Lernkurve, sodass schnell mit der Implementierung begonnen werden kann.
+
+Als CSS-Framework wurde hier zudem [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start) genutzt, welches auf den Prinzipien des Material-Designs und dem Flexbox-Ansatz aufbaut. Es enthält eine große Auswahl von vorgefertigten und anpassbaren UI-Komponenten, deren Stil in Interviews durchgehend als positiv empfunden wurde. Zudem ist auch hier eine ausführliche Dokumentation einsehbar, welche reich an Code-Beispielen und Erläuterungen ist.
+
+Letztlich wurden Visualisierungen im Prototypen mit der Bibliothek [Highcharts](https://www.highcharts.com/) umgesetzt, hier speziell mit dem Vue-Modul [highcharts-vue](https://github.com/highcharts/highcharts-vue). Dieses Modul ermöglichte eine schnelle prototypische Entwicklung der Visualisierungen, bietet jedoch nicht genügend Anpassungmöglichkeiten (z.B. als Größe von Datenpunkten nur Radius verfügbar und keine getrennte Eingabe von Höhe und Breite möglich). Deshalb sollte bei der Implementierung des Konzepts auf die Nutzung von SVG-Elementen oder einer anderen Bibliothek zurückgegriffen werden. Hier bietet sich [d3.js](https://d3js.org/) an, da es eine hohe Kontrolle und Anpassbarkeit der Darstellung bietet, sowie viele unterstützende Funktionen bereitstellt. Zudem finden sich hierzu viele Lehrbücher, eine ausführliche Dokumentation und viele Beispielimplementierungen auf der Homepage. Für aktuelle Frontend-Frameworks werden einige Überführungen der Bibliothek angeboten, sodass native Funktionen wie two-way databindings nutzbar sind (für Vue beispielsweise [v-chart-plugin](https://github.com/ignoreintuition/v-chart-plugin)).
