@@ -64,7 +64,7 @@ Zusätzlich könnten hier weitere Filter-und Such-Begriffe übergeben werden, je
 Diese Ressource stellt die Ereignisse der allgemeinen Kontextanreicherung dar. Hierbei wird ein Array zurückgegeben, welches alle Ereignisse beinhaltet. Neben der GET-Operation werden hier auch eine POST-, PUT- und DELETE- Operationen angeboten. Da ein gewöhnlicher Nutzer jedoch keine Daten verändern darf, können POST, PUT und DELETE nur mit einem Administrationsschlüssel ausgeführt werden.
 
 ##### _Response:_
-```json
+```jsonc
 [
 	{
 		"x": "Datum des Ereignisses",
@@ -87,7 +87,7 @@ Diese Ressource stellt die Ereignisse der allgemeinen Kontextanreicherung dar. H
 Vorschaubilder, welche für eine Bildleiste genutzt werden können (z.B. für die Zeitspannen-Auswahl als Hintergrund). Neben der GET-Operation werden hier auch eine POST-, PUT- und DELETE- Operationen angeboten. Da ein gewöhnlicher Nutzer jedoch keine Daten verändern darf, können POST, PUT und DELETE nur mit einem Administrationsschlüssel im ausgeführt werden.
 
 ##### _Response:_
-```json
+```jsonc
 [
   {
     "from": "Anfangsdatum der Erstellung",
@@ -110,7 +110,7 @@ Vorschaubilder, welche für eine Bildleiste genutzt werden können (z.B. für di
 Für eine Visualisierung benötigte Metadaten. Hierzu zählen die Angabe der maxamimal abzubildenden Zeitspanne, sowie Daten zu vorhandenen Kategorien und Ereignissen. Da diese von dem Datensatz abhängig sind, wird auch hier nur eine GET-Operation benötigt.
 
 ##### _Response:_
-```json
+```jsonc
 [
   {
     "minDate": "Minimum Datum des Datensatzes und der Ereignisse",
