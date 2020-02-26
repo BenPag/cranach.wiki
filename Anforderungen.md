@@ -40,7 +40,7 @@ Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert 
 * Das System muss dem Nutzer die Möglichkeit bieten, zwischen den Sprachen deutsch und englisch zu wechseln.
 * Das System kann fähig sein, neue Werke hervorzuheben.
 
-# Qualitative
+# Qualitativ
 
 ## Allgemeines
 
