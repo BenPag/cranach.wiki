@@ -44,7 +44,7 @@ Folgend werden alle für das Konzept benötigten Ressourcen aufgelistet und ihr 
 Über diese Ressource kann ein Nutzer alle überarbeiteten Werke erhalten. Da Werke stets dem CDA entnommen werden und keine manuelle Bearbeitung angedacht ist, reicht hier eine GET-Operation. 
 
 ##### _Response:_
-```json
+```jsonc
 [{ /* Objekt pro Werk */ }]
 ```
 Werk-Objekte setzen sich hierbei aus den [wichtigen Attributen für eine Dastellung](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute), den für [Suchen](https://github.com/BenPag/cranach/wiki/Filter-&-Suche) benötigten Attributen sowie dem **properties**-Attribut (siehe [hier](#processor)) zusammen, welches auf Filter optimierte Strings enthält.
