@@ -70,7 +70,7 @@ Diese Ressource stellt die Ereignisse der allgemeinen Kontextanreicherung dar. H
 		"x": "Datum des Ereignisses",
 		"title": "Beschreibung des Ereignisses",
 		"type": "Kategorie des Events / Name des Akteurs",
-	}
+	},
 ]
 ```
 
@@ -93,8 +93,8 @@ Vorschaubilder, welche für eine Bildleiste genutzt werden können (z.B. für di
     "from": "Anfangsdatum der Erstellung",
     "to": "Anfangsdatum der Erstellung",
     "title": "Titel des Werks",
-    "images": { } // Objekt wie im images-Attribut der CDA-Datenstruktur,
-  }
+    "images": { }, // Objekt wie im images-Attribut der CDA-Datenstruktur,
+  },
 ]
 ```
 
@@ -117,20 +117,18 @@ Für eine Visualisierung benötigte Metadaten. Hierzu zählen die Angabe der max
     "maxDate": "Maximum Datum des Datensatzes und der Ereignisse",
     "categories": [
 		{
-			"name": "Kategoriename / Identifikator",
-				// Kann für das dynamische Laden der Kategorien genutzt werden
+			"name": "Kategoriename / Identifikator", // Kann für das dynamische Laden der Kategorien genutzt werden
 			"color": "Farbe der Kategorie",
-			"workAmount": 100
-				// Anzahl der Werke in dieser Kategorie (z.B. für Pagination)
-		}
+			"workAmount": 100, // Anzahl der Werke in dieser Kategorie (z.B. für Pagination)
+		},
 	],
     "events": [
     	{
 			"name": "Kategoriename / Identifikator",
 			"color": "Farbe der Ereignisse",
-		}
-    ]
-  }
+		},
+    ],
+  },
 ]
 ```
 
