@@ -6,7 +6,7 @@
 * [Architektur & Technologie-Stack](https://github.com/BenPag/cranach/wiki/Architektur-&-Technologie-Stack)
 * [Fazit / Ausblick](https://github.com/BenPag/cranach/wiki/Fazit)
 
-### Weitere Artefakte
+### Anhang
 * [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming)
 * [Business Design Workshop](https://github.com/BenPag/cranach/wiki/Business-Design-Workshop)
 * [Vollständige Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
