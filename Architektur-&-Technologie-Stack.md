@@ -56,6 +56,7 @@ Werk-Objekte setzen sich hierbei aus den [wichtigen Attributen für eine Dastell
 * **category:** Die Ausgabe kann auf eine Kategorie beschränkt werden. Bei Performance-Problemen können so die Kategorien nacheinander geladen und visualisiert werden damit der Nutzer ein schnelles Feedback erhält. Ist dieser Parameter nicht angegeben, so werden alle Kategorien angefragt.
 * **Limit / Offset:** Eine Pagination um die Visualisierung schrittweise Laden zu können und so ein schnelleres Feedback zu ermöglichen. Das Limit definiert hierbei die maximale Anzahl an Werken und das Offset ab welchem Index hierbei begonnen werden soll. Kann für maximale Optimierung mit dem **category**-Parameter verbunden werden.
 * **bestOf:** Wird dieser Parameter mit "true" befüllt, so werden lediglich die Top 100 Werke ausgeliefert. Hierüber kann eine erste Anzeige im Client auf diese beschränkt werden, während alle anderen Werke im Hintergrund geladen werden. So wird eine geringere erste Ladezeit und ein schnelleres Feedback ermöglicht. Die Standardeinstellung ist hier "false".
+* **new:** Wird dieser Parameter mit "true" befüllt, so werden lediglich die neusten Werke ausgeliefert. Diese können dann im Frontend hervorgehoben werden.
 
 Zusätzlich könnten hier weitere Filter-und Such-Begriffe übergeben werden, jedoch  sollten Filter und Suchen vorwiegend im Frontend statt finden, da die Übertragungsrate /-zeit eine Performance beeinträchtigen könnte.
 
