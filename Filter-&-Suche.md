@@ -1,5 +1,7 @@
 Filtermöglichkeiten und Suchen gilt es an das CDA anzupassen. Diese sind jedoch zu Teilen stark auf Kunstexperten angepasst. Da in diesem Projekt jedoch auch speziell Kunstlaien berücksichtigt werden müssen, gilt es nun diese Filter zu überdenken und auf die neue Zielgruppe anzupassen. Hier werden nun die ermittelten Filter und Suchen angesprochen, sowie deren Nutzen hervorgehoben und zugehörige Attribute der CDA-Datenstruktur genannt.
 
+Wird als CDA-Attribut **???** angegeben, so sind diese momentan noch nicht bekannt. Sie sollen jedoch laut dem Project Owner in der überarbeiteten Struktur vorhanden sein. Diese gilt es bei der Implementierung erneut mit Prof. Christian Noss abzusprechen.
+
 ## Filter
 Filter ermöglichen eine gezielte Eingrenzung der Werke. Sie geben meist Auswahlmöglichkeiten vor, welche gerade für Laien einen einfacheren Einstieg in die Thematik ermöglichen.
 
