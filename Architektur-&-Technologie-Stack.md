@@ -98,6 +98,13 @@ Vorschaubilder, welche für eine Bildleiste genutzt werden können (z.B. für di
     "to": "Anfangsdatum der Erstellung",
     "title": "Titel des Werks",
     "images": { }, // Objekt wie im images-Attribut der CDA-Datenstruktur,
+    "focalPoints": { // Fokuspunkt eines Bildes für die Darstellung des wichtigsten Bildausschnitts
+    	"xs": {
+    		"x": 70,
+    		"y": 100,
+    	},
+    	// Auch für s, m, l und xl 
+    }
   },
 ]
 ```
