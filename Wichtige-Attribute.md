@@ -1,5 +1,7 @@
 Nicht jedes Attribut der CDA-Datenstrukturen muss dargestellt werden. Ziel der Anwendung ist die Einführung in das Thema, sowie das Wecken des Interesses der Nutzer und die Schaffung eines ersten Überblicks. Weitere / tiefere Informationen werden erst auf Nachfrage über die Weiterleitung zum CDA geboten. Somit gilt es die Attribute zu ermitteln, welche auf den ersten Blick für unterschiedliche [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) den meisten Nährwert besitzen. Hier werden nun die wichtigsten dieser Informationen zu einem Werk aufgelistet, sowie deren korrespondierenden Attribute der [CDA-Datenstruktur](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API) aufgezeigt.
 
+Wird als CDA-Attribut **???** angegeben, so sind diese momentan noch nicht bekannt. Sie sollen jedoch laut dem Project Owner in der überarbeiteten Struktur vorhanden sein. Diese gilt es bei der Implementierung erneut mit Prof. Christian Noss abzusprechen.
+
 ## Hauptattribute für eine Darstellung
 
 * **ID / Inventory Number:** Einzigartige IDs des Werks, aus den Attributen **objectId** und **inventoryNumber** der CDA-Datenstruktur. Vorwiegend für technische Implementierungen, jedoch auch für die Anzeige und Filter / Suchen geeignet.
