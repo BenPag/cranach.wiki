@@ -2,7 +2,7 @@ Um den verbesserten Prototyp weiter zu verifizieren, wurde ein User Test mit Pro
 
 # Gunnar Heydenreich
 
-Der Prototyp macht einen sehr guten Eindruck und überzeugt durch Übersichtlichkeit, eine geeignete Farbwahl und einer selbsterklärenden Herangehensweise. Beim Testen fielen einige Dinge besonders positiv und andere eher negativ auf, außerdem wurden gemeinsam Verbesserungsvorschläge erarbeitet.
+Der Prototyp macht einen sehr guten Eindruck und überzeugt durch Übersichtlichkeit, eine geeignete Farbwahl und eine selbsterklärenden Herangehensweise. Beim Testen fielen einige Dinge besonders positiv und andere eher negativ auf, außerdem wurden gemeinsam Verbesserungsvorschläge erarbeitet.
 
 Die Funktion des Vergrößern eines Zeitraums mithilfe einer mausgesteuerten Auswahl ist sehr gut verständlich und innovativ. Allgemein musste die Hilfe-Funktion nicht verwendet werden. Die Wahl der Metadaten und das Anzeigen dieser beim Hovern ist sehr gut, die finalen Inhalte müssen jedoch noch abgeklärt werden. Vor allem der aktuelle Standort ist hierbei wichtig und kann vom Besitzer abweichen, wenn es sich beispielsweise um Dauerleihgaben von Privatpersonen handelt. Die Funktionsleiste am oberen Bildschirmrand ist nicht zu überladen und auch sehr gut verständlich.
 
