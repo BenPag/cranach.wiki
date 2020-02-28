@@ -46,7 +46,6 @@ Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert 
 
 * Das System muss fähig sein, den unterliegenden Kontext der Anwendung bildhaft zu veranschaulichen.
 * Das System muss fähig sein, dem Nutzer unverzüglich mitzuteilen, dass seine Aktion registriert wurde. 
-* Das System muss fähig sein, die wichtigsten Informationen zu einem Werk auf einen Blick bereitzustellen.
 * Das System muss fähig sein, die Informationen verständlich, anschaulich und übersichtlich bereitzustellen.
 * Das System muss fähig sein, eine explorative Informationsbeschaffung zu ermöglichen.
 * Das System muss fähig sein, eine gezielte Informationsbeschaffung zu ermöglichen.
