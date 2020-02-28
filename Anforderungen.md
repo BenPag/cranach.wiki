@@ -37,7 +37,7 @@ Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert 
 * Das System muss dem Nutzer die Möglichkeit bieten, eine ausführliche Darstellung innerhalb der Galerie einzusehen.
 * Das System muss fähig sein, aktive Filter stets sichtbar darzustellen.
 * Das System muss dem Nutzer die Möglichkeit bieten, Filter und Suchen schnell zurückzusetzen.
-* Das System muss dem Nutzer die Möglichkeit bieten, zwischen den Sprachen deutsch und englisch zu wechseln.
+* Das System muss dem Nutzer die Möglichkeit bieten, zwischen den Sprachen Deutsch und Englisch zu wechseln.
 * Das System kann fähig sein, neue Werke hervorzuheben.
 
 # Qualitativ
