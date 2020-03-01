@@ -1,4 +1,4 @@
-Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert und priorisiert werden. Diese basieren auf Vorüberlegungen sowie Interviews mit verschiedenen Stakeholdern. Die Priorisierung erfolgt anhand der Kategorien "muss", "sollte" und "kann", wobei im Folgenden nur die wichtigsten Anforderungen ("muss") spezifiziert werden. Der Fokus des Konzepts wird auf die Erfüllung dieser Anforderungen gelegt.
+Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert und priorisiert werden. Diese basieren auf Vorüberlegungen im Rahmen eines [Brainstormings](https://github.com/BenPag/cranach/wiki/Brainstorming) sowie [Interviews](https://github.com/BenPag/cranach/wiki/Interviews) mit verschiedenen Stakeholdern. Die Priorisierung erfolgt anhand der Kategorien "muss", "sollte" und "kann", wobei im Folgenden nur die wichtigsten Anforderungen ("muss") spezifiziert werden. Der Fokus des Konzepts wird auf die Erfüllung dieser Anforderungen gelegt. Eine Auflistung der Anforderungen, die den Kategorien "sollte" und "kann" zugeordnet werden, ist [hier](https://github.com/BenPag/cranach/wiki/Auflistung-der-optionalen-Anforderungen) zu finden.
 
 # Funktional
 
@@ -53,15 +53,15 @@ Um ein Konzept entwickeln zu können, müssen zunächst Anforderungen definiert 
 * Das System muss fähig sein, einen Computer als Endgerät zu unterstützen.
 * Das System muss fähig sein, ein allgemeines Publikum anzusprechen.
 * Das System muss fähig sein, verschiedene Stakeholdergruppen gezielt und geeignet anzusprechen.
-* Das System muss Ladezeiten und Interaktionszeiten von maximal einer Sekunde einhalten.
 * Das System muss fähig sein, zwischen verschiedenen Kategorien zu unterscheiden.
 * Das System muss fähig sein, eine selbsterklärende Herangehensweise bereitzustellen.
 * Das System muss fähig sein, Daten immer aktuell zu halten.
+* Das System muss Ladezeiten und Interaktionszeiten von maximal einer Sekunde einhalten.
 
 ## Rahmenbedingungen
 
 * Das System muss fähig sein, als Ergänzung des CDA genutzt zu werden.
 * Das System muss fähig sein, den gegebenen Styleguide des CDA zu befolgen.
-* Das System muss dem Nutzer die Möglichkeit bieten, eine Weiterleitung zum CDA zu nutzen um weiterreichende Informationen zu einem Werk zu erhalten.
 * Das System muss fähig sein, einen Zeitstrahl darzustellen.
 * Das System muss fähig sein, eine Anreicherung auf der allgemeinen Kontextebene durchzuführen.
+* Das System muss dem Nutzer die Möglichkeit bieten, eine Weiterleitung zum CDA zu nutzen, um weiterreichende Informationen zu einem Werk zu erhalten.
