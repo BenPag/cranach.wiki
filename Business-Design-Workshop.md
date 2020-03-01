@@ -22,7 +22,7 @@ Der Fokus lag hierbei auf den folgenden Fragen:
 
 Als Experimente wurden hier ein **Proof of Concept** und die Anfertigung eines **Papier-Prototypen** mit anschließenden **Experteninterviews festgelegt. 
 
-**Lean Offerings**
+# Lean Offerings
 
 ![](https://github.com/BenPag/cranach/blob/master/wiki/imgs/LeanOfferings_BusinessDesign.jpg)
 
