@@ -5,7 +5,7 @@ Im Rahmen des Design Sprints wurde ein Leitfaden für die User Tests erstellt. D
 * Haben Sie schon mal an einem User Test teilgenommen?
 * Wissen Sie, wie User Tests in der Regel ablaufen?
   * lockeres Gespräch
-  * danach Prototyp zeigen
+  * danach Prototyp
   * am besten laut dabei denken
   * kein Test von Ihnen, sondern vom Design
 
