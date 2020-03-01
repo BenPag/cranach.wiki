@@ -48,8 +48,8 @@ Im Folgenden werden die weniger priorisierten Anforderungen aufgelistet. Diese k
 
 ### Sollte
 
-* Das System sollte dem Nutzer die Möglichkeit bieten, einen direkten Bildvergleich durchzuführen.
-* Das System sollte fähig sein, eine gezielte Anreicherung zu spezifischen Bildern durchzuführen.
+* Das System sollte dem Nutzer die Möglichkeit bieten, einen direkten Werkvergleich durchzuführen.
+* Das System sollte fähig sein, eine gezielte Anreicherung zu spezifischen Werken durchzuführen.
 
 ### Kann
 
