@@ -28,7 +28,7 @@ Im Folgenden werden die weniger priorisierten Anforderungen aufgelistet. Diese k
 ### Sollte
 
 * Das System sollte fähig sein, eine Filterung der Werke nach der Beschaffenheit durchzuführen.
-* Das System sollte fähig sein, eine Filterung der Werke nach ihrer Stakeholdergruppe durchzuführen.
+* Das System sollte fähig sein, eine Filterung der Werke nach den Stakeholdern, für die sie relevant sind, durchzuführen.
 
 ### Kann
 
