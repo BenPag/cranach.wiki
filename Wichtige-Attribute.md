@@ -1,16 +1,16 @@
-Nicht jedes Attribut der CDA-Datenstrukturen muss dargestellt werden. Ziel der Anwendung ist die Einführung in das Thema, sowie das Wecken des Interesses der Nutzer und die Schaffung eines ersten Überblicks. Weitere / tiefere Informationen werden erst auf Nachfrage über die Weiterleitung zum CDA geboten. Somit gilt es die Attribute zu ermitteln, welche auf den ersten Blick für unterschiedliche [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) den meisten Nährwert besitzen. Hier werden nun die wichtigsten dieser Informationen zu einem Werk aufgelistet, sowie deren korrespondierenden Attribute der [CDA-Datenstruktur](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API) aufgezeigt.
+Nicht jedes Attribut der [CDA-Datenstrukturen](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API) muss dargestellt werden. Ziel der Anwendung ist die Einführung in das Thema Lucas Cranach sowie das Wecken des Interesses der Nutzer und die Schaffung eines ersten Überblicks. Weitere und tiefere Informationen werden erst auf Nachfrage über die Weiterleitung zum [CDA](lucascranach.org) geboten. Somit gilt es die Attribute zu ermitteln, welche auf den ersten Blick für unterschiedliche [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) den meisten Mehrwert bringen. Hier werden nun die wichtigsten Informationen zu einem Werk aufgelistet, sowie deren korrespondierenden Attribute der CDA-Datenstruktur aufgezeigt.
 
-Wird als CDA-Attribut **???** angegeben, so sind diese momentan noch nicht bekannt. Sie sollen jedoch laut dem Project Owner in der überarbeiteten Struktur vorhanden sein. Diese gilt es bei der Implementierung erneut mit Prof. Christian Noss abzusprechen.
+Wird als CDA-Attribut **???** angegeben, so sind die Attribute zum aktuellen Zeitpunkt noch nicht bekannt. Sie sollen jedoch laut dem Project Owner in der überarbeiteten Struktur vorhanden sein. Bei der Implementierung muss dies erneut mit Prof. Christian Noss abgesprochen werden.
 
-## Hauptattribute für eine Darstellung
+# Hauptattribute für eine Darstellung
 
-* **ID / Inventory Number:** Einzigartige IDs des Werks, aus den Attributen **objectId** und **inventoryNumber** der CDA-Datenstruktur. Vorwiegend für technische Implementierungen, jedoch auch für die Anzeige und Filter / Suchen geeignet.
+* **ID / Inventory Number:** Einzigartige IDs des Werks, aus den Attributen **objectId** und **inventoryNumber** der CDA-Datenstruktur. Vorwiegend für technische Implementierungen, jedoch auch für die Anzeige und Filter oder Suche geeignet.
 
 * **Kategorie:** Die Kategorie des Werks, aus dem Attribut **classification.classification** der CDA-Datenstruktur.
 
 * **Titel:** Der Titel des Werks, aus dem Attribut **titles** der CDA-Datenstruktur.
 
-* **Bild:** Ein Bild des Werks, aus dem Attribut **images** der CDA-Datenstruktur.
+* **Bild:** Eine graphische Repräsentation des Werks, aus dem Attribut **images** der CDA-Datenstruktur.
 
 * **Medium:** Das Material / Medium des Werks, aus dem Attribut **medium** der CDA-Datenstruktur. Bei Grafiken oft im Attribut-**objectName**.
 
@@ -22,11 +22,11 @@ Wird als CDA-Attribut **???** angegeben, so sind diese momentan noch nicht bekan
 
 * **Entstehungszeit:** Die Daten, von wann bin wann ein Werk entstanden ist bzw. hätte entstehen können, aus dem Attribut **dating** der CDA-Datenstruktur.
 
-* **Größe:** Die Dimensionen eines Werks, aus dem Attribut **structuredDimension** der CDA-Datenstruktur. Das Attribut **structuredDimension** ist leider oft Fehlerhaft (Breite oder Höhe ist 0), sodass in diesen Fällen auf das Attribut **dimensions** zurückgegriffen werden muss (Dimensionen aus dem Text extrahieren).
+* **Größe:** Die Dimensionen eines Werks, aus dem Attribut **structuredDimension** der CDA-Datenstruktur. Das Attribut **structuredDimension** ist leider oft fehlerhaft (Breite oder Höhe ist 0), so dass in diesen Fällen auf das Attribut **dimensions** zurückgegriffen werden muss (Dimensionen aus dem Text extrahieren).
 
 * **Besitzer:** Der momentane Besitzer des Werks, aus dem Attribut **owner** der CDA-Datenstruktur.
 
-## Weitere potentielle Attribute
+# Weitere potentielle Attribute
 
 Diese Attribute stellen optionale Werte dar, welche jedoch nur selten oder in einzelnen Datensätzen / Kategorien vorhanden sind oder nur für sehr spezifische Personen interressant sein könnten:
 
