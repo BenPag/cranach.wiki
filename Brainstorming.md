@@ -3,6 +3,7 @@ Zu Beginn der Projektarbeit fand ein ausführliches Brainstorming statt. Als Gru
 Nach anfänglicher Recherche konnte das [LeMO] (https://www.dhm.de/lemo/)(Lebendiges Museum Online) des DHM (Deutsches Historisches Museum) als erster Anhaltspunkt für die angeforderten Ansätze hinzugezogen werden. Relevant war hierbei zum einen die Einteilung des Zeitstrahls in Epochen und zum anderen die Verwendung eines zweiten Zeitstrahls zur genauen Wahl eines Jahres. Des Weiteren wurden die Funktionalitäten einer Navigation durch Scrollen, Hovern und Klicken untersucht.
 
 Für die visuelle Darstellung des Zeitstrahls wurde außerdem das Aussehen einer Tonspur als Idee identifiziert, wobei der vertikale Ausschlag die Anzahl an Artefakten darstellt und der horizontale Verlauf den chronologischen Verlauf des Zeitstrahls repräsentiert. Ein Beispiel aus der Recherche hierzu ist [histography.io](http://histography.io/).
+
 Um dem Nutzer neben einer geordneten auch eine explorative Suche zu ermöglichen, können mehrere Ansichten realisiert werden. Zur weiteren Personalisierung der Suche werden zudem verschiedene Filter benötigt, um beispielsweise Bilder oder Texte auszublenden. Ebenfalls könnte eine Favoriten-Funktion implementiert werden, welche es Nutzern erlaubt, Artefakte zu speichern.
 
 Eine Umsetzung kann neben Desktop-PCs auch für Smartphones und Tablets geschehen. Besonders bei Smartphones kann eine interaktive Navigation mit Hilfe der Beschleunigungssensoren umgesetzt werden.
