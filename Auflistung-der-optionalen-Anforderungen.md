@@ -53,7 +53,7 @@ Im Folgenden werden die weniger priorisierten Anforderungen aufgelistet. Diese k
 
 ### Kann
 
-* Das System kann dem Nutzer die Möglichkeit bieten, Favoriten zu markieren, speichern und schnell anzuzeigen.
+* Das System kann dem Nutzer die Möglichkeit bieten, favorisierte Werke zu markieren, speichern und schnell anzuzeigen.
 * Das System kann fähig sein, eine Übersicht mit aktuellen Standorten der Werke darzustellen.
 * Das System kann fähig sein, den Werdegang von Werken darzustellen.
 * Das System kann dem Nutzer die Möglichkeit bieten, die generelle Farbgebung der Seite zu ändern.
