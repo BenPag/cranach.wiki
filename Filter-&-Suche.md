@@ -1,23 +1,25 @@
-Filtermöglichkeiten und Suchen gilt es an das CDA anzupassen. Diese sind jedoch zu Teilen stark auf Kunstexperten angepasst. Da in diesem Projekt jedoch auch speziell Kunstlaien berücksichtigt werden müssen, gilt es nun diese Filter zu überdenken und auf die neue Zielgruppe anzupassen. Hier werden nun die ermittelten Filter und Suchen angesprochen, sowie deren Nutzen hervorgehoben und zugehörige Attribute der CDA-Datenstruktur genannt.
+Filtermöglichkeiten und Suchen müssen an das [CDA](lucascranach.org) angepasst werden, um hier eine einheitliche Struktur zu schaffen und dem Nutzer viele Möglichkeiten zur Eingrenzung der Werke zu bieten. Die Suchfunktion und Filtermöglichkeiten sind jedoch zu Teilen stark auf Kunstexperten angepasst. Da in diesem Projekt auch speziell Kunstlaien berücksichtigt werden müssen, sollten diese Filter daher überdacht und auf die neue Zielgruppe angepasst werden. Im Folgenden werden die ermittelten Filter und Suchen angesprochen, sowie deren Nutzen hervorgehoben und zugehörige Attribute der CDA-Datenstruktur genannt.
 
-Wird als CDA-Attribut **???** angegeben, so sind diese momentan noch nicht bekannt. Sie sollen jedoch laut dem Project Owner in der überarbeiteten Struktur vorhanden sein. Diese gilt es bei der Implementierung erneut mit Prof. Christian Noss abzusprechen.
+Wird als CDA-Attribut **???** angegeben, so ist das jeweilige Attribut momentan noch nicht bekannt. Dies soll jedoch in der überarbeiteten Struktur nicht mehr der Fall sein. Diese muss bei der Implementierung erneut mit der Project Owner Prof. Christian Noss abzusprechen.
 
-## Filter
-Filter ermöglichen eine gezielte Eingrenzung der Werke. Sie geben meist Auswahlmöglichkeiten vor, welche gerade für Laien einen einfacheren Einstieg in die Thematik ermöglichen.
+# Filter
 
-Folgend werden alle Filtermöglichkeiten genannt, welche sowohl für Laien, als auch für Experten sinnvoll sind. Filter, welche mithilfe von mehreren Checkboxen umgesetzt werden, sollten hierbei eine Mehrfachauswahl anbieten.
+Filter ermöglichen eine gezielte Eingrenzung der Werke. Sie geben meist Auswahlmöglichkeiten vor, welche gerade für Laien einen einfacheren Einstieg in die Thematik ermöglichen. Nachfolgend werden alle Filtermöglichkeiten genannt, welche sowohl für Laien, als auch für Experten sinnvoll sind. Filter, welche mithilfe von mehreren Checkboxen umgesetzt werden, sollten hierbei eine Mehrfachauswahl anbieten.
 
-### Entstehungszeit:
+## Entstehungszeit
+
 Die Visualisierung stellt bereits eine Zoom-Funktionalität bereit, jedoch könnte ein Nutzer bereits genaue Vorstellungen von dem gewünschten Zeitraum haben. Deshalb muss die Zeitspanne ebenfalls über einen Zeit-Filter ausgewählt werden können, welcher die Eingabe der Anfangs- und Endzeit dieser Zeitspanne in einem Textfeld oder Date-Picker ermöglicht. Zudem sollte auch der vertikale Abschnitt (Y-Achse) über entsprechende Felder definiert werden können. 
 
 Dieser Filter kann auf das **dating**-Attribut der CDA-Datenstruktur zugreifen.
 
-### Kategorie:
-Die Kategorien sollen bereits über die Legende der Visualisierung versteckt / wieder angezeigt werden können. Hierfür sollte jedoch zusätzlich ein Filter angeboten werden, da die Interaktion mit der Legende für einen Großteil derr Nutzer nicht direkt ersichtlich sein wird. Über diese Filter können Nutzer ihre Auswahl dann ebenfalls auf die gewünschten Kategorien begrenzen und so eine gezieltere Suche / Erkundung in der Visualisierung vollziehen. Filter können hier als Switch für jede Kategorie dargestellt werden.
+## Kategorie
+
+Die Kategorien sollen bereits über die Legende der Visualisierung versteckt und wieder angezeigt werden können. Hierfür sollte jedoch zusätzlich ein Filter angeboten werden, da die Interaktion mit der Legende für einen Großteil der Nutzer nicht direkt ersichtlich sein wird. Über diese Filter können Nutzer ihre Auswahl dann ebenfalls auf die gewünschten Kategorien begrenzen und so eine gezieltere Suche in der Visualisierung ausführen. Filter können hier als Switch für jede Kategorie dargestellt werden.
 
 Dieser Filter kann auf das **classification.classification**-Attribut der CDA-Datenstruktur zugreifen.
 
-### Medium:
+## Medium
+
 Das Medium eines Werks bestimmt die stilistischen Rahmenbedingungen und Möglichkeiten bei dessen Erstellung. Zudem kann ein Filter hier Aufschluss darüber geben, welches Medium zu welcher Zeit vorwiegend genutzt wurde und warum dies der Fall war. Hier gilt es die meistgenutzten Materialien zu finden und aufzulisten. Hierbei kann eine Aufteilung in verschiedene Detailgrade wiederum sinnvoll sein. Mögliche Werte sind hier unter anderem:
 
 * Holz
