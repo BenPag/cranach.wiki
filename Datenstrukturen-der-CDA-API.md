@@ -1,9 +1,10 @@
-Vom Project-Owner wurden bereits Rohfassungen der vorhandenen Datenstrukturen bereitgestellt, welche folgend aufgelistet sind. Hier sollten jedoch zunächst nur die Strukturen der Paintings und Graphics analysiert werden. Grundsätzlich sind sich diese Strukturen sehr ähnlich, mit Ausnahme weniger Attribute oder deren Ausprägung. Zudem ist ersichtlich, dass sich diese noch ändern werden, da in ihnen sehr starke Unregelmäßigkeiten aufzufinden sind. Alle Datenstrukturen können auch [hier](https://github.com/lucascranach/importer/tree/master/docs/json) eingesehen werden.
+Vom Project Owner wurden bereits Rohfassungen der vorhandenen Datenstrukturen bereitgestellt, welche nachfolgend aufgelistet sind. Hier sollten jedoch zunächst nur die Strukturen der Paintings und Graphics analysiert werden. Grundsätzlich ähneln sich diese Strukturen sehr stark, mit Ausnahme weniger Attribute oder deren Ausprägungen. Zudem ist ersichtlich, dass sich einiges an den Datenstrukturen noch ändern wird, da teilweise starke Unregelmäßigkeiten aufzufinden sind. Alle Datenstrukturen können auch [hier](https://github.com/lucascranach/importer/tree/master/docs/json) eingesehen werden.
 
-Bei den folgenden Strukturen werden jeweils der Attributname, dessen Typ und dessen Bedeutung genannt. Ist ein Typ optional, so ist der Typ mit einem ? markiert. Beinhaltet das Attribut mit hoher Wahrscheinlichkeit einen Enum Wert, so ist auch dieses gekennzeichnet und es werden alle momentan auffindbaren Ausprägungen genannt. Ist ein Attribut für eine Anreicherung von weiteren Informationen geeignet, so wird auch dies genannt. Da beide Strukturen in Englisch als auch in Deutsch vorhanden sind, werden auch die Unterschiede und Gemeinsamkeiten der jeweiligen Ausprägungen hervorgehoben.
+Bei den folgenden Strukturen werden jeweils der Attributname, dessen Typ und seine Bedeutung genannt. Ist ein Typ optional, so ist der Typ mit einem ? markiert. Beinhaltet das Attribut mit hoher Wahrscheinlichkeit einen Enum Wert, so ist auch dies gekennzeichnet und es werden alle momentan auffindbaren Ausprägungen genannt. Ist ein Attribut für eine Anreicherung von weiteren Informationen geeignet, wird dies kenntlich gemacht. Da beide Strukturen sowohl auf Englisch als auch auf Deutsch vorhanden sind, werden jeweils die Unterschiede und Gemeinsamkeiten der Ausprägungen hervorgehoben.
 
 # Paintings
-Hier fehlen momentan noch die Links zu den Bilddateien. Diese werden jedoch noch angereichert, so wie sie bei den Graphics vorhanden sind. Allgemein ist die Struktur der Graphics aktueller, sodass davon ausgegangen werden kann, dass die Paintings dieser Struktur angepasst werden.
+
+Hierbei fehlen momentan die Links zu den Bilddateien. Diese werden jedoch noch angereichert, so wie sie bei den Graphics vorhanden sind. Allgemein ist die Struktur der Graphics aktueller, so dass davon ausgegangen werden kann, dass die Paintings dieser Struktur angepasst werden.
 
 ## Struktur
 
@@ -170,15 +171,18 @@ Hier fehlen momentan noch die Links zu den Bilddateien. Diese werden jedoch noch
 - Gehört das Gemälde zu den “Top 100”?
 
 # Graphics
-Graphics gibt es in zwei unterschiedlich benannten JSON-Dateien, Real und Virtual. Virtual steht hierbei für die (Druck-) Vorlagen, wobei Real die gedruckten Grafiken darstellt. Bei den Strukturen von Real und Virtual sind leichte Unterschiede der Enum-Werte zu finden (dennoch werden sie unten zusammengefasst, die Unterschiede jedoch genannt). Für eine Visualisierung werden hiervon vorwiegend die Virtual-Versionen interessant sein, da die Verbindung zu den Real-Versionen bereits im CDA geschaffen wurde und so Dopplungen vermieden werden. Zudem beinhalten die Real-Versionen meist keine Bildreferenzen, sodass eine Darstellung nicht möglich wäre. Da jedoch einige der Attribute nur in einem der beiden Datensätze vorhanden ist, muss zunächst eine Zusammenführung zu vollständigen Datensätzen vorgenommen werden. Hier sollten die Virtual-Werke als Grundlage genommen werden. Fehlen hier Attribute, so sollten diese aus dem entsprechenden Werk der Real-Version entnommen und angereichert werden.
+
+Graphics gibt es in zwei unterschiedlich benannten JSON-Dateien, "Real" und "Virtual". "Virtual" steht hierbei für die Druckvorlagen, wobei "Real" die gedruckten Grafiken darstellt. Bei den Strukturen von "Real" und "Virtual" sind leichte Unterschiede der Enum-Werte zu finden. Diese werden dennoch mit den vermerkten Unterschieden im Folgenden erwähnt. Für eine Visualisierung werden vorwiegend die "Virtual"-Versionen interessant sein, da die Verbindung zu den "Real"-Versionen bereits im [CDA](lucascranach.org) geschaffen wurde und so Dopplungen vermieden werden. Zudem beinhalten die "Real"-Versionen meist keine Bildreferenzen, so dass eine Darstellung nicht möglich wäre. Da jedoch einige der Attribute nur in einem der beiden Datensätze vorhanden sind, muss zunächst eine Zusammenführung zu vollständigen Datensätzen vorgenommen werden. Zu diesem Zweck sollten die "Virtual"-Werke als Grundlage genommen werden. Fehlen hier Attribute, so sollten diese aus dem entsprechenden Werk der "Real"-Version entnommen und angereichert werden.
 
 ## Unterschiede zu Paintings:
+
 * Root-Attribute secondaryReferences und isBestOf fehlen.
 * Neue Root-Attribute conditionLevel, isVirtual und images.
 * Enum-Felder besitzen andere Ausprägungen.
 * Einige verschachtelten Objekte besitzen variierende / zusätzliche Attribute.
 
 ## Struktur
+
 ### langCode: String / Enum
 - “de”,“en”
 ### involvedPersons: Array
