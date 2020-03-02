@@ -22,26 +22,32 @@ Diese Anwendung richtet sich zu großen Teilen an Kunstlaien. In den Attributen 
 
 # Anreicherung auf der Detailebene
 
-Im Konzept wurde bisher vorwiegend die Anreicherung des allgemeinen Kontexts fokussiert. Im ersten Brainstorming und den Interviews machten sich jedoch weitere Anreicherungsmöglichkeiten erkenntlich, welche gezielt die Informationen zu einzelnen Werken ergänzen sollen. Da Visualisierung und Galerie keinen weiteren Platz für solch eine Anreicherung bieten, wurde hier eine Zwischenebene / Seite angedacht. Diese könnte über einen Knopf unterhalb jeder Galerie-Karte für das jeweilige Werk erreichbar sein. In den folgenden Anreicherungen sieht das Projektteam hierbei Potential.
+Im Konzept wurde bisher vorwiegend die Anreicherung des allgemeinen Kontexts fokussiert. Im ersten [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming) und den [Interviews](https://github.com/BenPag/cranach/wiki/Interviews) machten sich jedoch weitere Anreicherungsmöglichkeiten erkenntlich, welche gezielt die Informationen zu einzelnen Werken ergänzen sollten. Da Visualisierung und Galerie keinen weiteren Platz für eine Anreicherung dieser Art bieten, wurde hier eine Zwischenebene angedacht. Diese könnte über einen Knopf unterhalb jeder Galerie-Karte für das jeweilige Werk erreichbar sein. In den folgenden Anreicherungen sieht das Projektteam hierbei Potential.
 
-### Wert
-Der Wert eines Werks ist für Kunstlaien, als auch Kunstexperten interessant sein. Hier gilt es eine Möglichkeit zu finden, diesen Wert anzureichern, da diesbezüglich keinerlei Informationen im Datensatz vorhanden sind. 
+## Wert
 
-### Ausstellungsverlauf
-Aus den Attributen **exhibitionHistory** und **locations** lässt sich die Austellungs-Historie eines Werks erschließen. Dieser Verlauf könnte mithilfe einer Karte angezeigt / veranschaulicht werden.
+Der Wert eines Werks ist für Kunstlaien und Kunstexperten interessant. Hier gilt es eine Möglichkeit zu finden, diesen Wert anzureichern, da diesbezüglich keinerlei Informationen im Datensatz vorhanden sind. 
 
-### Aktuelle Literatur & Forschung
-Zu einigen Werken wurden im Laufe der Zeit neue Erkenntnisse gesammelt und diese in aktueller Literatur und Forschungsdokumentationen festgehalten. Solche Schriften könnten auch für einen Nutzer dieser Anwendung interessant sein, da sie auch wichtige Hintergrundinformationen zu dem Werk beinhalten. Für eine Anreicherung kann hier das **publications**-Attribut genutzt werden, welches auf Einträge der Datenstruktur [literaturereferences](https://raw.githubusercontent.com/lucascranach/importer/master/docs/json/cda-literaturereferences.json) verweist. Weiterhin können öffentliche APIs wie [SciGraph](https://www.springernature.com/gp/researchers/scigraph) oder [DBPedia](https://wiki.dbpedia.org/) genutzt werden.
+## Ausstellungsverlauf
 
-### Hintergrundinformationen zu Motiven
-Um ein Werk verstehen zu können müssen dessen Inhalte bekannt sein. Zu den Inhalten gehören abgebildete Personen, historische Ereignisse oder vergangene Tätigkeiten und Bräuche. Nähere Informationen zu diesen Inhalten könnten über öffentliche APIs wie [DBPedia](https://wiki.dbpedia.org/) oder [Wikimedia](https://wikimedia.de/) angereichert werden, sodass der Kontext des Werks hervor geht. Weitere öffentliche Schnittstellen könnten [hier](https://github.com/public-apis/public-apis) ermittelt werden.
+Aus den Attributen **exhibitionHistory** und **locations** lässt sich die Austellungs-Historie eines Werks erschließen. Dieser Verlauf könnte mithilfe einer Karte dargestellt und veranschaulicht werden.
 
-### Hintergrundinformationen zu beteiligten Personen und Instanzen
+## Aktuelle Literatur & Forschung
+
+Zu einigen Werken wurden im Laufe der Zeit neue Erkenntnisse gesammelt, woraufhin diese in aktueller Literatur und Forschungsdokumentationen festgehalten wurden. Solche Schriften sind auch für die Nutzer dieser Anwendung interessant, da sie wichtige Hintergrundinformationen zu dem Werk beinhalten können. Für eine Anreicherung kann hier das **publications**-Attribut genutzt werden, welches auf Einträge der Datenstruktur [literaturereferences](https://raw.githubusercontent.com/lucascranach/importer/master/docs/json/cda-literaturereferences.json) verweist. Weiterhin können öffentliche APIs wie [SciGraph](https://www.springernature.com/gp/researchers/scigraph) oder [DBPedia](https://wiki.dbpedia.org/) genutzt werden.
+
+## Hintergrundinformationen zu Motiven
+
+Um ein Werk verstehen zu können, müssen dessen Inhalte bekannt sein. Zu den Inhalten gehören abgebildete Personen, historische Ereignisse oder vergangene Tätigkeiten und Bräuche. Nähere Informationen zu diesen Inhalten könnten über öffentliche APIs wie [DBPedia](https://wiki.dbpedia.org/) oder [Wikimedia](https://wikimedia.de/) angereichert werden, so dass der Kontext des Werks hervorgeht. Weitere öffentliche Schnittstellen könnten [hier](https://github.com/public-apis/public-apis) ermittelt werden.
+
+## Hintergrundinformationen zu beteiligten Personen und Instanzen
+
 Häufig sind mehrere Personen an der Schaffung eines Werks beteiligt oder ein Werk wurde von oder für jemanden geschaffen, den der Nutzer nicht kennt. In solchen Fällen kann auf das **involvedPersons** bzw. **involvedPersonsNames** zugegriffen werden und anhand der Namen dieser Personen dann eine Informationsanreicherung mithilfe von öffentlichen APIs wie [DBPedia](https://wiki.dbpedia.org/) oder [Wikimedia](https://wikimedia.de/) vollzogen werden. In diesem Zusammenhang sind auch Rückschlüsse zur allgemeinen Auftragslage in Bezug auf die Auftraggeber interessant.
 
-Weiterhin werden in dem Attribut **provenance** unterschiedliche Instanzen genannt, welche den geschichtlichen Verlauf des Werks bzw. dessen Besitzer dokumentiert. Informationen über diese Parteien könnten für Kunstexperten ebenfalls interessant sein.
+Weiterhin werden in dem Attribut **provenance** unterschiedliche Instanzen genannt, welche den geschichtlichen Verlauf des Werks sowie dessen Besitzer dokumentiert. Informationen über diese Parteien könnten für Kunstexperten ebenfalls interessant sein.
 
 ### (Ähnliche) Werke anderer Künstler
+
 Um Cranachs Stil einordnen zu können benötigt ein Nutzer Vergleichsmöglichkeiten. Zu diesem Zweck könnten Werke anderer Künstler derselben Zeit präsentiert werden. Gunnar Heydenreich hielt diese Idee für sinnvoll, grenzte hierbei jedoch die Auswahl auf Werke von europäischen Künstlern ein. Solche Werke können über beispielsweise über öffentliche Schnittstellen von Museen oder Sammlungen erlangt werden. Eine Auflistung möglicher Schnittstellen ist [hier](https://www.programmableweb.com/category/museums/api) aufrufbar.
 
 ### Restaurationsgeschichte
