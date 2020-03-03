@@ -30,7 +30,7 @@ Die Anwendung ist wichtig für Sammler und Kunsthändler, aber auch allgemein f�
 
 Die professionelle Verwendung der Anwendung findet nicht am Smartphone statt, die Entwicklung ist also für Tablet und Computer relevant. Vor allem die Favoriten sind für das Smartphone interessant.
 
-Aktuell erreicht das Cranach Digital Archive Besucherzahlen von bis zu 150 täglich. Es ist Seit 2011/2012 aktiv und soll sich nicht im kommerziellen Bereich ansiedeln.
+Aktuell erreicht das Cranach Digital Archive Besucherzahlen von bis zu 150 täglich. Es ist seit 2011/2012 aktiv und soll sich nicht im kommerziellen Bereich ansiedeln.
 
 Projekte, die in diesem Kontext interessant sind, sind das EU-Projekt [Time Machine](https://www.timemachine.eu/) sowie das Buch Lucas Cranach der Ältere - Meister, Marke, Moderne und die [TheRembrandtDatabase](http://rembrandtdatabase.org/). Bei dem Projekt [Wege zu Cranach](https://wege-zu-cranach.de/index.html) werden aktuelle Standorte von Gemälden auf einer Karte angezeigt. Weitere vergleichbare Projekt sind auf der Seite des Cranach Digital Archive verlinkt.
 
