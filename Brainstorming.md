@@ -1,6 +1,6 @@
 Zu Beginn der Projektarbeit fand ein ausführliches Brainstorming statt. Als Grundlage diente ein erstes Treffen mit dem Project Owner Prof. Christian Noss, in welchem ein erster Entwurf sowie erste Anforderungen kommuniziert wurden.
 
-Nach anfänglicher Recherche konnte das [LeMO] (https://www.dhm.de/lemo/)(Lebendiges Museum Online) des DHM (Deutsches Historisches Museum) als erster Anhaltspunkt für die angeforderten Ansätze hinzugezogen werden. Relevant war hierbei zum einen die Einteilung des Zeitstrahls in Epochen und zum anderen die Verwendung eines zweiten Zeitstrahls zur genauen Wahl eines Jahres. Des Weiteren wurden die Funktionalitäten einer Navigation durch Scrollen, Hovern und Klicken untersucht.
+Nach anfänglicher Recherche konnte das [LeMO] (https://www.dhm.de/lemo/) (Lebendiges Museum Online) des DHM (Deutsches Historisches Museum) als erster Anhaltspunkt für die angeforderten Ansätze hinzugezogen werden. Relevant war hierbei zum einen die Einteilung des Zeitstrahls in Epochen und zum anderen die Verwendung eines zweiten Zeitstrahls zur genauen Wahl eines Jahres. Des Weiteren wurden die Funktionalitäten einer Navigation durch Scrollen, Hovern und Klicken untersucht.
 
 Für die visuelle Darstellung des Zeitstrahls wurde außerdem das Aussehen einer Tonspur als Idee identifiziert, wobei der vertikale Ausschlag die Anzahl an Artefakten darstellt und der horizontale Verlauf den chronologischen Verlauf des Zeitstrahls repräsentiert. Ein Beispiel aus der Recherche hierzu ist [histography.io](http://histography.io/).
 
