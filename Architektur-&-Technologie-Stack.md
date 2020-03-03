@@ -10,7 +10,7 @@ Allgemein ist für die im Konzept genannten Anforderungen eine einfache Client-S
 
 ## Backend
 
-Das Backend dieser Anwendung ist vorwiegend für die Aufbereitung der Daten des Archivs zuständig. Nicht alle Attribute dieses Datensatzes werden für die Umsetzung des Konzepts benötigt und so ist eine Reduktion des Payloads gerade in Bezug auf die Performance notwendig. Weiterhin sollten die Daten bereits an die Darstellung angepasst und umstrukturiert werden. Durch die zentralisierte Umstrukturierung werden die Berechnungen im Frontend minimiert und dieses somit entlastet. Zudem sollte das Backend diese Datenstrukturen für die Suchfunktionen und die Filter der Anwendung optimieren, da anderweitig aufgrund der Masse von Daten keine performante Eingrenzung möglich ist.
+Das Backend dieser Anwendung ist vorwiegend für die Aufbereitung der Daten des CDAs zuständig. Nicht alle Attribute dieses Datensatzes werden für die Umsetzung des Konzepts benötigt und so ist eine Reduktion des Payloads gerade in Bezug auf die Performance notwendig. Weiterhin sollten die Daten bereits an die Darstellung angepasst und umstrukturiert werden. Durch die zentralisierte Umstrukturierung werden die Berechnungen im Frontend minimiert und dieses somit entlastet. Zudem sollte das Backend diese Datenstrukturen für die Suchfunktionen und die Filter der Anwendung optimieren, da anderweitig aufgrund der Masse von Daten keine performante Eingrenzung möglich ist.
 
 Neben der Umstrukturierung ist das Backend für die Aktualisierung der Daten zuständig. Das [CDA](lucascranach.org) wird stetig aktualisiert und so müssen auch die hierbei erstellten Datensätze in regelmäßigen Abständen auf den neuen Stand gebracht werden. Die überarbeiteten Datensätze sollten zudem in einer Datenbank abgelegt werden, so dass Berechnungen nicht bei jeder Anfrage eines Nutzers erneut stattfinden müssen.
 
@@ -94,7 +94,7 @@ Diese Ressource stellt die Ereignisse der allgemeinen Kontextanreicherung dar. H
 
 ##### Status-Codes
 
-* **200, 201, 204:** Ereignisse wurden gefunden / erstellt / bearbeitet / gelöscht und die Anfrage war erfolgreich.
+* **200, 201, 204:** Ereignisse wurden gefunden, erstellt, bearbeitet oder gelöscht und die Anfrage war erfolgreich.
 * **401:** Der angegeben Administrationsschlüssel ist inkorrekt bei einer POST-, PUT- oder DELETE Operation.
 * **404:** Es wurden keine Ereignisse gefunden bzw. der Typ ist invalide.
 
@@ -128,7 +128,7 @@ Vorschaubilder, welche für eine Bildleiste genutzt werden können, beispielswei
 
 ##### Status-Codes
 
-* **200, 201, 204:** Bilder wurden gefunden / erstellt / bearbeitet / gelöscht und die Anfrage war erfolgreich.
+* **200, 201, 204:** Bilder wurden gefunden, erstellt, bearbeitet oder gelöscht und die Anfrage war erfolgreich.
 * **401:** Der angegeben Administrationsschlüssel ist inkorrekt bei einer POST-, PUT- oder DELETE Operation.
 * **404:** Es wurden keine Bilder gefunden. Dieser Fall sollte nie auftreten.
 
@@ -182,7 +182,7 @@ Das Frontend stellt in dieser Anwendung die größte Herausforderung dar. Hier m
 
 ### Bestandteile
 
-Aufgrund der bisherigen Erfahrungen mit dem Prototypen ist nachfolgend eine beispielhafte Architektur des Frontends gegeben. Sie basiert auf der Umsetzung mit einem komponentenbasierten Framework wie Vue oder React, jedoch können entsprechende Module in jeder Art von Framework umgesetzt werden. Hierbei wurde besonders eine hohe Modularität beachtet. Allgemein besteht das Frontend momentan nur aus einem einzigen View, weshalb diese in der Abbildung nicht gesondert aufgelistet werden.
+Aufgrund der bisherigen Erfahrungen mit dem Prototyp ist nachfolgend eine beispielhafte Architektur des Frontends gegeben. Sie basiert auf der Umsetzung mit einem komponentenbasierten Framework wie Vue oder React, jedoch können entsprechende Module in jeder Art von Framework umgesetzt werden. Hierbei wurde besonders eine hohe Modularität beachtet. Allgemein besteht das Frontend momentan nur aus einem einzigen View, weshalb diese in der Abbildung nicht gesondert aufgelistet werden.
 
 <p align="center">
 	<kbd>
@@ -226,7 +226,7 @@ Allgemein ist hier die Auswahl des Technologiestacks nach Präferenz und Erfahru
 
 Als CSS-Framework wurde hier zudem [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start) genutzt, welches auf den Prinzipien des Material-Designs und dem Flexbox-Ansatz aufbaut. Es enthält eine große Auswahl von vorgefertigten und anpassbaren UI-Komponenten, deren Stil in [Interviews](https://github.com/BenPag/cranach/wiki/Interviews) durchgehend als positiv empfunden wurde. Zudem ist auch hier eine ausführliche Dokumentation einsehbar, welche reich an Code-Beispielen und Erläuterungen ist.
 
-Letztlich wurden Visualisierungen im Prototypen mit der Bibliothek [Highcharts](https://www.highcharts.com/) umgesetzt, hier speziell mit dem Vue-Modul [highcharts-vue](https://github.com/highcharts/highcharts-vue). Dieses Modul ermöglichte eine schnelle prototypische Entwicklung der Visualisierungen, bot jedoch nicht genügend Anpassungmöglichkeiten, so ist unter anderem nur der Radius als Größe von Datenpunkten verfügbar und es ist keine getrennte Eingabe von Höhe und Breite möglich. Deshalb sollte bei der Implementierung des Konzepts auf die Nutzung von SVG-Elementen oder einer anderen Bibliothek zurückgegriffen werden. Hier bietet sich [d3.js](https://d3js.org/) an, da es eine hohe Kontrolle und Anpassbarkeit der Darstellung bietet und zudem viele unterstützende Funktionen bereitstellt. Hierzu finden sich viele Lehrbücher, eine ausführliche Dokumentation und Beispielimplementierungen auf der Homepage. Für aktuelle Frontend-Frameworks werden einige Überführungen der Bibliothek angeboten, so dass native Funktionen wie two-way databindings nutzbar sind (für Vue beispielsweise [v-chart-plugin](https://github.com/ignoreintuition/v-chart-plugin)).
+Letztlich wurden Visualisierungen im Prototyp mit der Bibliothek [Highcharts](https://www.highcharts.com/) umgesetzt, hier speziell mit dem Vue-Modul [highcharts-vue](https://github.com/highcharts/highcharts-vue). Dieses Modul ermöglichte eine schnelle prototypische Entwicklung der Visualisierungen, bot jedoch nicht genügend Anpassungmöglichkeiten, so ist unter anderem nur der Radius als Größe von Datenpunkten verfügbar und es ist keine getrennte Eingabe von Höhe und Breite möglich. Deshalb sollte bei der Implementierung des Konzepts auf die Nutzung von SVG-Elementen oder einer anderen Bibliothek zurückgegriffen werden. Hier bietet sich [d3.js](https://d3js.org/) an, da es eine hohe Kontrolle und Anpassbarkeit der Darstellung bietet und zudem viele unterstützende Funktionen bereitstellt. Hierzu finden sich viele Lehrbücher, eine ausführliche Dokumentation und Beispielimplementierungen auf der Homepage. Für aktuelle Frontend-Frameworks werden einige Überführungen der Bibliothek angeboten, so dass native Funktionen wie two-way databindings nutzbar sind (für Vue beispielsweise [v-chart-plugin](https://github.com/ignoreintuition/v-chart-plugin)).
 
 ## Implementierungshinweise
 
