@@ -12,7 +12,7 @@ Um ein erstes Verständnis der Domäne zu erhalten, wurden anfängliche Intervie
 * Für welche Personengruppen könnte die Anwendung interessant sein?
 * Welche Informationen sind für die verschiedenen Personengruppen am relevantesten?
 * In welchem Kontext würde die Anwendung von den verschiedenen Personengruppen genutzt werden?
-* Welches Medium / welche Geräte verwenden Sie hauptsächlich in diesem Kontext?
+* Welches Medium oder welche Geräte verwenden Sie hauptsächlich in diesem Kontext?
 
 # Informationsbeschaffung
 
@@ -26,8 +26,8 @@ Um ein erstes Verständnis der Domäne zu erhalten, wurden anfängliche Intervie
 * Was waren wichtige Einflüsse (Ereignisse, Personen) auf Cranachs Schaffen?
 * Wie hoch schätzen Sie den Einfluss von Luther auf Cranachs Werke und andersrum ein?
 * Welche Aspekte sind für Experten wichtig, um sich Zusammenhänge zwischen Cranachs Werken und dem historischen Kontext erschließen zu können?
-* Welche Informationen sind bei der Betrachtung der Werke auf den ersten Blick wichtig/essentiell?
-* Welche Informationen sind bei der Betrachtung der Werke in der Detailansicht wichtig/essentiell?
+* Welche Informationen sind bei der Betrachtung der Werke auf den ersten Blick wichtig und essentiell?
+* Welche Informationen sind bei der Betrachtung der Werke in der Detailansicht wichtig und essentiell?
 
 # Funktionalitäten
 
