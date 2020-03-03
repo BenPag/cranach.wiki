@@ -1,8 +1,8 @@
-Im Laufe der Konzeptphase wurden einige Funktionen und Anreicherungen identifiziert, welche einen hohen Mehrwert für unterschiedliche [Stakeholdergruppen](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) bieten. Durch die Eingrenzung auf die Anreicherung des allgemeinen Kontextes und die Fokussierung der Visualisierung, um deren Potential vollständig auszuschöpfen wurden jedoch einige dieser Funktionen und Anreicherungen zunächst nicht im Konzept aufgenommen. Im Folgenden werden alle verworfenen Möglichkeiten aufgelistet. Wurde der momentane Rahmen vollständig implementiert, so sollten diese erneut betrachtet und gegebenenfalls nach und nach in die Anwendung aufgenommen werden.
+Im Laufe der Konzeptphase wurden einige Funktionen und Anreicherungen identifiziert, welche einen hohen Mehrwert für unterschiedliche [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) bieten. Durch die Eingrenzung auf die Anreicherung des allgemeinen Kontextes und die Fokussierung der Visualisierung, um deren Potential vollständig auszuschöpfen wurden jedoch einige dieser Funktionen und Anreicherungen zunächst nicht im Konzept aufgenommen. Im Folgenden werden alle verworfenen Möglichkeiten aufgelistet. Wurde der momentane Rahmen vollständig implementiert, so sollten diese erneut betrachtet und gegebenenfalls nach und nach in die Anwendung aufgenommen werden.
 
 # Templates
 
-Einige der ermittelten [Stakeholdergruppen](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) weisen variierende Informationsbedürfnisse auf. Für diese wären Voreinstellungen vorteilhaft. Diese Voreinstellungen sollten zuvor ausgewählte Filter aktivieren, welche nun die Ansicht auf die von dem Nutzer benötigte Sub-Menge reduzieren.
+Einige der ermittelten [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) weisen variierende Informationsbedürfnisse auf. Für diese wären Voreinstellungen vorteilhaft. Diese Voreinstellungen sollten zuvor ausgewählte Filter aktivieren, welche nun die Ansicht auf die von dem Nutzer benötigte Sub-Menge reduzieren.
 
 # Sortierung
 
@@ -14,7 +14,7 @@ Für eine wiederholte Nutzung der Anwendung wünschten sich einige Interviewpart
 
 # Bildvergleich
 
-[Interviews](https://github.com/BenPag/cranach/wiki/Interviews) zeigten, dass für [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) wie Restauratoren, Bühnenbildner, Kunstexperten aber auch Kunstlaien eine Vergleichsmöglichkeit unterschiedlicher Werke sinnvoll wäre. Hierbei bietet sich eine Kombination mit der Favoriten-Funktion an, so dass Werke zunächst markiert und in einem späteren Schritt verglichen werden könnten. Eine Gegenüberstellung (vorwiegend bilder-, jedoch auch faktenbasiert) muss hierbei nicht nur auf zwei parallele Werke begrenzt sein.
+[Interviews](https://github.com/BenPag/cranach/wiki/Interviews) zeigten, dass für [Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder) wie Restauratoren, Bühnenbildner, Kunstexperten aber auch Kunstlaien eine Vergleichsmöglichkeit unterschiedlicher Werke sinnvoll wäre. Hierbei bietet sich eine Kombination mit der Favoriten-Funktion an, so dass Werke zunächst markiert und in einem späteren Schritt verglichen werden könnten. Eine Gegenüberstellung, vorwiegend bilder-, jedoch auch faktenbasiert, muss hierbei nicht nur auf zwei parallele Werke begrenzt sein.
 
 # Glossar
 
@@ -48,7 +48,7 @@ Weiterhin werden in dem Attribut **provenance** unterschiedliche Instanzen genan
 
 ## (Ähnliche) Werke anderer Künstler
 
-Um Cranachs Stil einordnen zu können benötigt ein Nutzer Vergleichsmöglichkeiten. Zu diesem Zweck könnten Werke anderer Künstler derselben Zeit präsentiert werden. Gunnar Heydenreich hielt diese Idee für sinnvoll, grenzte hierbei jedoch die Auswahl auf Werke von europäischen Künstlern ein. Solche Werke können über beispielsweise über öffentliche Schnittstellen von Museen oder Sammlungen erlangt werden. Eine Auflistung möglicher Schnittstellen ist [hier](https://www.programmableweb.com/category/museums/api) aufrufbar.
+Um Cranachs Stil einordnen zu können benötigt ein Nutzer Vergleichsmöglichkeiten. Zu diesem Zweck könnten Werke anderer Künstler derselben Zeit präsentiert werden. Prof. Dr. Gunnar Heydenreich hielt diese Idee für sinnvoll, grenzte hierbei jedoch die Auswahl auf Werke von europäischen Künstlern ein. Solche Werke können über beispielsweise über öffentliche Schnittstellen von Museen oder Sammlungen erlangt werden. Eine Auflistung möglicher Schnittstellen ist [hier](https://www.programmableweb.com/category/museums/api) aufrufbar.
 
 ## Restaurationsgeschichte
 
