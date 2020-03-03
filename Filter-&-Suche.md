@@ -1,4 +1,4 @@
-Filtermöglichkeiten und Suchen müssen an das [CDA](lucascranach.org) angepasst werden, um hier eine einheitliche Struktur zu schaffen und dem Nutzer viele Möglichkeiten zur Eingrenzung der Werke zu bieten. Die Suchfunktion und Filtermöglichkeiten sind jedoch zu Teilen stark auf Kunstexperten angepasst. Da in diesem Projekt auch speziell Kunstlaien berücksichtigt werden müssen, sollten diese Filter daher überdacht und auf die neue Zielgruppe angepasst werden. Im Folgenden werden die ermittelten Filter und Suchen angesprochen, sowie deren Nutzen hervorgehoben und zugehörige Attribute der CDA-Datenstruktur genannt.
+Filtermöglichkeiten und Suchen müssen an das [Cranach Digital Archive](lucascranach.org) angepasst werden, um hier eine einheitliche Struktur zu schaffen und dem Nutzer viele Möglichkeiten zur Eingrenzung der Werke zu bieten. Die Suchfunktion und Filtermöglichkeiten sind jedoch zu Teilen stark auf Kunstexperten angepasst. Da in diesem Projekt auch speziell Kunstlaien berücksichtigt werden müssen, sollten diese Filter daher überdacht und auf die neue Zielgruppe angepasst werden. Im Folgenden werden die ermittelten Filter und Suchen angesprochen, sowie deren Nutzen hervorgehoben und zugehörige Attribute der CDA-Datenstruktur genannt.
 
 Wird als CDA-Attribut **???** angegeben, so ist das jeweilige Attribut momentan noch nicht bekannt. Dies soll jedoch in der überarbeiteten Struktur nicht mehr der Fall sein. Diese muss bei der Implementierung erneut mit der Project Owner Prof. Christian Noss abzusprechen.
 
@@ -63,7 +63,7 @@ Dieser Filter kann auf das **owner**-Attribute der CDA-Datenstruktur zugreifen.
 
 ## Form & Größe
 
-Im CDA findet sich die Filteroption nach der Form eines Werks. Dies kann eine Aussage über dessen Bedeutung und Anwendungskontext bieten. Weiterhin beschränken unterschiedliche Formen die Möglichkeiten eines Künstlers, schon alleine aufgrund der verfügbaren Fläche. Dieser Filter ist jedoch nur im Bezug auf Gemälde sinnvoll. Da diese Anwendung jedoch alle Typen von Werken einbezieht, besitzt ein Filter nach Formen weniger aussagekraft. Dennoch kann er angeboten werden. Als Grundlage dient hier der entsprechende Filter des [Archivs](http://lucascranach.org/gallery).
+Im CDA findet sich die Filteroption nach der Form eines Werks. Dies kann eine Aussage über dessen Bedeutung und Anwendungskontext bieten. Weiterhin beschränken unterschiedliche Formen die Möglichkeiten eines Künstlers, schon alleine aufgrund der verfügbaren Fläche. Dieser Filter ist jedoch nur im Bezug auf Gemälde sinnvoll. Da diese Anwendung jedoch alle Typen von Werken einbezieht, besitzt ein Filter nach Formen weniger aussagekraft. Dennoch kann er angeboten werden. Als Grundlage dient hier der entsprechende Filter des [CDAs](http://lucascranach.org/gallery).
 
 Dieser Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier die Formen eines Weks im Fließtext erwähnt werden kann.
 
@@ -73,13 +73,13 @@ Dieser Filter kann auf das **structuredDimension**-Attribute der CDA-Datenstrukt
 
 ## Inhalt
 
-Nutzer wollen gegebenenfalls nach Werken zu einem bestimmten Thema suchen. Ist dies der Fall, sollten Filter für den Inhalt eines Werks vorhanden sein, insbesondere in Bezug auf häufige Kategorien und Abbildungen. Diese Kategorien können dem entsprechenden Filter des [Archivs](http://lucascranach.org/gallery) entnommen werden. Sie sind nur auf Gemälde bezogen, daher kann es vorkommen, dass andere Kategorien für Werke eines anderen Typs entscheidender sind. Eine Ermittlung kann in Zusammenarbeit mit Dr. Gunnar Heydenreich oder durch die automatisierte Auswertungen der Datensätze geschehen.
+Nutzer wollen gegebenenfalls nach Werken zu einem bestimmten Thema suchen. Ist dies der Fall, sollten Filter für den Inhalt eines Werks vorhanden sein, insbesondere in Bezug auf häufige Kategorien und Abbildungen. Diese Kategorien können dem entsprechenden Filter des [CDAs](http://lucascranach.org/gallery) entnommen werden. Sie sind nur auf Gemälde bezogen, daher kann es vorkommen, dass andere Kategorien für Werke eines anderen Typs entscheidender sind. Eine Ermittlung kann in Zusammenarbeit mit Prof. Dr. Gunnar Heydenreich oder durch die automatisierte Auswertungen der Datensätze geschehen.
 
 Der Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier der Inhalt eines Werks im Fließtext erwähnt werden kann.
 
 ## Funktion
 
-Werke werden zu unterschiedlichen Zwecken und für die Verwendung in variierenden Kontexten geschaffen. So kann ein Werk beispielsweise lediglich als Studie oder als Gedächtnismal geschaffen worden sein. Ebenso könnte es eine Kopie eines Originalwerks sein, was wiederum dessen Aussage verändert. Dieser Zweck eines Werks wird bereits durch dessen Form angedeutet, kann jedoch nicht endgültig dadurch bestimmt werden, weshalb auch hier ein entsprechender Filter angeboten werden sollte. Auch dieser wurde bereits im [CDA](http://lucascranach.org/gallery) implementiert und kann so übernommen werden. Zudem müssen gegebenenfalls für Werke anderer Typen weitere Funktionen ermittelt und angeboten werden. Dies kann über eine automatisierte Auswertung der Datensätze oder in Absprache mit Dr. Gunnar Heydenreich geschehen.
+Werke werden zu unterschiedlichen Zwecken und für die Verwendung in variierenden Kontexten geschaffen. So kann ein Werk beispielsweise lediglich als Studie oder als Gedächtnismal geschaffen worden sein. Ebenso könnte es eine Kopie eines Originalwerks sein, was wiederum dessen Aussage verändert. Dieser Zweck eines Werks wird bereits durch dessen Form angedeutet, kann jedoch nicht endgültig dadurch bestimmt werden, weshalb auch hier ein entsprechender Filter angeboten werden sollte. Auch dieser wurde bereits im [CDA](http://lucascranach.org/gallery) implementiert und kann so übernommen werden. Zudem müssen gegebenenfalls für Werke anderer Typen weitere Funktionen ermittelt und angeboten werden. Dies kann über eine automatisierte Auswertung der Datensätze oder in Absprache mit Prof. Dr. Gunnar Heydenreich geschehen.
 
 Der Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier der Zweck eines Werks im Fließtext erwähnt werden kann.
 
@@ -145,6 +145,6 @@ Diese Suchoperationen können auf die entsprechenden Attribute **signature**, **
 
 ## ID & Inventarnummer
 
-Die CDA-ID und die Inventarnummer werden im CDA zu jedem Werk angezeigt. Ebenso gelten sie als Alternativen für die Anzeige auf den Informationskarten. Ist eine dieser Nummern bekannt, so sollte ein Nutzer direkt nach dem entsprechenden Werk suchen können. Wie in der Suche des aktuellen [Archivs](http://lucascranach.org/gallery) kann die Suche dieser Attribute zu einem Suchfeld zusammengefasst werden.
+Die CDA-ID und die Inventarnummer werden im CDA zu jedem Werk angezeigt. Ebenso gelten sie als Alternativen für die Anzeige auf den Informationskarten. Ist eine dieser Nummern bekannt, so sollte ein Nutzer direkt nach dem entsprechenden Werk suchen können. Wie in der Suche des aktuellen [CDAs](http://lucascranach.org/gallery) kann die Suche dieser Attribute zu einem Suchfeld zusammengefasst werden.
 
 Diese Suchoperationen können auf die entsprechenden Attribute **signature**, **inscription** und **markings** der CDA-Datenstruktur zugreifen, da hierbei der Inhalt eines Werks im Fließtext erwähnt werden kann.
