@@ -20,7 +20,9 @@ Dieser Filter kann auf das **classification.classification**-Attribut der CDA-Da
 
 ## Medium
 
-Das Medium eines Werks bestimmt die stilistischen Rahmenbedingungen und Möglichkeiten bei dessen Erstellung. Zudem kann ein Filter hier Aufschluss darüber geben, welches Medium zu welcher Zeit vorwiegend genutzt wurde und warum dies der Fall war. Hier gilt es die meistgenutzten Materialien zu finden und aufzulisten. Hierbei kann eine Aufteilung in verschiedene Detailgrade wiederum sinnvoll sein. Mögliche Werte sind hier unter anderem:
+Das Medium eines Werks bestimmt die stilistischen Rahmenbedingungen und Möglichkeiten bei dessen Erstellung. Zudem kann ein Filter hier Aufschluss darüber geben, welches Medium zu welcher Zeit vorwiegend genutzt wurde und warum dies der Fall war. Hier gilt es die meist genutzten Materialien zu finden und aufzulisten. Dabei kann eine Aufteilung in verschiedene Detailgrade wiederum sinnvoll sein.
+
+Mögliche Werte sind hier unter anderem:
 
 * Holz
 	* Holzschnitt
@@ -37,29 +39,30 @@ Das Medium eines Werks bestimmt die stilistischen Rahmenbedingungen und Möglich
 * Radierung
 * Eisenradierung
 
-Für Gemälde kann dieser Filter auf das **medium**-Attribut der CDA-Datenstruktur zugreifen. Bei Grafiken ist dieses Attribut nur selten befüllt. In dem Fall, dass es leer sein sollte, steht der Wert meist in dem **objectName**-Attribut.
+Für Gemälde kann dieser Filter auf das **medium**-Attribut der CDA-Datenstruktur zugreifen. Bei Grafiken ist dieses Attribut nur selten befüllt. Sollte es leer sein, steht der Wert meist in dem **objectName**-Attribut.
 
-### Künstler / Zuschreibung:
-Dieser Filter ermöglicht die Eingrenzung auf Werke bestimmter Künstler. Hierdurch kann ein Nutzer herausfinden, welcher Künstler zu welcher Zeit aktiv war, welche Art von Werken dieser vorwiegend erzeugte und wieviele allgemein von diesem erstellt wurden. Das CDA bietet bereits solch einen Filter in Form einer Liste mit Checkboxen an, welcher als Vorlage genutzt werden kann (siehe [Cranach Digital Archive](http://lucascranach.org/gallery)).
+## Künstler / Zuschreibung
 
-Dieser Filter kann auf das **involvedPersons**-Attribut der CDA-Datenstruktur zugreifen. In diesem Array besitzen Künstler eine entsprechende Rolle (alle möglichen Ausprägungen sind [hier](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API) aufgelistet), wobei mehrere Künstler pro Kunstwerk genannt werden können. Namensalternativen können zudem über die Kombination mit dem **involvedPersonsNames** Attribut gewonnen werden.
+Dieser Filter ermöglicht die Eingrenzung auf Werke bestimmter Künstler. Hierdurch kann ein Nutzer herausfinden, welcher Künstler zu welcher Zeit aktiv war, wie viele Werke er erschaffte und welche Art von Werken er vorwiegend erstellte. Das CDA bietet bereits einen Filter dieser Art in Form einer [Liste mit Checkboxen](http://lucascranach.org/gallery) an, welcher als Vorlage genutzt werden kann. Dieser Filter kann auf das **involvedPersons**-Attribut der CDA-Datenstruktur zugreifen. In diesem Array besitzen Künstler eine entsprechende Rolle, wobei mehrere Künstler pro Kunstwerk genannt werden können. Alle möglichen Ausprägungen des Arrays sind [hier](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API) aufgelistet. Namensalternativen können zudem über die Kombination mit dem **involvedPersonsNames** Attribut gewonnen werden.
 
-### Auftraggeber:
-Der Auftraggeber wurde als eine der wichtigsten Informationen eines Werks identifiziert. Über diesen Filter können nun alle Werke identifiziert werden, welche für eine Person geschaffen wurden, was wiederum Aufschlüsse über dessen Vorlieben oder Hintergründe ermöglicht. Zudem wird hierdurch ersichtlich, für welche Personen Cranach hauptsächlich oder parallel gearbeitet hat und wie dies seine Werke prägte. Als Beispiel gelten hier die parallelen Aufträge von Martin Luther und Albrecht von Brandenburg, welche grundsätzlich konkurrierende Ansätze verfolgten. Hier könnte eine gezielte Untersuchung der Werke zeigen, ob diese sich wiederstrebenden Ansätze wiederspiegeln, oder ob Cranach absichtlich die Werke eines Auftraggebers vernachlässigte / manipulierte.
-Ähnlich dem Filter der Zuschreibung kann auch dieser als Liste von Checkboxen umgesetzt werden.
+## Auftraggeber
+
+Der Auftraggeber wurde als eine der wichtigsten Informationen eines Werks identifiziert. Über diesen Filter können nun alle Werke identifiziert werden, welche für eine Person geschaffen wurden, was wiederum Rückschlüsse zu dessen Vorlieben oder Hintergründen ermöglicht. Zudem wird hierdurch ersichtlich, für welche Personen Cranach hauptsächlich oder parallel gearbeitet hat und wie dies seine Werke prägte. Als Beispiel hierfür gelten die parallelen Aufträge von Martin Luther und Albrecht von Brandenburg, die grundsätzlich konkurrierende Ansätze verfolgten und als "Gegenspieler" voneinander gelten. Eine gezielte Untersuchung der Werke kann hier zeigen, ob die sich widersprechenden Ansätze in den Werken deutbar sind, oder ob Cranach eine eigene Agenda verfolgte und einen Auftraggeber gegenüber dem anderen präferierte. Ähnlich dem Filter der Zuschreibung kann auch dieser Filter als Liste von Checkboxen umgesetzt werden.
 
 Dieser Filter kann auf das **???**-Attribut der CDA-Datenstruktur zugreifen.
 
-### Aufenthaltsort & Sammlung & Besitzer:
-Der momentane Aufenthaltsort könnte aus unterschiedlichen Gründen interessant sein, jedoch besonders aufgrund der Besuchbarkeit eines Werks (befindet es sich in Privatbesitz oder einer öffentlichen Sammlung) und welche Werke zusammen betrachtet werden können. Der Aufenthaltsort sollte hierbei über unterschiedliche Detailgrade gefiltert werden können, was auch in mehrere Filter aufgeteilt werden kann. Der erste Grad sollte hierbei das Land des Aufenthaltsortes sein. Auf zweiter Ebene sollte die Stadt gewählt werden können und auf letzter Ebene die Sammlung. Als Vorlage kann hier wiederum das [CDA](http://lucascranach.org/gallery) genutzt werden, welches ebenfalls die Auswahlen "Privatbesitz", "Verloren" und "Unbekannter Standort" ermöglicht.
+## Aufenthaltsort, Sammlung & Besitzer
+
+Der momentane Aufenthaltsort kann aus verschiedenen Gründen interessant sein, insbesondere aufgrund der Besuchbarkeit eines Werks. Dies bedeutet, es ist relevant, ob ein Werk sich in einer öffentlichen Sammlung, einem Museum oder einem Privatbesitz befindet und welche Werke zusammen betrachtet werden können sowie an welchem Ort eine besonders große Menge an Werken aufzufinden ist. Der Aufenthaltsort sollte hierbei über unterschiedliche Detailgrade gefiltert werden können, was auch in mehreren Filtern umgesetzt werden kann. Der erste Grad sollte hierbei das Land des Aufenthaltsortes sein. Auf zweiter Ebene sollte die Stadt gewählt werden können und auf letzter Ebene die Sammlung. Als Vorlage kann wiederum das [CDA](http://lucascranach.org/gallery) genutzt werden, welches ebenfalls die Auswahlen "Privatbesitz", "Verloren" und "Unbekannter Standort" ermöglicht.
 
 Dieser Filter kann auf die Attribute **provenance**, **exhibitionHistory**, **locations** und **repository** der CDA-Datenstruktur zugreifen.
 
-Weiterhin könnte unter diesem Aspekt ein Filter für den aktuellen Besitzer eines Werks sinnvoll sein, da dieser von dem Aufenthaltsort variieren kann (das Werk wurde beispielsweise an eine Austellung verliehen).
+Weiterhin könnte unter diesem Aspekt ein Filter für den aktuellen Besitzer eines Werks sinnvoll sein, da dieser von dem Aufenthaltsort variieren kann, wenn das Werk beispielsweise als Leihgabe an eine Ausstellung vergeben wurde.
 
 Dieser Filter kann auf das **owner**-Attribute der CDA-Datenstruktur zugreifen.
 
-### Form & Größe:
+## Form & Größe
+
 Im CDA findet sich die Filteroption nach der Form eines Werks. Dies kann eine Aussage über dessen Bedeutung und Anwendungskontext bieten. Weiterhin beschränken unterschiedliche Formen die Möglichkeiten eines Künstlers, schon alleine aufgrund der verfügbaren Fläche. Dieser Filter ist jedoch nur im Bezug auf Gemälde sinnvoll. Da diese Anwendung jedoch alle Typen von Werken einbezieht, besitzt ein Filter nach Formen weniger aussagekraft. Dennoch kann er angeboten werden. Als Grundlage dient hier der entsprechende Filter des [Archivs](http://lucascranach.org/gallery).
 
 Dieser Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier die Formen eines Weks im Fließtext erwähnt werden kann.
@@ -68,68 +71,80 @@ Die Form ist jedoch nicht das einzige physische Attribut, welches Einfluss auf e
 
 Dieser Filter kann auf das **structuredDimension**-Attribute der CDA-Datenstruktur zugreifen. Ist in diesem die Breite oder Höhe 0 (nicht vorhanden), so kann das **dimensions**-Attribut genutzt werden. 
 
-### Inhalt:
-Nutzer könnten nach Werken zu einem bestimmten Thema suchen wollen. In solch einem Fall sollten Filter für den Inhalt eines Werks vorhanden sein, hier vor allem häufige Kategorien und Abbildungen. Auch hier können solche Kategorien dem entsprechenden Filter des [Archivs](http://lucascranach.org/gallery) entnommen werden. Diese sind jedoch nur auf Gemälde bezogen. So kann es vorkommen, dass andere Kategorien für Werke eines anderen Typs entscheidender sind. Diese können entweder in Zusammenarbeit mit Gunnar Heydenreich oder durch automatisierte Auswertungen der Datensätze ermittelt werden (oder beides).
+## Inhalt
 
-Dieser Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier der Inhalt eines Weks im Fließtext erwähnt werden kann.
+Nutzer wollen gegebenenfalls nach Werken zu einem bestimmten Thema suchen. Ist dies der Fall, sollten Filter für den Inhalt eines Werks vorhanden sein, insbesondere in Bezug auf häufige Kategorien und Abbildungen. Diese Kategorien können dem entsprechenden Filter des [Archivs](http://lucascranach.org/gallery) entnommen werden. Sie sind nur auf Gemälde bezogen, daher kann es vorkommen, dass andere Kategorien für Werke eines anderen Typs entscheidender sind. Eine Ermittlung kann in Zusammenarbeit mit Dr. Gunnar Heydenreich oder durch die automatisierte Auswertungen der Datensätze geschehen.
 
-### Funktion:
-Werke werden zu unterschiedlichen Zwecken und für die Verwendung in variirenden Kontexten geschaffen. So kann ein Werk beispielsweise lediglich als Studie oder als Gedächtnismal geschaffen worden sein. Ebenso könnte es eine Kopie eines Originalwerks sein, was wiederum dessen Aussage verändert. Dieser Zweck eines Werks wird bereits durch dessen Form angedeutet, kann jedoch nicht endgültig dadurch bestimmt werden, weshalb auch hier ein entsprechender Filter angeboten werden sollte. Auch dieser wurde bereits im [CDA](http://lucascranach.org/gallery) implementiert und kann so übernommen werden. Zudem müssen ggf. für Werke anderer Typen als Gemälde weitere Funktionen ermittelt und angeboten werden. Dies kann über eine automatisierte Auswertung der Datensätze oder in Absprache mit Gunnar Heydenreich geschehen (oder beides).
+Der Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier der Inhalt eines Werks im Fließtext erwähnt werden kann.
 
-Dieser Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier der Zweck eines Weks im Fließtext erwähnt werden kann.
+## Funktion
 
-### Top 100:
-Als Nutzer kann man schnell von der Anzahl der Datenpunkte übermannt und abgeschreckt werden. Hier sollte eine Möglichkeit bestehen, die Auswahl schnell auf die prägnantesten Werke zu reduzieren. Gerade als Kunstlaie bietet dies einen einfacheren Zugang zu dieser Thematik.
+Werke werden zu unterschiedlichen Zwecken und für die Verwendung in variierenden Kontexten geschaffen. So kann ein Werk beispielsweise lediglich als Studie oder als Gedächtnismal geschaffen worden sein. Ebenso könnte es eine Kopie eines Originalwerks sein, was wiederum dessen Aussage verändert. Dieser Zweck eines Werks wird bereits durch dessen Form angedeutet, kann jedoch nicht endgültig dadurch bestimmt werden, weshalb auch hier ein entsprechender Filter angeboten werden sollte. Auch dieser wurde bereits im [CDA](http://lucascranach.org/gallery) implementiert und kann so übernommen werden. Zudem müssen gegebenenfalls für Werke anderer Typen weitere Funktionen ermittelt und angeboten werden. Dies kann über eine automatisierte Auswertung der Datensätze oder in Absprache mit Dr. Gunnar Heydenreich geschehen.
 
-Dieser Filter kann auf das **isBestOf**-Attribut der CDA-Datenstruktur zugreifen und jene Werke mit dem Wert "false" herausfiltern.
+Der Filter kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier der Zweck eines Werks im Fließtext erwähnt werden kann.
 
+## Top 100
 
-### Untersuchungstechniken & Bestandteile
-Das CDA bietet bereits zwei Filter zu Untersuchungstechniken und den Bestandteilen eines Werks. Diese sind jedoch vorwiegend auf Kunstexperten ausgelegt, da sie ohne Vorkenntnisse keinerlei Informationsgewinn darstellen. Sie können übernommen werden, besitzen unter den Filtern jedoch eine geringere Priorität.
+Als Nutzer kann man die Menge der Datenpunkte schnell überwältigend und abschreckend wirken. Daher sollte eine Möglichkeit bestehen, die Auswahl schnell auf die prägnantesten Werke zu reduzieren. Gerade als Kunstlaie bietet dies einen einfacheren Zugang zu der Thematik.
 
-Diese Filter können auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier Hinweise im Fließtext erwähnt werden können. Die Art des Bestandteils wird jedoch auch oft in anderen Attributen erwähnt, sodass hier alle Felder mit Fließtext überprüft werden sollten.
+Der Filter kann auf das **isBestOf**-Attribut der CDA-Datenstruktur zugreifen und die Werke mit dem Wert "false" herausfiltern.
 
-## Suche
-Aufgrund der Masse an Daten und ihren möglichen Ausprägungen können nicht alle Alternativen pro Filter aufgelistet werden. Deshalb sollten für den Großteil dieser Filter auch Suchfelder angeboten werden, welche eine noch gezieltere und flexiblere Suche ermöglichen, sowie die Kombination mehrerer Suchfelder / -begriffe. Ebenso gibt es viele Felder in dem Datensatz, welche keine ersichtlichen Gemeinsamkeiten teilen, jedoch auch einen Nährwert für die Durchsuchung bieten. Dies sind vorwiegend Attribute mit Fließtext. 
+## Untersuchungstechniken & Bestandteile
 
-Folgend werden nun alle als wichtig erachteten Suchfelder aufgelistet. Begründungen werden hierbei jedoch nur bei neuen Attributen gegeben, da die anderen in den Filtern nachgelesen werden können.
+Das CDA bietet bereits zwei Filter zu Untersuchungstechniken und den Bestandteilen eines Werks. Diese sind jedoch vorwiegend auf Kunstexperten ausgelegt, da sie ohne Vorkenntnisse keinerlei Mehrwert darstellen. Sie können übernommen werden, besitzen innerhalb der Filter jedoch eine geringere Priorität.
 
-### Volltext:
-Eine Volltext-Suche wird in jeder Anwendung mit Suche angeboten. Ist sich ein Nutzer unschlüssig darüber, in welchem Attribut er nach einem Schlüsselwort suchen soll, so kann er solch Volltextsuche nutzen.
+Die Filter können auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier Hinweise im Fließtext erwähnt werden können. Die Art des Bestandteils wird jedoch auch oft in anderen Attributen erwähnt, so dass hier alle Felder, die Fließtext beinhalten, überprüft werden sollten.
 
-Diese Suche sollte die zugehörigen Attribute aller anderen Suchfelder einbeziehen.
+# Suche
 
-### Titel:
-Kennt ein Nutzer ansatzweise den Titel eines Werks, so sollte er dieses über eine dedizierte Suche finden können. Häufig findet sich in dem Titel zudem ein Teil des Inhalts, der Funktion oder der Form eines Werks, was dieses Suchfeld weiterhin erforderlich macht.
+Aufgrund der Masse an Daten und ihren möglichen Ausprägungen können nicht alle Alternativen für einen Filter aufgelistet werden. Aus diesem Grund sollten für den Großteil dieser Filter Suchfelder angeboten werden, welche eine noch gezieltere und flexiblere Suche ermöglichen, sowie die Kombination mehrerer Suchfelder und Suchbegriffe. Ebenso gibt es viele Felder in dem Datensatz, welche keine ersichtlichen Gemeinsamkeiten teilen, jedoch auch einen Mehrwert für die Durchsuchung bieten. Dies sind vorwiegend Attribute, die einen Fließtext beinhalten.
 
-Diese Suche kann auf das **titles**-Attribute der CDA-Datenstruktur zugreifen.
+Im Folgenden werden alle als wichtig erachteten Suchfelder aufgelistet. Begründungen werden hierbei jedoch nur bei neuen Attributen gegeben, da für die anderen Attribute die Begründungen aus den Filtern gelten.
 
-### Medium:
-Auch beim Medium kann neben den im Filter aufgelisteten Alternativen Freitext vorhanden sein. Somit ist auch hier eine Suche sinnvoll.
+## Volltext
 
-Für Gemälde kann diese Suche auf das **medium**-Attribut der CDA-Datenstruktur zugreifen. Bei Grafiken ist dieses Attribut nur selten befüllt. In dem Fall, dass es leer sein sollte, steht der Wert meist in dem **objectName**-Attribut.
+Eine Volltext-Suche wird in jeder Anwendung mit einer Suche angeboten. Ist sich ein Nutzer unschlüssig darüber, in welchem Attribut er nach einem Schlüsselwort suchen soll, so kann er eine Volltextsuche nutzen.
 
-### Aufenthaltsort & Besitzer & Sammlung:
-Die Auflistung des Filters wird sehr viele Punkte beinhalten. Weiß ein Nutzer genau wonach er sucht, so kann es schneller sein, diese Suche nicht über den Filter sondern ein dediziertes Suchfeld zu vollziehen. Für den Aufenthaltsort sollten zwei Felder, eines für das Land und eines für die Stadt angeboten werden. Auch für den Besitzer und die Sammlung sollten jeweils ein Feld vorhanden sein.
+Diese Suchoperation sollte die zugehörigen Attribute aller anderen Suchfelder einbeziehen.
 
-Diese Suchen können auf die Attribute **provenance**, **exhibitionHistory**, **locations**, **repository** und **owner** der CDA-Datenstruktur zugreifen.
+## Titel
 
-### Künstler / Zuschreibung & Auftraggeber:
+Kennt ein Nutzer ansatzweise den Titel eines Werks, so sollte er dieses über eine dedizierte Suche finden können. Häufig findet sich in dem Titel zudem ein Teil des Inhalts, der Funktion oder der Form eines Werks, was dieses Suchfeld darüber hinaus erforderlich macht.
+
+Diese Suchoperation kann auf das **titles**-Attribute der CDA-Datenstruktur zugreifen.
+
+## Medium
+
+Beim Medium kann neben den im Filter aufgelisteten Alternativen Freitext vorhanden sein. Somit ist auch hier eine Suche sinnvoll.
+
+Für Gemälde kann diese Suche auf das **medium**-Attribut der CDA-Datenstruktur zugreifen. Bei Grafiken ist das Attribut nur selten befüllt. Falls es leer sein sollte, steht der Wert meist im **objectName**-Attribut.
+
+## Aufenthaltsort, Besitzer & Sammlung
+
+Die Auflistung des Filters wird sehr viele Punkte beinhalten. Weiß ein Nutzer genau, wonach er sucht, so kann es schneller sein, diese Suche nicht über den Filter, sondern über ein dediziertes Suchfeld durchzuführen. Für den Aufenthaltsort sollten zwei Felder angeboten werden, wobei eines für das Land und eines für die Stadt vorgesehen ist. Auch für den Besitzer sowie die jeweilige Sammlung sollte jeweils ein Feld vorhanden sein.
+
+Diese Suchoperationen können auf die Attribute **provenance**, **exhibitionHistory**, **locations**, **repository** und **owner** der CDA-Datenstruktur zugreifen.
+
+## Künstler, Zuschreibung & Auftraggeber
+
 Auch hier könnte ein Nutzer bereits wissen, von welchem Künstler oder für welchen Auftraggeber die angezeigten Werke sein sollen.
 
-Diese Suchen können auf die Attribute **involvedPersons**, **involvedPersonsNames** oder **???** der CDA-Datenstruktur zugreifen.
+Diese Suchoperationen können auf die Attribute **involvedPersons**, **involvedPersonsNames** oder **???** der CDA-Datenstruktur zugreifen.
 
-### Inhalt:
-Beim Filter für den Inhalt können lediglich übergreifende Kategorien und häufig auftretende Motive angeboten werden. Über dieses Suchfeld kann ein Nutzer nun eigene Suchbegriffe eingeben und so speziellere Suchen vollziehen.
+## Inhalt
 
-Diese Suche kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hier der Inhalt eines Weks im Fließtext erwähnt werden kann.
+Bei der Filterfunktion für den Inhalt können lediglich übergreifende Kategorien und häufig auftretende Motive angeboten werden. Über dieses Suchfeld kann ein Nutzer nun eigene Suchbegriffe eingeben und somit speziellere Suchen vollziehen.
 
-### Signatur & Inschrift & Markierungen:
-Diese Felder werden für Kunstlaien von geringerem Interesse sein. Kunsthistoriker oder Restauratoren hingegen besitzen ein Hintergrundwissen, durch welches diese Felder wieder an Relevanz gewinnen. Werden die Informationen zur Signatur, der Inschrift und den Markierungen auf den Informationskarten als Anzeigeoption ausgesucht und angeboten, so sollten auch entsprechende Suchfelder vorhanden sein.
+Diese Suchoperation kann auf die Attribute **additionalTextInformation**, **description**, **titles** und **provenance** der CDA-Datenstruktur zugreifen, da hierbei der Inhalt eines Werks im Fließtext erwähnt werden kann.
 
-Diese Suchen können auf die entsprechenden Attribute **signature**, **inscription** und **markings** der CDA-Datenstruktur zugreifen, da hier der Inhalt eines Weks im Fließtext erwähnt werden kann.
+## Signatur & Inschrift & Markierungen
 
-### ID & Inventarnummer:
+Diese Felder sind für Kunstlaien voraussichtlich von geringerem Interesse. Kunsthistoriker oder Restauratoren hingegen besitzen ein Hintergrundwissen, durch welches diese Felder für sie an Relevanz gewinnen. Werden die Informationen zur Signatur, der Inschrift und den Markierungen auf den Informationskarten als Anzeigeoption ausgesucht und angeboten, so sollten auch entsprechende Suchfelder vorhanden sein.
+
+Diese Suchoperationen können auf die entsprechenden Attribute **signature**, **inscription** und **markings** der CDA-Datenstruktur zugreifen, da hierbei der Inhalt eines Werks im Fließtext erwähnt werden kann.
+
+## ID & Inventarnummer
+
 Die CDA-ID und die Inventarnummer werden im CDA zu jedem Werk angezeigt. Ebenso gelten sie als Alternativen für die Anzeige auf den Informationskarten. Ist eine dieser Nummern bekannt, so sollte ein Nutzer direkt nach dem entsprechenden Werk suchen können. Wie in der Suche des aktuellen [Archivs](http://lucascranach.org/gallery) kann die Suche dieser Attribute zu einem Suchfeld zusammengefasst werden.
 
-Diese Suchen können auf die entsprechenden Attribute **signature**, **inscription** und **markings** der CDA-Datenstruktur zugreifen, da hier der Inhalt eines Weks im Fließtext erwähnt werden kann.
+Diese Suchoperationen können auf die entsprechenden Attribute **signature**, **inscription** und **markings** der CDA-Datenstruktur zugreifen, da hierbei der Inhalt eines Werks im Fließtext erwähnt werden kann.
