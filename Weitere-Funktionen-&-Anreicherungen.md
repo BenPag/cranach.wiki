@@ -58,28 +58,28 @@ Gerade für Kunsthistoriker oder Restauratoren ist die Restaurationsgeschichte e
 
 Wird ein Werk betrachtet, so könnte interessant sein, welche anderen Werke dieses Datensatzes sich in derselben Sammlung (**repository**-Attribut) oder bei demselben Besitzer (**owner**-Attribut) befinden. Ebenso können Werke thematisch zusammen hängen, so dass Werke mit einem ähnlichen Motiv gemeinsam angezeigt werden könnten. Zusätzlich bietet die CDA-Datenstruktur die Attribute **catalogWorkReferences**, **references** und **secondaryReferences**, welche Verhältnisse zwischen Werken des Datensatzes darstellen.
 
-## Hervorheben neuer Werke
+# Hervorheben neuer Werke
 
 Der Datensatz sollte stets auf dem neusten Stand gehalten werden. Dr. Gunnar Heydenreich wünschte sich an dieser Stelle eine Funktion, welche neu hinzugefügte Werke besonders hervorhebt. Diese ist speziell für Nutzer sinnvoll, welche die Anwendung häufiger besuchen.
 
-## Barrierefreiheit
+# Barrierefreiheit
 
 Barrierefreiheit ist ein Thema, welches auch im Internet mehr an Relevanz gewinnt. Für diese Anwendung sollten Funktionen zur Schaffung der Barrierefreiheit bedacht werden. Dazu zählen beispielsweise Text-to-Speech-Mechanismen, welche einem Nutzer auf Nachfrage den Inhalt einer Galerie-Karte oder einer Hover-Karte vorlesen könnten.
 
-## Karte mit Anlaufstellen
+# Karte mit Anlaufstellen
 
 Ein in den [Interviews](https://github.com/BenPag/cranach/wiki/Interviews) häufig geäußerter Wunsch war eine Kartenansicht. Auf dieser sollen die Standorte aller Werke ersichtlich gemacht werden, wobei eine Eingrenzung auf die Standorte der größten Sammlungen und Museen geschehen sollte. Eine mögliche Erweiterung ist hierbei eine Funktion, um eine Urlaubs-Route zu planen, dieses Feature ist jedoch sekundär. 
 
 Wird ein Favoritensystem implementiert, so sollte diese Funktion lediglich für Favoriten vorhanden sein. So ist eine bessere Übersichtlichkeit gegeben und Nutzer können gezielt die Standorte ihrer Favoriten ermitteln und vergleichen.
 
-## Mobile Ansicht
+# Mobile Ansicht
 
 Die mobile Ansicht wurde im bisherigen Konzept vernachlässigt. Die großen Visualisierungen lassen sich nicht auf einer sehr geringen Fläche darstellen. Für eine mobile Ansicht muss demnach ein anderes kontext- und nutzungsspezifisches Konzept geschaffen werden. Eine Möglichkeit bildet hier die Kombination mit dem Favoritensystem. Dabei könnten in der mobilen Ansicht die zuvor in der PC-Ansicht gespeicherten Favoriten schnell abgerufen und eingesehen werden. Ein weiterer Ansatz wäre die reine Darstellung über eine Galerie, so dass die Visualisierung in der mobilen Ansicht entfallen würde. Vor der Implementierung solch einer Version sollten jedoch zunächst unterschiedliche Konzepte prototypisch erprobt werden.
 
-## Lebensbedingungen
+# Lebensbedingungen
 
 Neben den historischen Ereignissen und den Lebensläufen der wichtigsten Akteure können auch allgemeine Lebensbedingungen Cranachs Werke geprägt haben. Dazu zählen unter anderem Krankheiten und Machtverhältnisse sowie gesellschaftliche Konflikte und Spannungen. Hier gilt es eine Möglichkeit zu finden, diese Lebensbedingungen aufzuzeigen, ohne dadurch das bestehende Design zu überfüllen oder Interaktionen zu beeinträchtigen.
 
-## Cranachs unterschiedliche Rollen in der Gesellschaft
+# Cranachs unterschiedliche Rollen in der Gesellschaft
 
 Cranach war ein vielseitiger Mann. Er war neben der Kunst auch in der Politik tätig und besaß eine Apotheker-Zulassung. Es könnte für einen Nutzer interessant sein, ob diese Tätigkeiten seine Kunst beeinflussten und wie sich Cranach in den unterschiedlichen Rollen in der Gesellschaft einbrachte.
