@@ -21,7 +21,6 @@ Aufgrund der Masse der Daten gilt die Übersichtlichkeit als wichtiger Aspekt. �
   <img src="images/zeitstrahl.png">
 </kbd>
 
-
 Im Kern der Anwendung liegt der Zeitstrahl, welcher die Werke den jeweiligen Entstehungsdaten zuordnet. Er stellt für einen Nutzer den Einstieg in die Anwendung dar und sollte demnach in erster Linie das Interesse wecken. Neben den Werken selbst muss der allgemeine Kontext angereichert werden, wodurch zusätzliche Hintergrundinformationen über die Entstehungszeit bereitgestellt werden. Navigationselemente müssen sofort verstanden werden und gewohnte Muster aufgreifen. Aus diesen Gründen ist der angedachte Zeitstrahl selbst in verschiedene Unterbereiche eingeteilt, wobei jeder Abschnitt eigene Zeitstrahlaspekte darstellt.
 
 ## <a name="werke"></a>Visualisierung der Werke
@@ -77,7 +76,7 @@ Es kann zudem überlegt werden, ob die Hover-Informationskarten mit den [Galerie
 
 ### Bedeutung und Darstellung
 
-Dieser Abschnitt widmet sich der Anreicherung des allgemeinen Kontextes der Werke. Hier werden in Form von Linien-Diagrammen die wichtigsten Ereignisse der Hauptakteure und des allgemeinen Geschehens visualisiert. Als Hauptakteure gelten hierbei Lucas Cranach der Ältere, da dessen Werke im Fokus stehen, Lucas Cranach der Jüngere, da er die Arbeit seines Vaters fortsetzte und Martin Luther, da er in starkem Bezug zu Lucas Cranach dem Älteren stand. Jeder dieser Akteure stellt einen eigenen Zeitstrahl dar, wobei ihre Lebensereignisse jeweils einen Punkt auf dieser "Lebenslinie" darstellen. Wichtig ist, dass diese Visualisierung mit dem zuvor genannten Zeitstrahl synchronisiert wird, also sämtliche Eingrenzungen der X-Achse, auf der die Zeit dargestellt wird, ebenfalls übernommen werden. Da auch die horizontale Skalierung und Position der Jahreswerte abgeglichen wird, benötigt diese Darstellung keine weitere dargestellte Zeitachse. Alle für diese Visualisierung benötigten Daten wurden bereits in Zusammenarbeit mit Gunnar Heydenreich gesammelt und sind [hier](https://github.com/BenPag/cranach/tree/master/prototype/v1.0/src/utils) aufzufinden.
+Dieser Abschnitt widmet sich der Anreicherung des allgemeinen Kontextes der Werke. Hier werden in Form von Linien-Diagrammen die wichtigsten Ereignisse der Hauptakteure und des allgemeinen Geschehens visualisiert. Als Hauptakteure gelten hierbei Lucas Cranach der Ältere, da dessen Werke im Fokus stehen, Lucas Cranach der Jüngere, da er die Arbeit seines Vaters fortsetzte und Martin Luther, da er in starkem Bezug zu Lucas Cranach dem Älteren stand. Jeder dieser Akteure stellt einen eigenen Zeitstrahl dar, wobei ihre Lebensereignisse jeweils einen Punkt auf dieser "Lebenslinie" darstellen. Wichtig ist, dass diese Visualisierung mit dem zuvor genannten Zeitstrahl synchronisiert wird, also sämtliche Eingrenzungen der X-Achse, auf der die Zeit dargestellt wird, ebenfalls übernommen werden. Da auch die horizontale Skalierung und Position der Jahreswerte abgeglichen wird, benötigt diese Darstellung keine weitere dargestellte Zeitachse. Alle für diese Visualisierung benötigten Daten wurden bereits in Zusammenarbeit mit Prof. Dr. Gunnar Heydenreich gesammelt und sind [hier](https://github.com/BenPag/cranach/tree/master/prototype/v1.0/src/utils) aufzufinden.
 
 Eine mögliche Ergänzungen ist hier [Hans Cranach](http://lucascranach.org/lucas-cranach#b1), der erste Sohn Cranachs des Älteren, welcher früh verstarb, jedoch auch in der Werkstatt des Vaters eine Lehre begann. Weiterhin könnte das Leben von [Albrecht von Brandenburg](https://de.wikipedia.org/wiki/Albrecht_von_Brandenburg) interessant sein, welcher als Luthers "Gegenspieler" gilt. Hierbei ist historisch besonders interessant, dass Cranach der Ältere parallel Aufträge von Martin Luther und Albrecht von Brandenburg erhielt.
 
@@ -135,7 +134,7 @@ Diese Bilderreihe gilt als Hintergrund für ein Flächendiagramm, welches die An
 
 Dieses Element wurde als Proof of Concept bereits besonders detailliert umgesetzt und kann, bei weiterer Verwendung von Vue.js und Vuetify, direkt übernommen werden. Der zugehörige Code ist[hier](https://github.com/BenPag/cranach/tree/master/prototype/sliderPoc) einsehbar.
 
-Für die Bilderreihe der zu nutzende Werke sollten in Zusammenarbeit mit Dr. Gunnar Heydenreich Werke aus den Top 100 ausgewählt werden. Zusätzlich muss jeweils der anzuzeigende Bildausschnitt geklärt werden.
+Für die Bilderreihe der zu nutzende Werke sollten in Zusammenarbeit mit Prof. Dr. Gunnar Heydenreich Werke aus den Top 100 ausgewählt werden. Zusätzlich muss jeweils der anzuzeigende Bildausschnitt geklärt werden.
 
 # <a name="nav"></a>Navigation
 
