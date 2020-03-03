@@ -21,6 +21,7 @@ Aufgrund der Masse der Daten gilt die Übersichtlichkeit als wichtiger Aspekt. �
   <img src="images/zeitstrahl.png">
 </kbd>
 
+
 Im Kern der Anwendung liegt der Zeitstrahl, welcher die Werke den jeweiligen Entstehungsdaten zuordnet. Er stellt für einen Nutzer den Einstieg in die Anwendung dar und sollte demnach in erster Linie das Interesse wecken. Neben den Werken selbst muss der allgemeine Kontext angereichert werden, wodurch zusätzliche Hintergrundinformationen über die Entstehungszeit bereitgestellt werden. Navigationselemente müssen sofort verstanden werden und gewohnte Muster aufgreifen. Aus diesen Gründen ist der angedachte Zeitstrahl selbst in verschiedene Unterbereiche eingeteilt, wobei jeder Abschnitt eigene Zeitstrahlaspekte darstellt.
 
 ## <a name="werke"></a>Visualisierung der Werke
