@@ -22,7 +22,7 @@ Wird als CDA-Attribut **???** angegeben, so sind die Attribute zum aktuellen Zei
 
 * **Entstehungszeit:** Die Daten, von wann bin wann ein Werk entstanden ist bzw. hätte entstehen können, aus dem Attribut **dating** der CDA-Datenstruktur.
 
-* **Größe:** Die Dimensionen eines Werks, aus dem Attribut **structuredDimension** der CDA-Datenstruktur. Das Attribut **structuredDimension** ist leider oft fehlerhaft (Breite oder Höhe ist 0), so dass in diesen Fällen auf das Attribut **dimensions** zurückgegriffen werden muss (Dimensionen aus dem Text extrahieren).
+* **Größe:** Die Dimensionen eines Werks, aus dem Attribut **structuredDimension** der CDA-Datenstruktur. Das Attribut **structuredDimension** ist leider oft fehlerhaft, was bedeutet, die Breite oder Höhe ist 0, so dass in diesen Fällen auf das Attribut **dimensions** zurückgegriffen werden muss. Dadurch werden die Dimensionen aus dem Text extrahiert.
 
 * **Besitzer:** Der momentane Besitzer des Werks, aus dem Attribut **owner** der CDA-Datenstruktur.
 
