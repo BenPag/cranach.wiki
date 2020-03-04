@@ -50,6 +50,10 @@ Weiterhin werden in dem Attribut **provenance** unterschiedliche Instanzen genan
 
 Um Cranachs Stil einordnen zu können benötigt ein Nutzer Vergleichsmöglichkeiten. Zu diesem Zweck könnten Werke anderer Künstler derselben Zeit präsentiert werden. Prof. Dr. Gunnar Heydenreich hielt diese Idee für sinnvoll, grenzte hierbei jedoch die Auswahl auf Werke von europäischen Künstlern ein. Solche Werke können über beispielsweise über öffentliche Schnittstellen von Museen oder Sammlungen erlangt werden. Eine Auflistung möglicher Schnittstellen ist [hier](https://www.programmableweb.com/category/museums/api) aufrufbar.
 
+## Verschiedene Versionen eines Werks
+
+Für einen genaueren Einblick in die Geschichte einzelner Werke sind verschiedene Versionen dieser interessant. Hierbei kann präsentiert werden, wie das jeweilige Werk zu einem spezifischen Zeitpunkt aussah und wie es sich im Laufe der Zeit weiterentwickelte.
+
 ## Restaurationsgeschichte
 
 Gerade für Kunsthistoriker oder Restauratoren ist die Restaurationsgeschichte eines Werks interessant. Für Grafiken finden sich hier Informationen in dem [Restaurationsdatensatz](https://github.com/lucascranach/importer/blob/master/docs/json/cda-graphics-restoration.json), welcher jedoch in dieser Form auch für Gemälde und andere Kategorien erscheinen soll. Weiterhin werden solche Details häufig in den Attributen **markings**, **additionalTextInformation**, **inscription**, **description**, **dimensions** und **provenance** genannt.
