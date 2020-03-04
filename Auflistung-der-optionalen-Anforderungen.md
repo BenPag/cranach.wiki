@@ -12,6 +12,10 @@ Im Folgenden werden die weniger priorisierten Anforderungen aufgelistet. Diese k
 * Das System kann fähig sein, die verschiedenen Versionen der Werke bereitzustellen.
 * Das System kann fähig sein, den Zustand der Werke bereitzustellen.
 
+### Sollte
+
+* Das System sollte dem Nutzer die Möglichkeit bieten, dargestellte Informationen eines Werkes an seine persönlichen Präferenzen anzupassen. 
+
 ## Sortierung
 
 ### Kann
