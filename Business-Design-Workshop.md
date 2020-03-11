@@ -20,7 +20,7 @@ Der Fokus lag hierbei auf den folgenden Fragen:
 * Wie kann eine Verknüpfung von Quellen, Daten und historischem Kontext umgesetzt werden? 
 * Wie können die Daten übersichtlich und benutzerorientiert dargestellt und strukturiert werden?
 
-Als Experimente wurden hier ein **Proof of Concept** und die Anfertigung eines **Papier-Prototyps** mit anschließenden **Experteninterviews festgelegt. 
+Als Experimente wurden hier ein **Proof of Concept** und die Anfertigung eines **Papier-Prototyps** mit anschließenden **Experteninterviews** festgelegt. 
 
 # Lean Offerings
 
