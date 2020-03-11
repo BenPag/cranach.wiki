@@ -1,4 +1,4 @@
-Zu Beginn der Projektarbeit fand ein ausführliches Brainstorming statt. Als Grundlage diente ein erstes Treffen mit dem Project Owner Prof. Christian Noss, in welchem ein erster Entwurf sowie erste Anforderungen kommuniziert wurden.
+Um einen ersten Überblick und Ideen zur Domäne zu sammeln, fand ein ausführliches Brainstorming statt. Als Grundlage diente ein erstes Treffen mit dem Project Owner Prof. Christian Noss, in welchem ein erster Entwurf sowie erste Anforderungen kommuniziert wurden.
 
 Nach anfänglicher Recherche kann das [LeMO](https://www.dhm.de/lemo/) (Lebendiges Museum Online) des DHM (Deutsches Historisches Museum) als erster Anhaltspunkt für die angeforderten Ansätze hinzugezogen werden. Relevant ist hierbei zum einen die Einteilung des Zeitstrahls in Epochen und zum anderen die Verwendung eines zweiten Zeitstrahls zur genauen Wahl eines Jahres. Des Weiteren wird die Funktionalitäten einer Navigation durch Scrollen, Hovern und Klicken untersucht.
 
