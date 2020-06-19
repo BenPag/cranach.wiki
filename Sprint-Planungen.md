@@ -4,6 +4,6 @@
 * Dauer der Planung: 1,5 Stunden
 * Beteiligte Personen:
   * Anja Bertels
-  * Domninik Deinmel
+  * Dominik Deimel
   * Benjamin Pagelsdorf
   * Alex Strutz
