@@ -1,5 +1,7 @@
 ### Entwicklung
+* [Sprint-Planungen](https://github.com/BenPag/cranach/wiki/Sprint-Planungen)
 * [Sprint-Retrospektiven](https://github.com/BenPag/cranach/wiki/Sprint-Retrospektiven)
+
 ### Konzept
 * [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
 * [Stakeholder](https://github.com/BenPag/cranach/wiki/Stakeholder)
