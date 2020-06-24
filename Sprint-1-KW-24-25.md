@@ -11,16 +11,16 @@
 
 # Planning
 
-| # | Issue | geschätzter Aufwand | tatsächlicher Aufwand |
-|---|-------|---------------------|-----------------------|
-| [80](https://github.com/BenPag/cranach/issues/80) | Demodaten | 8h | 3h |
-| [81](https://github.com/BenPag/cranach/issues/81) | Technologieentscheidung | 3h | 3h |
-| [82](https://github.com/BenPag/cranach/issues/82) | Projekt Setup | 5h | 2h |
-| [14](https://github.com/BenPag/cranach/issues/14) | CDA Styleguide | 5h | 4h |
-| [11](https://github.com/BenPag/cranach/issues/11) | Darstellung mit Zeitstrahl | 13h | 6h |
-| [101](https://github.com/BenPag/cranach/issues/101) | Vuex als zentrales Daten & State Management | 8h | 10h |
-| [8](https://github.com/BenPag/cranach/issues/8) | Übersicht über Werktypen | 20h | 18h |
-| [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | - |
+| # | Issue | geschätzter Aufwand | tatsächlicher Aufwand | Status |
+|---|-------|---------------------|-----------------------|--------|
+| [80](https://github.com/BenPag/cranach/issues/80) | Demodaten | 8h | 3h | Done |
+| [81](https://github.com/BenPag/cranach/issues/81) | Technologieentscheidung | 3h | 3h | Done |
+| [82](https://github.com/BenPag/cranach/issues/82) | Projekt Setup | 5h | 2h | Done |
+| [14](https://github.com/BenPag/cranach/issues/14) | CDA Styleguide | 5h | 4h | Done |
+| [11](https://github.com/BenPag/cranach/issues/11) | Darstellung mit Zeitstrahl | 13h | 6h | Done |
+| [101](https://github.com/BenPag/cranach/issues/101) | Vuex als zentrales Daten & State Management | 8h | 10h | Done |
+| [8](https://github.com/BenPag/cranach/issues/8) | Übersicht über Werktypen | 20h | 18h | Done |
+| [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | - | On Hold |
 
 Summe geschätzter Aufwand: **70h**
 
