@@ -1,4 +1,5 @@
-# Sprint 1 KW 24/25
+# Allgemein
+
 * Mittwoch, den 20.05.2020 18.00 Uhr
 * Scrum-Master: Alex Strutz
 * Dauer der Planung: 1,5 Stunden
@@ -8,7 +9,7 @@
   * Benjamin Pagelsdorf
   * Alex Strutz
 
-## Planning
+# Planning
 
 | # | Issue | geschätzter Aufwand | tatsächlicher Aufwand |
 |---|-------|---------------------|-----------------------|
@@ -25,7 +26,7 @@ Summe geschätzter Aufwand: **70h**
 
 Summe tatsächlicher Aufwand: **46h**
 
-## Retrospektive
+# Retrospektive
 
 Das Issue [#23](https://github.com/BenPag/cranach/issues/23) kann aufgrund fehlender Datenstrukturen nicht bearbeitet werden.
 
