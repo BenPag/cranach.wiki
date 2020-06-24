@@ -1,6 +1,5 @@
 ### Entwicklung
-* [Sprint-Planungen](https://github.com/BenPag/cranach/wiki/Sprint-Planungen)
-* [Sprint-Retrospektiven](https://github.com/BenPag/cranach/wiki/Sprint-Retrospektiven)
+* [Sprint 1 KW 24/25](https://github.com/BenPag/cranach/wiki/Sprint-1-KW-24-25)
 
 ### Konzept
 * [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
