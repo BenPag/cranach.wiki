@@ -28,6 +28,5 @@ Summe tatsächlicher Aufwand: **46h**
 
 # Retrospektive
 
-Das Issue [#23](https://github.com/BenPag/cranach/issues/23) kann aufgrund fehlender Datenstrukturen nicht bearbeitet werden.
-
-Eine Evaluation des Arbeitsprozesses ist [hier](https://github.com/BenPag/cranach/projects/4) zu finden.
+- Das Issue [#23](https://github.com/BenPag/cranach/issues/23) kann aufgrund fehlender Datenstrukturen nicht bearbeitet werden.
+- Eine Evaluation des Arbeitsprozesses ist [hier](https://github.com/BenPag/cranach/projects/4) zu finden.
