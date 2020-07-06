@@ -1,4 +1,5 @@
 ### Entwicklung
+* [Code Conventions](https://github.com/BenPag/cranach/wiki/Code-Conventions)
 * [Sprint 1 KW 24/25](https://github.com/BenPag/cranach/wiki/Sprint-1-KW-24-25)
 * [Sprint 2 KW 26/27](https://github.com/BenPag/cranach/wiki/Sprint-2-KW-26-27)
 
