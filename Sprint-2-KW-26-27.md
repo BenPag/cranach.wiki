@@ -1,6 +1,6 @@
 # Allgemein
 
-* Mittwoch, den 24.05.2020 14.30 Uhr
+* Mittwoch, den 24.06.2020 14.30 Uhr
 * Scrum-Master: Anja Bertels
 * Dauer der Planung: 1h30m
 * Beteiligte Personen:
