@@ -1,18 +1,36 @@
+# Allgemein
+
+* Mittwoch, den 08.07.2020 11.00 Uhr
+* Scrum-Master: Dominik Deimel
+* Dauer der Planung: 1h30m
+* Beteiligte Personen:
+  * Anja Bertels
+  * Dominik Deimel
+  * Benjamin Pagelsdorf
+  * Alex Strutz
+
+# Planning
+
 | # | Issue | geschätzter Aufwand | tatsächlicher Aufwand | Status |
 |---|-------|---------------------|-----------------------|--------|
-| [122](https://github.com/BenPag/cranach/issues/122) | Generalisierung der Daten | Schätzung: 5h | - | open |
-| [120](https://github.com/BenPag/cranach/issues/120) | Backend & Frontend via HTTP  | Schätzung: 2h | - | open |
-| [119](https://github.com/BenPag/cranach/issues/119) | Projekt Roadmap erstellen | - | - | open |
-| [118](https://github.com/BenPag/cranach/issues/118) | Fehlende Informationen im PaintingsParser | Schätzung: 2h | - | open |
-| [114](https://github.com/BenPag/cranach/issues/114) | Benennung der graphischen Elemente | Schätzung: 2h | - | open |
-| [55](https://github.com/BenPag/cranach/issues/55) | Zustand der Werke | Schätzung: 3h | - | open |
-| [40](https://github.com/BenPag/cranach/issues/40) | Ausführliche Darstellung | Schätzung: 5h | - | open |
-| [26](https://github.com/BenPag/cranach/issues/26) | Materialien und Techniken anzeigen | Schätzung: 2h | - | open |
-| [24](https://github.com/BenPag/cranach/issues/24) | Klassifikation visualisieren | - | - | open |
-| [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | Schätzung: 8h | - | open |
-| [22](https://github.com/BenPag/cranach/issues/22) | Titel anzeigen | Schätzung: 1h | - | open |
-| [21](https://github.com/BenPag/cranach/issues/21) | Auftraggeber anzeigen | Schätzung: 1h | - | open |
-| [19](https://github.com/BenPag/cranach/issues/19) | Geographische Attribute | Schätzung: 5h | - | open |
-| [17](https://github.com/BenPag/cranach/issues/17) | Wichtigste Darstellungen von Werken | Schätzung: 5h | - | open |
-| [15](https://github.com/BenPag/cranach/issues/15) | Datierung von Werken | Schätzung: 1h | - | open |
-| [13](https://github.com/BenPag/cranach/issues/13) | Wichtigste Informationen einsehen | Schätzung: 2h | - | open |
+| [17](https://github.com/BenPag/cranach/issues/17) | Wichtigste Darstellungen von Werken | 5h | - | open |
+| [19](https://github.com/BenPag/cranach/issues/19) | Geographische Attribute | 5h | - | open |
+| [26](https://github.com/BenPag/cranach/issues/26) | Materialien und Techniken anzeigen | 2h | - | open |
+| [40](https://github.com/BenPag/cranach/issues/40) | Ausführliche Darstellung | 5h | - | open |
+| [55](https://github.com/BenPag/cranach/issues/55) | Zustand der Werke | 3h | - | open |
+| [114](https://github.com/BenPag/cranach/issues/114) | Benennung der graphischen Elemente | 2h | - | open |
+| [118](https://github.com/BenPag/cranach/issues/118) | Fehlende Informationen im PaintingsParser | 2h | - | open |
+| [119](https://github.com/BenPag/cranach/issues/119) | Projekt Roadmap erstellen | 3h | - | open |
+| [120](https://github.com/BenPag/cranach/issues/120) | Backend & Frontend via HTTP  | 2h | - | To Do |
+| [122](https://github.com/BenPag/cranach/issues/122) | Generalisierung der Daten | 5h | - | To Do |
+| [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | - | On Hold |
+| [24](https://github.com/BenPag/cranach/issues/24) | Klassifikation visualisieren | - | - | On Hold |
+
+Summe geschätzter Aufwand: **47h**
+
+Summe tatsächlicher Aufwand: ****
+
+# Retrospektive
+
+- Das Issue [#23](https://github.com/BenPag/cranach/issues/23) kann aufgrund fehlender Datenstrukturen nicht bearbeitet werden.
+- Das Issue [#24](https://github.com/BenPag/cranach/issues/24) kann aufgrund fehlender Datenstrukturen nicht bearbeitet werden.
