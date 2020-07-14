@@ -7,3 +7,5 @@
     * **Areaslider** beschreibt den Bereich zwischen _Startpicker_ und _Endpicker_
 * **Gallery** beschreibt die Zwischenebene von _Visualization_ und Detailseite (Weiterleitung CDA) und beinhaltet verschiedene _Exhibit_ Elemente
   * **Exhibit** beschreibt ein Element der _Gallery_ und beinhaltet zu einem Werk genauere Informationen
+
+![](images/naming_conventions.png)
