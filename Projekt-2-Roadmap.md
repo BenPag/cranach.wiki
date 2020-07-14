@@ -1,3 +1,3 @@
 <kbd>
-  <img src="images/Cranach_Roadmap.png">
+  <img src="images/roadmap.png">
 </kbd>
