@@ -23,7 +23,7 @@
 | [119](https://github.com/BenPag/cranach/issues/119) | Projekt Roadmap erstellen | 3h | - | open |
 | [120](https://github.com/BenPag/cranach/issues/120) | Backend & Frontend via HTTP  | 2h | - | To Do |
 | [122](https://github.com/BenPag/cranach/issues/122) | Generalisierung der Daten | 5h | - | To Do |
-| [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | - | On Hold |
+| [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | 10h | Done |
 | [24](https://github.com/BenPag/cranach/issues/24) | Klassifikation visualisieren | - | - | On Hold |
 
 Summe geschätzter Aufwand: **47h**
