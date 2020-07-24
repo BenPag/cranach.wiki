@@ -23,7 +23,7 @@
 | [8](https://github.com/BenPag/cranach/issues/8) | Übersicht über Werktypen | 20h | 18h | Done |
 | [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | - | On Hold |
 
-Weitere Abstimmungen und Termine: 32h
+KickOff, Teamzusammenstellung, Termine zu Projekt 2: 32h
 
 Summe geschätzter Aufwand: **73h**
 
