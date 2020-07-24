@@ -11,6 +11,17 @@
   * Alex Strutz
 
 # Planning
+| # | Issue | geschätzter Aufwand | tatsächlicher Aufwand | Status |
+|---|-------|---------------------|-----------------------|--------|
+| [130](https://github.com/BenPag/cranach/issues/130) | Konzept für Filterung | Schätzung: 20h | - | open |
+| [129](https://github.com/BenPag/cranach/issues/129) | Logging erweitern | Schätzung: 8h | - | open |
+| [108](https://github.com/BenPag/cranach/issues/108) | Error Handling mit Exceptions | Schätzung: 20h | - | open |
+| [44](https://github.com/BenPag/cranach/issues/44) | Zurücksetzung der Filter/Suche | Schätzung: 3h | - | open |
+| [42](https://github.com/BenPag/cranach/issues/42) | Anzeige der ausgewählten Filter | Schätzung: 3h | - | open |
+| [33](https://github.com/BenPag/cranach/issues/33) | Filterung nach Zeit | Schätzung: 3h | - | open |
+| [31](https://github.com/BenPag/cranach/issues/31) | Filterung nach Kategorie | Schätzung: 3h | - | open |
+| [27](https://github.com/BenPag/cranach/issues/27) | Implementation der Filterung | Schätzung: 13h | - | open |
+| [26](https://github.com/BenPag/cranach/issues/26) | Materialien und Techniken anzeigen | Schätzung: 2h | - | open |
 
 Summe geschätzter Aufwand: ****
 
