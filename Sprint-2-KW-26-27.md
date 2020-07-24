@@ -3,6 +3,7 @@
 * Mittwoch, den 24.06.2020 14.30 Uhr
 * Scrum-Master: Anja Bertels
 * Dauer der Planung: 1h30m
+* Dauer der Dokumentation: 1h30
 * Beteiligte Personen:
   * Anja Bertels
   * Dominik Deimel
@@ -24,9 +25,9 @@
 | [22](https://github.com/BenPag/cranach/issues/22) | Titel anzeigen | 1h | 4h | Done |
 | [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | | On Hold |
 
-Summe geschätzter Aufwand: **47h**
+Summe geschätzter Aufwand: **50h**
 
-Summe tatsächlicher Aufwand: **55h**
+Summe tatsächlicher Aufwand: **58h**
 
 # Retrospektive
 
