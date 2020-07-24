@@ -23,7 +23,7 @@
 | [8](https://github.com/BenPag/cranach/issues/8) | Übersicht über Werktypen | 20h | 18h | Done |
 | [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | - | On Hold |
 
-Summe geschätzter Aufwand: **70h**
+Summe geschätzter Aufwand: **73h**
 
 Summe tatsächlicher Aufwand: **49h**
 
