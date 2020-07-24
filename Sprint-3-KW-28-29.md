@@ -27,11 +27,15 @@
 | [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | 10h | Done |
 | [24](https://github.com/BenPag/cranach/issues/24) | Klassifikation visualisieren | - | - | On Hold |
 
-Gespräch mit Prof. Dr. Gunnar Heydenreich: 1h
-
 Summe geschätzter Aufwand: **53h**
 
-Summe tatsächlicher Aufwand: **44h**
+Summe tatsächlicher Aufwand: **40h**
+
+Gespräch mit Prof. Dr. Gunnar Heydenreich: 1h
+
+Aufwand für Planung und Dokumentation: 3h
+
+Gesamtaufwand: **44h**
 
 # Retrospektive
 
