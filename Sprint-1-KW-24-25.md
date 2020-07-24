@@ -23,11 +23,15 @@
 | [8](https://github.com/BenPag/cranach/issues/8) | Übersicht über Werktypen | 20h | 18h | Done |
 | [23](https://github.com/BenPag/cranach/issues/23) | Kategorisierung | 8h | - | On Hold |
 
-KickOff, Teamzusammenstellung, Termine zu Projekt 2: 32h
-
 Summe geschätzter Aufwand: **73h**
 
-Summe tatsächlicher Aufwand: **81h**
+Summe tatsächlicher Aufwand: **46h**
+
+KickOff, Teamzusammenstellung, Termine zu Projekt 2: 32h
+
+Aufwand für Planung und Dokumentation: 3h
+
+Gesamtaufwand: **81h**
 
 # Retrospektive
 
