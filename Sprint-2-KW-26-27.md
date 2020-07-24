@@ -27,7 +27,11 @@
 
 Summe geschätzter Aufwand: **50h**
 
-Summe tatsächlicher Aufwand: **58h**
+Summe tatsächlicher Aufwand: **55h**
+
+Planung und Dokumentation: 3h
+
+Gesamtaufwand: **58**
 
 # Retrospektive
 
