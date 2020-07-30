@@ -8,6 +8,7 @@
 ### Entwicklung
 * [Code Conventions](https://github.com/BenPag/cranach/wiki/Code-Conventions)
 * [Benennung der graphischen Elemente](http://github.com/BenPag/cranach/wiki/Benennung-der-graphischen-Elemente)
+* [Konzept Filterung](https://github.com/BenPag/cranach/wiki/Konzept-Filterung)
 * [Projekt 2 Roadmap](https://github.com/BenPag/cranach/wiki/Projekt-2-Roadmap)
 
 ### Konzept
