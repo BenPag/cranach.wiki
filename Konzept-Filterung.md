@@ -5,23 +5,21 @@ Für die Filterung wurden sowohl externe Libraries, als auch Javascript-eigene M
 * [Array.forEach](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/foreach)
 * [for](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Statements/for)
 
-Der Mengentest wurde für verschiedene Datenmengen wiederholt und zeigt die jeweilige Dauer (mittels performance.now) im Graphen abhängig von der Menge an Datensätze an. Die Tests wurden im selben Browser mit dem selben Rechner und einer blanken HTML-Seite 20-fach durchgeführt. Die angezeigten Werte stellen das Mittel da. Der Filter sollte bestimmen, ob eine ID > 500000 ist.
+Der Mengentest wurde für verschiedene Datenmengen wiederholt und zeigt die jeweilige Dauer (mittels performance.now) im Graphen abhängig von der Menge an Datensätze an. Die Tests wurden im selben Browser mit dem selben Rechner und einer blanken HTML-Seite 20-fach durchgeführt. Die angezeigten Werte stellen das Mittel da. Der Filter sollte bestimmen, ob eine ID > 500000 ist und sie dann in ein Array `res` pushen.
 
 ## Mengentest
 
 ### Array.filter
 Die Funktion filter wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Der im Mengentest gemessene Aufruf lautet
 ```javascript
-data.filter((d) => d.id > 500000);
+res = data.filter((d) => d.id > 500000);
 ```
-Es ist festzuhalten, dass tbd.
 
 ### Array.some
 Die Funktion some wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Der im Mengentest gemessene Aufruf lautet
 ```javascript
-data.some((d) => d.id > 500000);
+res = data.some((d) => d.id > 500000);
 ```
-Es ist festzuhalten, dass tbd.
 
 ### Array.forEach
 Die Funktion forEach wird auf einem Array angewendet, wobei eine Funktion für jedes Element übergeben wird. Der im Mengentest gemessene Aufruf lautet
@@ -32,7 +30,6 @@ data.forEach((d) => {
     }
 });
 ```
-Es ist festzuhalten, dass tbd.
 
 ### for-Schleife
 Es wird durch das Array iteriert, wobei in jeder Iteration das Element per Indexierung geladen werden muss. Der im Mengentest gemessene Aufruf lautet
@@ -43,10 +40,11 @@ data.forEach((d) => {
     }
 });
 ```
-Es ist festzuhalten, dass tbd.
 
 ### Vergleich und Auswahl der Filtermethode
-tbd 
+Die Messung wurde mit [performance.now()](https://developer.mozilla.org/en-US/docs/Web/API/Performance/now) ausgeführt. [Aus Sicherheitsgründen](https://spectreattack.com/) runden verschiedene Browser die Ergebnisse. Da Firefox auf 1ms rundet (was für diese Tests zu ungenau ist), wurde Chrome genutzt. In dem unten stehenden Diagramm ist zu erkennen, dass hier Ergebnismengen browserseitig geclustered und gerundet wurden, wodurch unnatürliche Sprünge zu erkennen sind.  
+
+Aus dem Diagramm lässt sich ableiten, dass die for-Schleife von Beginn an am längsten läuft und ist daher, auch aufgrund ihrer umfangreicheren Syntax und [dem für airbnb schlechten Stil](https://github.com/airbnb/javascript#iterators--nope) zu vernachlässigen. Die (für solche Zwecke dedizierte) Methode Array.filter, sowie die Schleife Array.forEach weisen eine ähnliche Laufzeit aus. Die **geringste Laufzeit hat Array.some** mit übergebener Filterfunktion. Daher wird diese Lösung favorisiert, falls einige Filter nicht mit some umsetzbar sind, wäre **Array.filter die nächste Alternative**.
 
 ![](https://raw.githubusercontent.com/BenPag/cranach/feature/%23130-filterconcept/docs/performancetest/vergleich.PNG?token=AFM2WI4GZGPGANO3XMXJ3CK7F2MN2)
 
