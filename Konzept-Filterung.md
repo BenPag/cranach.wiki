@@ -5,17 +5,29 @@ Für die Filterung wurden sowohl externe Libraries, als auch Javascript-eigene M
 * Array.forEach
 * for-Schleife
 
-Der Mengentest wurde für verschiedene Datenmengen wiederholt und zeigt die jeweilige Dauer (mittels performance.now) im Graphen an. Die Tests wurden im selben Browser mit dem selben Rechner und einer blanken HTML-Seite durchgeführt.
+Der Mengentest wurde für verschiedene Datenmengen wiederholt und zeigt die jeweilige Dauer (mittels performance.now) im Graphen abhängig von der Menge an Datensätze an. Die Tests wurden im selben Browser mit dem selben Rechner und einer blanken HTML-Seite 20-fach durchgeführt. Die angezeigten Werte stellen das Mittel da. Der Filter sollte bestimmen, ob eine ID > 500000 ist.
 
 ## Mengentest
 
 ### Array.filter
+Die Funktion filter wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Im Mengentest war der gemessene Aufruf `data.filter((d) => d.id > 500000);`. Es ist festzuhalten, dass tbd.
+
 ![](https://via.placeholder.com/728x500.png?text=Diagramm%20folgt)
 
 ### Array.some
+Die Funktion some wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Im Mengentest war der gemessene Aufruf `data.some((d) => d.id > 500000);`. Es ist festzuhalten, dass tbd.
+
 ![](https://via.placeholder.com/728x500.png?text=Diagramm%20folgt)
 
 ### Array.forEach
+Die Funktion some wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Im Mengentest war der gemessene Aufruf: 
+```data.forEach((d) => {
+                    if (d.id > 500000) {
+                        res.push(d);
+                    }
+                });```
+ Es ist festzuhalten, dass tbd.
+
 ![](https://via.placeholder.com/728x500.png?text=Diagramm%20folgt)
 
 ### for-Schleife
