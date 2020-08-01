@@ -12,7 +12,7 @@ Der Mengentest wurde für verschiedene Datenmengen wiederholt und zeigt die jewe
 ### Array.filter
 Die Funktion filter wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Im Mengentest war der gemessene Aufruf `data.filter((d) => d.id > 500000);`. Es ist festzuhalten, dass tbd.
 
-![](https://via.placeholder.com/728x500.png?text=Diagramm%20folgt)
+![](https://raw.githubusercontent.com/BenPag/cranach/feature/%23130-filterconcept/docs/performancetest/vergleich.PNG?token=AFM2WI4GZGPGANO3XMXJ3CK7F2MN2)
 
 ### Array.some
 Die Funktion some wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Im Mengentest war der gemessene Aufruf `data.some((d) => d.id > 500000);`. Es ist festzuhalten, dass tbd.
