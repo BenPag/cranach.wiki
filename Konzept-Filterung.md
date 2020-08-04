@@ -15,12 +15,6 @@ Die Funktion filter wird auf einem Array angewendet, wobei eine Filterfunktion �
 res = data.filter((d) => d.id > 500000);
 ```
 
-### Array.some
-Die Funktion some wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Der im Mengentest gemessene Aufruf lautet
-```javascript
-res = data.some((d) => d.id > 500000);
-```
-
 ### Array.forEach
 Die Funktion forEach wird auf einem Array angewendet, wobei eine Funktion für jedes Element übergeben wird. Der im Mengentest gemessene Aufruf lautet
 ```javascript
