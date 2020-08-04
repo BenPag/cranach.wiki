@@ -1,0 +1,19 @@
+# Allgemein
+
+* Mittwoch, den 05.08.2020 17.30 Uhr
+* Scrum-Master:
+* Dauer der Planung:
+* Dauer der Dokumentation:
+* Beteiligte Personen:
+  * Anja Bertels
+  * Dominik Deimel
+  * Benjamin Pagelsdorf
+  * Alex Strutz
+
+# Planning
+
+Summe geschätzter Aufwand: ****
+
+Summe tatsächlicher Aufwand: ****
+
+# Retrospektive
