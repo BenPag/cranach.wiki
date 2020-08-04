@@ -1,7 +1,6 @@
 ## Allgemein
 Für die Filterung wurden sowohl externe Libraries, als auch Javascript-eigene Methoden miteinbezogen. Es wurde ein Performancetest durchgeführt für Arrays verschiedener Größen, wobei die Datenstruktur stets den Originaldaten (paintings.json) entsprach. Folgende Methoden/Libraries wurden getestet: 
 * [Array.filter](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
-* [Array.some](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
 * [Array.forEach](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/foreach)
 * [for](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Statements/for)
 
