@@ -1,7 +1,7 @@
 # Allgemein
 
 * Mittwoch, den 05.08.2020 17.30 Uhr
-* Scrum-Master:
+* Scrum-Master: Alex Strutz
 * Dauer der Planung:
 * Dauer der Dokumentation:
 * Beteiligte Personen:
