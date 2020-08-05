@@ -9,6 +9,7 @@
   * Dominik Deimel
   * Benjamin Pagelsdorf
   * Alex Strutz
+* Abwesenheiten: keine
 
 # Planning
 
