@@ -9,6 +9,7 @@
   * Dominik Deimel
   * Benjamin Pagelsdorf
   * Alex Strutz
+* Abwesenheiten: keine
 
 # Planning
 | # | Issue | geschätzter Aufwand | tatsächlicher Aufwand | Status |
