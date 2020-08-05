@@ -1,21 +1,21 @@
 ## Allgemein
-Für die Filterung wurden sowohl externe Libraries (in der ADR), als auch Javascript-eigene Methoden miteinbezogen. Es wurde ein Performancetest durchgeführt für Arrays verschiedener Größen, wobei die Datenstruktur stets den Originaldaten (paintings.json) entsprach. Folgende Methoden wurden getestet: 
+Für die Filterung wurden sowohl externe Libraries (in der ADR), als auch JavaScript-eigene Methoden mit einbezogen. Es wurde ein Performancetest für Arrays verschiedener Größen durchgeführt, wobei die Datenstruktur stets den Originaldaten (`paintings.json`) entsprach. Folgende Methoden wurden getestet: 
 * [Array.filter](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 * [Array.forEach](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/foreach)
 * [for](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Statements/for)
 
-Der Mengentest wurde für verschiedene Datenmengen wiederholt und zeigt die jeweilige Dauer (mittels performance.now) im Graphen abhängig von der Menge an Datensätze an. Die Tests wurden im selben Browser mit dem selben Rechner und einer blanken HTML-Seite 20-fach durchgeführt. Die angezeigten Werte stellen das Mittel da. Der Filter sollte bestimmen, ob eine ID > 500000 ist und sie dann in ein Array `res` pushen.
+Der Mengentest wurde für verschiedene Datenmengen wiederholt und zeigt die jeweilige Dauer (mittels performance.now) im Graphen abhängig von der Menge an Datensätze an. Die Tests wurden im selben Browser mit dem selben Rechner und einer blanken HTML-Seite 20-fach durchgeführt. Die angezeigten Werte stellen das Mittel dar. Der Filter sollte bestimmen, ob eine ID > 500000 ist und sie dann in ein Array `res` pushen.
 
 ## Mengentest
 
 ### Array.filter
-Die Funktion filter wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Der im Mengentest gemessene Aufruf lautet
+Die Funktion `filter` wird auf einem Array angewendet, wobei eine Filterfunktion übergeben wird. Der im Mengentest gemessene Aufruf lautet
 ```javascript
 res = data.filter((d) => d.id > 500000);
 ```
 
 ### Array.forEach
-Die Funktion forEach wird auf einem Array angewendet, wobei eine Funktion für jedes Element übergeben wird. Der im Mengentest gemessene Aufruf lautet
+Die Funktion `forEach` wird auf einem Array angewendet, wobei eine Funktion für jedes Element übergeben wird. Der im Mengentest gemessene Aufruf lautet
 ```javascript
 data.forEach((d) => {
     if (d.id > 500000) {
