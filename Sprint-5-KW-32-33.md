@@ -26,7 +26,7 @@
 | [67](https://github.com/BenPag/cranach/issues/67) | Filterung nach Beschaffenheit | Schätzung: 3h | - | open |
 | [70](https://github.com/BenPag/cranach/issues/70) | Filterung nach Stakeholder/Zielgruppe | Schätzung: 3h | - | open |
 | [71](https://github.com/BenPag/cranach/issues/71) | Filterung nach Religion | Schätzung: 3h | - | open |
-| [131](https://github.com/BenPag/cranach/issues/131) | ESLint sinnvoll im Backend nutzen | Schätzung: 2h | - | open |
+| [131](https://github.com/BenPag/cranach/issues/131) | ESLint sinnvoll im Backend nutzen | Schätzung: 2h | 3h | open |
 | [132](https://github.com/BenPag/cranach/issues/132) | Performance Issues | Schätzung: 5h | - | open |
 | [133](https://github.com/BenPag/cranach/issues/133) | Bereitstellung auf Server | Schätzung: 8h | - | open |
 
