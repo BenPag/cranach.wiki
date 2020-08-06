@@ -42,3 +42,4 @@ Gesamtaufwand: **44h**
 
 - Das Issue [#122](https://github.com/BenPag/cranach/issues/122) hat sich nachdem Termin mit dem Stakeholder erledigt, da in Zukunft eine andere Art und Weise der Datierung genutzt/implementiert werden soll.
 - Das Issue [#24](https://github.com/BenPag/cranach/issues/24) kann aufgrund fehlender Datenstrukturen nicht bearbeitet werden.
+- Eine Evaluation des Arbeitsprozesses ist [hier](https://github.com/BenPag/cranach/projects/7) zu finden.
