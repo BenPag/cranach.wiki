@@ -35,3 +35,7 @@ Gesamtaufwand: **48h**
 Summe: **231h**
 
 # Retrospektive
+
+- Das Issue [#26](https://github.com/BenPag/cranach/issues/26) kann aufgrund fehlender Datenstrukturen nicht bearbeitet werden.
+- Aufgrund zeitlicher Probleme und einer ineffizienten Arbeitsweise wurden viele Issues nicht abgeschlossen.
+- Eine Evaluation des Arbeitsprozesses ist [hier](https://github.com/BenPag/cranach/projects/8) zu finden.
