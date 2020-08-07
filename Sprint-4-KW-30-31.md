@@ -24,8 +24,14 @@
 | [129](https://github.com/BenPag/cranach/issues/129) | Logging erweitern | 8h | 11h | Done |
 | [130](https://github.com/BenPag/cranach/issues/130) | Konzept für Filterung | 20h | 18h | Done |
 
-Summe geschätzter Aufwand: **75**
+Summe geschätzter Aufwand: **75h**
 
-Summe tatsächlicher Aufwand: **45**
+Summe tatsächlicher Aufwand: **45h**
+
+Aufwand für Planung und Dokumentation: 3h
+
+Gesamtaufwand: **48h**
+
+Summe: **231h**
 
 # Retrospektive
