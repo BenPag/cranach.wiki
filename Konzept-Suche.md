@@ -18,13 +18,55 @@ Eine genaue Beschreibung, sowie die einzelnen Vor- und Nachteile sind in der ADR
 
 ## Performancetest
 
-Ähnlich wie im Filterkonzept wird ein Suchbefehl für verschieden große Datenmengen ausgeführt im selben Browser und unter den selben Voraussetzungen. Es handelt sich um einen Mengentest.
+Ähnlich wie im Filterkonzept wird ein Suchbefehl für verschieden große Datenmengen ausgeführt im selben Browser und unter den selben Voraussetzungen. Es handelt sich um einen Mengentest. Der Suchbegriff nach welchem in den Tests gesucht wurde war '1700'. Die indizierten Felder sind `startDate`, `endDate`, `title` und `artists`. Die Ergebnismenge wird in dem Array `res` gespeichert.
 
 ### Array.filter
 
+Ähnlich wie im Filterkonzept wird eine Filterfunktion übergeben. Diese Filterfunktion prüft den Suchbegriff gegen alle indexierbaren Felder, falls eins zutrifft, wird der Eintrag zurückgegeben. Es findet keine Gewichtung statt, falls ein Suchbegriff mehrfach in einem Eintrag gefunden wird.
+
+```javascript
+res = data.filter((d) => {
+    d.startDate.toString().includes('1700') || d.endDate.toString().includes('1700') || d.title.includes('1700') || d.artists.includes('1700')
+});
+```
+
 ### Lunr.js
 
+Lunr.js ist eine JavaScript-Library, die sowohl über NPM als auch über CDN genutzt werden kann. Zu Beginn muss ein Index erstellt werden, der sowohl einen unique identifier (in dem Fall das Feld `id`), als auch die zu durchsuchenden Felder übergeben bekommt. Daraufhin kann auf diesem Index gesucht werden, mit der Ergebnismenge als Rückgabewert.
+
+```javascript
+const index = lunr(function () {
+    this.ref('id');
+    this.field('endDate');
+    this.field('startDate');
+    this.field('title');
+    this.field('artists');
+
+    data.forEach(function (doc) {
+        this.add(doc)
+    }, this);
+});
+res = index.search('1700');
+```
+
 ### Elasticlunr.js
+
+Elasticlunr.js ist eine Erweiterung von lunr.js, die sich durch weitere Konfigurationsmöglichkeiten auszeichnet. Indexierung und Suche laufen syntaktisch beinahe ähnlich ab.
+
+```javascript
+const index = elasticlunr(function () {
+    this.setRef('id')
+    this.addField('endDate')
+    this.addField('startDate')
+    this.addField('title')
+    this.addField('artists')
+
+    data.forEach(function (doc) {
+    this.addDoc(doc)
+    }, this)
+});
+res = index.search('1700');
+```
 
 ### Algolia
 
@@ -36,9 +78,22 @@ Eine genaue Beschreibung, sowie die einzelnen Vor- und Nachteile sind in der ADR
 
 ### Fuse.js
 
-### Vergleich und Auswahl der Filtermethode
+Fuse.js ist eine leichtgewichtige Search Engine, die "fuzzy string matching" nutzt. Das bedeutet, dass Suchergebnisse nicht exakt, sondern nur approximativ verglichen werden, was zum einen Tippfehler auffangen, aber auch (laut den Entwicklern) die Geschwindigkeit erhöhen soll. Im Test wurde hierbei sehr viele _false positives_ zurückgegeben (750 statt 50).
+
+```javascript
+const fuse = new Fuse(data, {
+    keys: ['startDate', 'endDate', 'title', 'artists']
+});
+res = fuse.search('1700');
+```
+
+### Vergleich und Auswahl der Suchmethode
 Die Messung wurde mit [performance.now()](https://developer.mozilla.org/en-US/docs/Web/API/Performance/now) ausgeführt. [Aus Sicherheitsgründen](https://spectreattack.com/) runden verschiedene Browser die Ergebnisse. Da Firefox auf 1ms rundet (was für diese Tests zu ungenau ist), wurde Chrome genutzt. In dem unten stehenden Diagramm ist zu erkennen, dass hier Ergebnismengen browserseitig geclustered und gerundet wurden, wodurch unnatürliche Sprünge zu erkennen sind.  
 
+#### Performance ohne Indexierung
+tbd Diagramm
+
+#### Performance mit Indexierung
 tbd Diagramm
 
 ## Caching/Zwischenspeicherung
