@@ -34,7 +34,7 @@ Aufwand für Planung und Dokumentation: 3h
 
 Gesamtaufwand: **58h**
 
-Summe: **139**
+Summe: **139h**
 
 # Retrospektive
 
