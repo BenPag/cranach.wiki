@@ -2,8 +2,8 @@
 
 * Mittwoch, den 05.08.2020 17.30 Uhr
 * Scrum-Master: Alex Strutz
-* Dauer der Planung: 1h
-* Dauer der Dokumentation: 
+* Dauer der Planung: 1h30
+* Dauer der Dokumentation: 1h30
 * Beteiligte Personen:
   * Anja Bertels
   * Dominik Deimel
