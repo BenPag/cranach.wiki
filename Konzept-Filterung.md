@@ -43,8 +43,8 @@ Aus dem Diagramm lässt sich ableiten, dass die for-Schleife von Beginn an am l�
 
 
 ## Material/Quellen
-* [Excel-Sheet der Mengentests](https://github.com/BenPag/cranach/blob/feature/%23130-filterconcept/docs/performancetest/vergleich.xlsx)
-* [Rohdaten der Mengentests](https://github.com/BenPag/cranach/blob/feature/%23130-filterconcept/docs/performancetest/performance.txt)
-* [HTML mit Mengentests](https://github.com/BenPag/cranach/blob/feature/%23130-filterconcept/docs/performancetest/performance.html)
+* [Excel-Sheet der Mengentests](https://github.com/BenPag/cranach/blob/develop/docs/performancetest/vergleich.xlsx)
+* [Rohdaten der Mengentests](https://github.com/BenPag/cranach/blob/develop/docs/performancetest/performance.txt)
+* [HTML mit Mengentests](https://github.com/BenPag/cranach/blob/develop/docs/performancetest/performance.html)
 * [Andygup.net: Gegenüberstellung von Filter in Arrays](http://www.andygup.net/fastest-way-to-find-an-item-in-a-javascript-array/)  
 * [medium.com: Slice vs. filter](https://medium.com/@justintulk/javascript-performance-array-slice-vs-array-filter-4573d726aacb)
