@@ -34,6 +34,8 @@ Aufwand für Planung und Dokumentation: 3h
 
 Gesamtaufwand: **58h**
 
+Summe: **139**
+
 # Retrospektive
 
 - Das Issue [#23](https://github.com/BenPag/cranach/issues/23) kann aufgrund fehlender Datenstrukturen nicht bearbeitet werden.
