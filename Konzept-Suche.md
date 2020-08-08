@@ -76,6 +76,8 @@ res = index.search('1700');
 
 ### Search-index
 
+Search-index ist eine auf Filterfunktionen basierende Suchlibrary, die besonders schlank ist. Sie arbeitet mit Datenbank-ähnlichen Befehlen und bietet logische Verkettungen wie AND oder OR. Da die neusten Versionen allesamt nicht stabil laufen und häufig unbehandelte Exceptions werfen, wird Search-index nicht weiter in Betracht gezogen. Näheres dazu ist in der ADR zu finden.
+
 ### Fuse.js
 
 Fuse.js ist eine leichtgewichtige Search Engine, die "fuzzy string matching" nutzt. Das bedeutet, dass Suchergebnisse nicht exakt, sondern nur approximativ verglichen werden, was zum einen Tippfehler auffangen, aber auch (laut den Entwicklern) die Geschwindigkeit erhöhen soll. Im Test wurde hierbei sehr viele _false positives_ zurückgegeben (750 statt 50).
