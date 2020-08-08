@@ -18,7 +18,7 @@ Eine genaue Beschreibung, sowie die einzelnen Vor- und Nachteile sind in der ADR
 
 ## Performancetest
 
-Ähnlich wie im Filterkonzept wird ein Suchbefehl für verschieden große Datenmengen ausgeführt im selben Browser und unter den selben Voraussetzungen. Es handelt sich um einen Mengentest. Der Suchbegriff nach welchem in den Tests gesucht wurde war '1700'. Die indizierten Felder sind `startDate`, `endDate`, `title` und `artists`. Die Ergebnismenge wird in dem Array `res` gespeichert.
+Ähnlich wie im Filterkonzept wird ein Suchbefehl für verschieden große Datenmengen ausgeführt im selben Browser und unter den selben Voraussetzungen. Netzwerkbasierte Engines wurden zu ähnlicher Uhrzeit mit ähnlicher Netzbelastung getestet. Es handelt sich um einen Mengentest. Der Suchbegriff nach welchem in den Tests gesucht wurde war '1700'. Die indizierten Felder sind `startDate`, `endDate`, `title` und `artists`. Die Ergebnismenge wird in dem Array `res` gespeichert.
 
 ### Array.filter
 
@@ -69,6 +69,17 @@ res = index.search('1700');
 ```
 
 ### Algolia
+
+Algolia ist ein extern gehosteter Suchdienst, der als API adressierbar ist. Dabei werden die Daten auf Algolia-Server geladen und dort verarbeitet. Die Suchen werden über HTTP-Requests durchgeführt. Algolia bietet zwar einen JavaScript-Client an, agiert allerdings eher als SaaS. Bei Initialisierung wird der Client erstellt.
+```javascript
+const client = algoliasearch('Application_Name', 'API_Key');
+const index = client.initIndex('Index_Name');
+```
+Die Indexierung erfolgt über eine asynchrone Ersetzungsmethode. Alternativ lassen sich auch einzelne Elemente mittels einer ID hinzufügen oder löschen. Anders als bei bisherigen Technologien arbeitet auch die Suchmethode ansynchron mit async/await, da im Hintergrund stets ein HTTP-Request stattfindet.
+```javascript
+await index.replaceAllObjects(data);
+res = await index.search('1700');
+```
 
 ### Solr
 
