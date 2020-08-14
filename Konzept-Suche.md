@@ -100,7 +100,19 @@ res = xmlHttp.send();
 
 ### ElasticSearch
 
-ElasticSearch ist eine OpenSource Suchplattform, die sowohl in der Cloud als auch lokal gehostet werden kann. In diesem Beispiel wird Elastic, wie auch Solr, lokal gehostet. Indexing und Suche werden über HTTP abgewickelt.
+ElasticSearch ist eine OpenSource Suchplattform, die sowohl in der Cloud als auch lokal gehostet werden kann. In diesem Beispiel wird Elastic, wie auch Solr, lokal gehostet. Indexing und Suche werden über HTTP abgewickelt. Nachfolgend der Sourcecode der Indexierung und der Suche.
+```javascript
+const xmlHttp = new XMLHttpRequest();
+xmlHttp.open( "POST", 'http://localhost:9300/cranach/', false );
+xmlHttp.setRequestHeader("Content-Type", "application/json;charset=UTF-8");
+xmlHttp.send(data);
+```
+```javascript
+const xmlHttp = new XMLHttpRequest();
+xmlHttp.open( "GET", 'http://localhost:9300/cranach/_search', false );
+xmlHttp.setRequestHeader("Content-Type", "application/json;charset=UTF-8");
+res = xmlHttp.send({"query": { "match_all": "1700" } });
+```
 
 ### Search-index
 
