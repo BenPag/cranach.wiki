@@ -83,6 +83,8 @@ res = await index.search('1700');
 
 ### Solr
 
+Solr ist eine self-hosted open source Search Engine, die ein breites Spektrum an Konfiguration mit sich bringt. Für die Tests wurde sie auf localhost aufgesetzt, daher sind die Performancetests unter Vorbehalt zu berücksichtigen. 
+
 ### ElasticSearch
 
 ### Search-index
