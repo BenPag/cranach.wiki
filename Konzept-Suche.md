@@ -164,8 +164,8 @@ Die folgende Tabelle zeigt die durchschnittliche Laufzeit der Suchen bei 2000 Da
 
 |Technologie|Ohne Indexierung|Mit Indexierung|
 |-----------|----------------|---------------|
-|Array.filter|0,5 ms|0,5 ms|    
-|lunr|0,4 ms|249,8 ms| 
+|Array.filter|0,5 ms|**0,5 ms**|    
+|lunr|**0,4 ms**|249,8 ms| 
 |Elasticlunr|1,3 ms|217,7 ms| 
 |Algolia|0,9 ms|1317,3 ms| 
 |Solr|4,1 ms|1041,8 ms| 
@@ -194,4 +194,11 @@ tbd
 
 ## Material/Quellen
 
-tbd 
+- [Array.filter](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+- [Lunr.js](https://lunrjs.com/)
+- [Elasticlunr.js](http://elasticlunr.com/)
+- [Algolia](https://www.algolia.com/doc/)
+- [Solr](https://lucene.apache.org/solr/)
+- [ElasticSearch](https://www.elastic.co/de/elasticsearch/)  
+- [Search-index](https://www.npmjs.com/package/search-index)
+- [Fuse.js](https://fusejs.io/) 
