@@ -120,6 +120,20 @@ res = fuse.search('1700');
 ### Vergleich und Auswahl der Suchmethode
 Die Messung wurde mit [performance.now()](https://developer.mozilla.org/en-US/docs/Web/API/Performance/now) ausgeführt. [Aus Sicherheitsgründen](https://spectreattack.com/) runden verschiedene Browser die Ergebnisse. Da Firefox auf 1ms rundet (was für diese Tests zu ungenau ist), wurde Chrome genutzt. In dem unten stehenden Diagramm ist zu erkennen, dass hier Ergebnismengen browserseitig geclustered und gerundet wurden, wodurch unnatürliche Sprünge zu erkennen sind.  
 
+#### Durchschnittsperformance bei 2000 Datensätzen
+
+Die folgende Tabelle zeigt die durchschnittliche Laufzeit der Suchen bei 2000 Datensätzen in ms, um ein Grundverständnis der Laufzeiten zu bekommen.
+
+|Technologie|Ohne Indexierung|Mit Indexierung|
+|-----------|----------------|---------------|
+|Array.filter|0,5|0,5|    
+|lunr|0,4|249,8| 
+|Elasticlunr|1,3|217,7| 
+|Algolia|0,9|1317,3| 
+|Solr|4,1|1041,8| 
+|ElasticSearch|4,1|592,5| 
+|Fuse.js|18,8|22,4| 
+                                                   
 #### Performance ohne Indexierung
 tbd Diagramm
 
