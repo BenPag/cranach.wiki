@@ -156,7 +156,7 @@ Hierbei schneiden die drei HTTP-basierten Technologien am langsamsten ab. Wenn m
 
 Fuse und Array.filter scheinen hier ähnlich schnell zu sein, jedoch täuschen dies die Achsendimensionen vor. Wenn man Fuse udn Array.filter direkt vergleicht, sieht man, dass Array.filter ca. 40-fach schneller als Fuse ist, da wie erwähnt kein Indexing nötig ist. 
 
-![Vergleich Fuse und Array.filter](Vergleich_Suche_Indexing_nur_Fuse_Arrayfilter.PNG)
+![Vergleich Fuse und Array.filter](https://github.com/BenPag/cranach/raw/feature/%2337-search-concept/docs/performancetest/search/Vergleich_Suche_Indexing_nur_Fuse_Arrayfilter.PNG)
 
 ### Durchschnittsperformance bei 2000 Datensätzen
 
@@ -173,6 +173,8 @@ Die folgende Tabelle zeigt die durchschnittliche Laufzeit der Suchen bei 2000 Da
 |Fuse.js|18,8 ms|22,4 ms| 
 
 Ohne Indexierung weisen die Suchmethoden zum Großteil ähnliche Ergebnisse vor, mit der Ausnahme von Fuse.js. Die (als Feature deklarierte) "Fuzzy Search" scheint hier eher auszubremsen, aufgrund der unterschiedlichen Datenstrukturen im paintings.json. Diese Methode ist dafür allerdings vergleichsweise schnell in der Indexierung, während die HTTP-basierten Methoden zwischen 0,5s und 1,3s benötigen. Die auf lunr basierenden Methoden sind mit 0,2s vergleichsweise schnell, wobei Array.filter hier klar am schnellsten abschneidet.
+
+Somit wird Array.filter als Suchmethode für die Cranach Timeline verwendet.
 
 ## Caching/Zwischenspeicherung
 
