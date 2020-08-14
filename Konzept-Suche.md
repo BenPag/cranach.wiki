@@ -83,7 +83,20 @@ res = await index.search('1700');
 
 ### Solr
 
-Solr ist eine self-hosted open source Search Engine, die ein breites Spektrum an Konfiguration mit sich bringt. Für die Tests wurde sie auf localhost aufgesetzt, daher sind die Performancetests unter Vorbehalt zu berücksichtigen. 
+Solr ist eine self-hosted open source Search Engine, die ein breites Spektrum an Konfiguration mit sich bringt. Für die Tests wurde sie auf localhost aufgesetzt, daher sind die Performancetests unter Vorbehalt zu berücksichtigen. Nach Download von Solr lässt sich ein Server mit `bin\solr.cmd start -e cloud`aufsetzen und starten. Unter `http://localhost:8983/solr/` ist die Konfiguration zu finden. Die Indexierung erfolgt über HTTP:
+```javascript
+const xmlHttp = new XMLHttpRequest();
+xmlHttp.open( "POST", 'http://localhost:8983/solr/cranach/update', false );
+xmlHttp.setRequestHeader("Content-Type", "application/json;charset=UTF-8");
+xmlHttp.send(data);
+```
+Die einzelnen Suchabfragen werden ebenfalls über HTTP abgewickelt.
+```javascript
+const xmlHttp = new XMLHttpRequest();
+xmlHttp.open( "GET", 'http://localhost:8983/solr/cranach2/select?q=*%3A1700', false );
+xmlHttp.setRequestHeader("Content-Type", "application/json;charset=UTF-8");
+res = xmlHttp.send();
+```
 
 ### ElasticSearch
 
