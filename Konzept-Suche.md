@@ -133,6 +133,8 @@ Die folgende Tabelle zeigt die durchschnittliche Laufzeit der Suchen bei 2000 Da
 |Solr|4,1 ms|1041,8 ms| 
 |ElasticSearch|4,1 ms|592,5 ms| 
 |Fuse.js|18,8 ms|22,4 ms| 
+
+Ohne Indexierung weisen die Suchmethoden zum Großteil ähnliche Ergebnisse vor, mit der Ausnahme von Fuse.js. Die (als Feature deklarierte) "Fuzzy Search" scheint hier eher auszubremsen, aufgrund der unterschiedlichen Datenstrukturen im paintings.json. Diese Methode ist dafür allerdings vergleichsweise schnell in der Indexierung, während die HTTP-basierten Methoden zwischen 0,5s und 1,3s benötigen. Die auf lunr basierenden Methoden sind mit 0,2s vergleichsweise schnell, wobei Array.filter hier klar am schnellsten abschneidet.
                                                    
 #### Performance ohne Indexierung
 tbd Diagramm
