@@ -122,7 +122,7 @@ Die Messung wurde mit [performance.now()](https://developer.mozilla.org/en-US/do
 
 #### Durchschnittsperformance bei 2000 Datensätzen
 
-Die folgende Tabelle zeigt die durchschnittliche Laufzeit der Suchen bei 2000 Datensätzen in ms, um ein Grundverständnis der Laufzeiten zu bekommen.
+Die folgende Tabelle zeigt die durchschnittliche Laufzeit der Suchen bei 2000 Datensätzen in ms, um ein Grundverständnis der Laufzeiten zu bekommen. Array.filter benötigt keine Indexierung, daher wurde in beiden Spalten der selbe Wert.
 
 |Technologie|Ohne Indexierung|Mit Indexierung|
 |-----------|----------------|---------------|
