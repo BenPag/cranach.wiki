@@ -194,11 +194,6 @@ tbd
 
 ## Material/Quellen
 
-- [Array.filter](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
-- [Lunr.js](https://lunrjs.com/)
-- [Elasticlunr.js](http://elasticlunr.com/)
-- [Algolia](https://www.algolia.com/doc/)
-- [Solr](https://lucene.apache.org/solr/)
-- [ElasticSearch](https://www.elastic.co/de/elasticsearch/)  
-- [Search-index](https://www.npmjs.com/package/search-index)
-- [Fuse.js](https://fusejs.io/) 
+* [Excel-Sheet der Performancetest](https://github.com/BenPag/cranach/blob/develop/docs/performancetest/search/vergleich.xlsx)
+* [HTML mit Mengentests](https://github.com/BenPag/cranach/blob/develop/docs/performancetest/search/performance.html)
+* [Andygup.net: Gegenüberstellung von Filter in Arrays](http://www.andygup.net/fastest-way-to-find-an-item-in-a-javascript-array/)  
