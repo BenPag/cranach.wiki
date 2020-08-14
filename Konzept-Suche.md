@@ -100,6 +100,8 @@ res = xmlHttp.send();
 
 ### ElasticSearch
 
+ElasticSearch ist eine OpenSource Suchplattform, die sowohl in der Cloud als auch lokal gehostet werden kann. In diesem Beispiel wird Elastic, wie auch Solr, lokal gehostet. Indexing und Suche werden über HTTP abgewickelt.
+
 ### Search-index
 
 Search-index ist eine auf Filterfunktionen basierende Suchlibrary, die besonders schlank ist. Sie arbeitet mit Datenbank-ähnlichen Befehlen und bietet logische Verkettungen wie AND oder OR. Da die neusten Versionen allesamt nicht stabil laufen und häufig unbehandelte Exceptions werfen, wird Search-index nicht weiter in Betracht gezogen. Näheres dazu ist in der ADR zu finden.
