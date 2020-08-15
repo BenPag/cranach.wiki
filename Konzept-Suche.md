@@ -178,6 +178,8 @@ Somit wird Array.filter als Suchmethode für die Cranach Timeline verwendet.
 
 ## Caching/Zwischenspeicherung
 
+Im Rahmen der Such- und Filterimplementation soll geprüft werden, inwieweit eine Vorfilterung Sinn ergibt. Beispiel: Der Nutzer filtert nach Jahren. In dem Fall könnte das Frontend im Hintergrund Ergebnisse verschiedener Filter vorbereiten, sodass diese bei Klick auf den Filter nur noch angezeigt werden müssen. Eine solche Vorfilterung (asynchron) sollte in der Implementation evaluiert werden.
+
 Eine Zwischenspeicherung von Ergebnissen ist nur bei der Filterung sinnvoll, da die Auswahlmöglichkeiten hier begrenzt sind. Um die Filterergebnisse zwischenzuspeichern, soll der Browsercache genutzt werden. Hierbei muss klar ersichtlich sein, welche Datensätze zu welchen Filterungen gehören. Nach jeder Filterung soll ein JSON mit folgender Struktur erweitert und in den Cache geschrieben werden:
 ```json
 [
@@ -198,16 +200,22 @@ Eine Zwischenspeicherung von Ergebnissen ist nur bei der Filterung sinnvoll, da 
 
 Die Filter und Suche wird frontendseitig unmittelbar nach der Nutzereingabe ausgeführt. Durch die oben angesprochene Laufzeit ist davon auszugehen, dass die Suche und Filterung für den Nutzer kaum bemerkbar scheint. Daher werden Filter und Suche nacheinander ausgeführt und stets mit "AND" verknüpft. Die Filter sollen (wenn aktiv) sichtbar abgegrenzt sein, sodass den Nutzern diese Verknüpfung deutlich wird.
 
-## Visuelle Umsetzung der Suche
+## Visuelle Umsetzung der Suche und Filter
 
-tbd 
+Das Suchfeld wird im Rahmen des Material Design als [MDC Text Field](https://material.io/develop/web/components/input-controls/text-field/) umgesetzt. Filter- und Suchergebnisse grenzen die Visualisierung und damit die Achsenbeschriftungen ein, ähnlich wie das bereits in der Timeline passiert. Wenn ein Zeitfilter gesetzt wird, soll auch die Timeline automatisch eingegrenzt werden. Suche, Timeline und Filter greifen hierbei auf den selben Store zu.
 
 ## Zusammenfassung
 
-tbd 
+Diese Konzept hat die folgenden Punkte erarbeitet:
+
+* Als Methode wird in der Suche Array.filter verwendet
+* Ergebnisse werden strukturiert gecached, zeitlich analog zu den Intervallen im Importer
+* Eine eventuelle asynchrone Vorfilterung wird in der Implementation evaluiert
+* Suche und Filter werden mit AND verknüpft
+* Es werden stets die Visualisierung und die Timeline optisch angepasst
 
 ## Material/Quellen
 
 * [Excel-Sheet der Performancetest](https://github.com/BenPag/cranach/blob/develop/docs/performancetest/search/vergleich.xlsx)
-* [HTML mit Mengentests](https://github.com/BenPag/cranach/blob/develop/docs/performancetest/search/performance.html)
+* [HTML mit Performancetest](https://github.com/BenPag/cranach/blob/develop/docs/performancetest/search/performance.html)
 * [Andygup.net: Gegenüberstellung von Filter in Arrays](http://www.andygup.net/fastest-way-to-find-an-item-in-a-javascript-array/)  
