@@ -178,11 +178,25 @@ Somit wird Array.filter als Suchmethode für die Cranach Timeline verwendet.
 
 ## Caching/Zwischenspeicherung
 
-tbd 
+Eine Zwischenspeicherung von Ergebnissen ist nur bei der Filterung sinnvoll, da die Auswahlmöglichkeiten hier begrenzt sind. Um die Filterergebnisse zwischenzuspeichern, soll der Browsercache genutzt werden. Hierbei muss klar ersichtlich sein, welche Datensätze zu welchen Filterungen gehören. Nach jeder Filterung soll ein JSON mit folgender Struktur erweitert und in den Cache geschrieben werden:
+```json
+[
+    {
+        "keys":["date"],
+        "values": ["1700", "1900"],
+        "results": [Ergebnismenge]
+    },
+    {
+        "keys":["location"],
+        "values": ["49.610710", "11.147575"],
+        "results": [Ergebnismenge]
+    }
+]
+```
 
 ## Zusammenspiel von Suche und Filter
 
-tbd 
+Die Filter und Suche wird frontendseitig unmittelbar nach der Nutzereingabe ausgeführt. Durch die oben angesprochene Laufzeit ist davon auszugehen, dass die Suche und Filterung für den Nutzer kaum bemerkbar scheint. Daher werden Filter und Suche nacheinander ausgeführt und stets mit "AND" verknüpft. Die Filter sollen (wenn aktiv) sichtbar abgegrenzt sein, sodass den Nutzern diese Verknüpfung deutlich wird.
 
 ## Visuelle Umsetzung der Suche
 
