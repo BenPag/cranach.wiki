@@ -196,7 +196,7 @@ Eine Zwischenspeicherung von Ergebnissen ist nur bei der Filterung sinnvoll, da 
 ]
 ```
 
-## Zusammenspiel von Suche und Filter
+## Kombination von Suche und Filter
 
 Die Filter und Suche wird frontendseitig unmittelbar nach der Nutzereingabe ausgeführt. Durch die oben angesprochene Laufzeit ist davon auszugehen, dass die Suche und Filterung für den Nutzer kaum bemerkbar scheint. Daher werden Filter und Suche nacheinander ausgeführt und stets mit "AND" verknüpft. Die Filter sollen (wenn aktiv) sichtbar abgegrenzt sein, sodass den Nutzern diese Verknüpfung deutlich wird.
 
