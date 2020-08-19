@@ -30,16 +30,18 @@
 | [131](https://github.com/BenPag/cranach/issues/131) | ESLint sinnvoll im Backend nutzen | 2h | 3h | Done |
 | [132](https://github.com/BenPag/cranach/issues/132) | Performance Issues | 5h | 6h | Done |
 | [133](https://github.com/BenPag/cranach/issues/133) | Bereitstellung auf Server | 8h | 10h | Done |
+| [139](https://github.com/BenPag/cranach/issues/139) | Logging zeigt falsche Uhrzeit an | 2h | 6h | Done |
+| [140](https://github.com/BenPag/cranach/issues/140) | Importer soll nicht bei jedem Deploy mitlaufen | 3h | 7h | Done |
 
-Summe geschätzter Aufwand: **97h**
+Summe geschätzter Aufwand: **102h**
 
-Summe tatsächlicher Aufwand: **72h**
+Summe tatsächlicher Aufwand: **85h**
 
 Aufwand für Planung und Dokumentation: 7h
 
-Gesamtaufwand: **79h**
+Gesamtaufwand: **92h**
 
-Summe: **310h**
+Summe: **323h**
 
 # Retrospektive
 * Bugs werden geschätzt.
