@@ -33,7 +33,13 @@
 
 Summe geschätzter Aufwand: **97h**
 
-Summe tatsächlicher Aufwand: ****
+Summe tatsächlicher Aufwand: **45h**
+
+Aufwand für Planung und Dokumentation: 7h
+
+Gesamtaufwand: **48h**
+
+Summe: **231h + xx**
 
 # Retrospektive
 * Bugs werden geschätzt.
