@@ -36,3 +36,6 @@ Summe geschätzter Aufwand: **97h**
 Summe tatsächlicher Aufwand: ****
 
 # Retrospektive
+* Bugs werden geschätzt.
+* Nach Merge in Develop werden Features getestet, um Regression sicher zu stellen.
+* Der Freitag als Sprinttag ist bis Mittag gesetzt.
