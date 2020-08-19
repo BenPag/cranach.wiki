@@ -17,7 +17,7 @@
 |---|-------|---------------------|-----------------------|--------|
 | [26](https://github.com/BenPag/cranach/issues/26) | Materialien und Techniken anzeigen | 2h | - | On Hold |
 | [27](https://github.com/BenPag/cranach/issues/27) | Implementation der Filterung | 13h | 8h | Done |
-| [29](https://github.com/BenPag/cranach/issues/29) | Filterung nach Ort | 3h | - | open |
+| [29](https://github.com/BenPag/cranach/issues/29) | Filterung nach Ort | 3h | - | On Hold |
 | [30](https://github.com/BenPag/cranach/issues/30) | Filterung nach Popularität | 3h | - | open |
 | [31](https://github.com/BenPag/cranach/issues/31) | Filterung nach Kategorie | 3h | - | open |
 | [33](https://github.com/BenPag/cranach/issues/33) | Filterung nach Zeit | 3h | - | open |
