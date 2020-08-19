@@ -19,8 +19,8 @@
 | [27](https://github.com/BenPag/cranach/issues/27) | Implementation der Filterung | 13h | 8h | Done |
 | [29](https://github.com/BenPag/cranach/issues/29) | Filterung nach Ort | 3h | - | On Hold |
 | [30](https://github.com/BenPag/cranach/issues/30) | Filterung nach Popularität | 3h | - | open |
-| [31](https://github.com/BenPag/cranach/issues/31) | Filterung nach Kategorie | 3h | - | open |
-| [33](https://github.com/BenPag/cranach/issues/33) | Filterung nach Zeit | 3h | - | open |
+| [31](https://github.com/BenPag/cranach/issues/31) | Filterung nach Kategorie | 3h | - | Code Review |
+| [33](https://github.com/BenPag/cranach/issues/33) | Filterung nach Zeit | 3h | - | Code Review |
 | [37](https://github.com/BenPag/cranach/issues/37) | Konzept für Suche | 40h | 37h | Done |
 | [42](https://github.com/BenPag/cranach/issues/42) | Anzeige der ausgewählten Filter | 3h | 8h | Done |
 | [44](https://github.com/BenPag/cranach/issues/44) | Zurücksetzung der Filter/Suche | 3h | - | open |
