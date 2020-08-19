@@ -5,6 +5,7 @@
 * [Sprint 3 KW 28/29](https://github.com/BenPag/cranach/wiki/Sprint-3-KW-28-29)
 * [Sprint 4 KW 30/31](https://github.com/BenPag/cranach/wiki/Sprint-4-KW-30-31)
 * [Sprint 5 KW 32/33](https://github.com/BenPag/cranach/wiki/Sprint-5-KW-32-33)
+* [Sprint 6 KW 34/35](https://github.com/BenPag/cranach/wiki/Sprint-6-KW-34-35)
 
 ### Entwicklung
 * [Code Conventions](https://github.com/BenPag/cranach/wiki/Code-Conventions)
