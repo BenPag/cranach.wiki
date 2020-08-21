@@ -30,11 +30,11 @@ Summe tatsächlicher Aufwand: **46h**
 
 KickOff, Teamzusammenstellung, Termine zu Projekt 2: 32h
 
-Aufwand für Planung und Dokumentation: 3h
+Aufwand für Planung und Dokumentation: 7h30
 
-Gesamtaufwand: **81h**
+Gesamtaufwand: **85h30**
 
-Summe: **81h**
+Summe: **85h30**
 
 # Retrospektive
 
