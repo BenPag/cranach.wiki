@@ -3,7 +3,7 @@
 * Mittwoch, den 24.06.2020 14.30 Uhr
 * Scrum-Master: Anja Bertels
 * Dauer der Planung: 1h30m
-* Dauer der Dokumentation: 1h30
+* Dauer der Dokumentation: 1h30m
 * Beteiligte Personen:
   * Anja Bertels
   * Dominik Deimel
@@ -30,11 +30,11 @@ Summe geschätzter Aufwand: **50h**
 
 Summe tatsächlicher Aufwand: **55h**
 
-Aufwand für Planung und Dokumentation: 3h
+Aufwand für Planung und Dokumentation: 7h30m
 
-Gesamtaufwand: **58h**
+Gesamtaufwand: **62h30m**
 
-Summe: **139h**
+Summe: **148h**
 
 # Retrospektive
 
