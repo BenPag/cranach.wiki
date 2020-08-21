@@ -2,8 +2,8 @@
 
 * Mittwoch, den 05.08.2020 17.30 Uhr
 * Scrum-Master: Alex Strutz
-* Dauer der Planung: 1h30
-* Dauer der Dokumentation: 1h30
+* Dauer der Planung: 1h30m
+* Dauer der Dokumentation: 1h30m
 * Beteiligte Personen:
   * Anja Bertels
   * Dominik Deimel
@@ -37,11 +37,11 @@ Summe geschätzter Aufwand: **102h**
 
 Summe tatsächlicher Aufwand: **85h**
 
-Aufwand für Planung und Dokumentation: 7h
+Aufwand für Planung und Dokumentation: 7h30m
 
-Gesamtaufwand: **92h**
+Gesamtaufwand: **92h30m**
 
-Summe: **323h**
+Summe: **341h30m**
 
 # Retrospektive
 * Bugs werden geschätzt.
