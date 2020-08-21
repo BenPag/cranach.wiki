@@ -3,7 +3,7 @@
 * Mittwoch, den 08.07.2020 11.00 Uhr
 * Scrum-Master: Dominik Deimel
 * Dauer der Planung: 1h30m
-* Dauer der Dokumentation: 1h30
+* Dauer der Dokumentation: 1h30m
 * Beteiligte Personen:
   * Anja Bertels
   * Dominik Deimel
@@ -34,11 +34,11 @@ Summe tatsächlicher Aufwand: **40h**
 
 Gespräch mit Prof. Dr. Gunnar Heydenreich: 1h
 
-Aufwand für Planung und Dokumentation: 3h
+Aufwand für Planung und Dokumentation: 7h30m
 
-Gesamtaufwand: **44h**
+Gesamtaufwand: **48h30m**
 
-Summe: **183h**
+Summe: **196h30m**
 
 # Retrospektive
 
