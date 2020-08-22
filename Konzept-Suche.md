@@ -133,30 +133,30 @@ res = fuse.search('1700');
 Die Messung wurde mit [performance.now()](https://developer.mozilla.org/en-US/docs/Web/API/Performance/now) ausgeführt. [Aus Sicherheitsgründen](https://spectreattack.com/) runden verschiedene Browser die Ergebnisse. Da Firefox auf 1ms rundet (was für diese Tests zu ungenau ist), wurde Chrome genutzt. In dem unten stehenden Diagramm ist zu erkennen, dass hier Ergebnismengen browserseitig geclustered und gerundet wurden, wodurch unnatürliche Sprünge zu erkennen sind.  
                                                    
 ### Performancevergleich ohne Indexierung
-![Vergleich alle (ohne Indexierung)](https://github.com/BenPag/cranach/raw/feature/%2337-search-concept/docs/performancetest/search/Vergleich_Suche.PNG)
+![Vergleich alle (ohne Indexierung)](https://github.com/BenPag/cranach/raw/develop/docs/performancetest/search/Vergleich_Suche.PNG)
 
 Da Fuse aus dem Vergleich deutlich (negativ) heraussticht, wird im folgenden Diagramm Fuse exkludiert.
 
-![Vergleich alle außer Fuse (ohne Indexierung)](https://github.com/BenPag/cranach/raw/feature/%2337-search-concept/docs/performancetest/search/Vergleich_Suche_ohne_Fuse.PNG)
+![Vergleich alle außer Fuse (ohne Indexierung)](https://github.com/BenPag/cranach/raw/develop/docs/performancetest/search/Vergleich_Suche_ohne_Fuse.PNG)
 
 Während Algolia sich trotz HTTP-Aufrufe kaum abhebt, fallen Solr und ElasticSearch nun auf. Exkludiert man auch diese aus der Ansicht, ergibt sich folgender Vergleich:
 
-![Vergleich alle außer Fuse, Solr, ElasticSearch (ohne Indexierung)](https://github.com/BenPag/cranach/raw/feature/%2337-search-concept/docs/performancetest/search/Vergleich_Suche_ohne_Fuse_Solr_ElasticSearch.PNG)
+![Vergleich alle außer Fuse, Solr, ElasticSearch (ohne Indexierung)](https://github.com/BenPag/cranach/raw/develop/docs/performancetest/search/Vergleich_Suche_ohne_Fuse_Solr_ElasticSearch.PNG)
 
 Daraus lässt sich ableiten, dass grundlegend Array.filter konstant die performanteste Methode zur Suche bleibt, wenn man die Indexierung außer acht lässt.
 
 ### Performance mit Indexierung
 Da die Indexierung bei allen Technologien (bis auf Array.filter) stets eine Rolle spielt, werden die Methoden inkl. einer initialen Indexierung verglichen.
 
-![Vergleich alle](https://github.com/BenPag/cranach/raw/feature/%2337-search-concept/docs/performancetest/search/Vergleich_Suche_Indexing.PNG)
+![Vergleich alle](https://github.com/BenPag/cranach/raw/develop/docs/performancetest/search/Vergleich_Suche_Indexing.PNG)
 
 Hierbei schneiden die drei HTTP-basierten Technologien am langsamsten ab. Wenn man diese (Solr, Algolia und ElasticSearch) nun exkludiert, ergibt sich folgendes Bild:
 
-![Vergleich alle außer HTTP](https://github.com/BenPag/cranach/raw/feature/%2337-search-concept/docs/performancetest/search/Vergleich_Suche_Indexing_ohne_HTTP.PNG)
+![Vergleich alle außer HTTP](https://github.com/BenPag/cranach/raw/develop/docs/performancetest/search/Vergleich_Suche_Indexing_ohne_HTTP.PNG)
 
 Fuse und Array.filter scheinen hier ähnlich schnell zu sein, jedoch täuschen dies die Achsendimensionen vor. Wenn man Fuse udn Array.filter direkt vergleicht, sieht man, dass Array.filter ca. 40-fach schneller als Fuse ist, da wie erwähnt kein Indexing nötig ist. 
 
-![Vergleich Fuse und Array.filter](https://github.com/BenPag/cranach/raw/feature/%2337-search-concept/docs/performancetest/search/Vergleich_Suche_Indexing_nur_Fuse_Arrayfilter.PNG)
+![Vergleich Fuse und Array.filter](https://github.com/BenPag/cranach/raw/develop/docs/performancetest/search/Vergleich_Suche_Indexing_nur_Fuse_Arrayfilter.PNG)
 
 ### Durchschnittsperformance bei 2000 Datensätzen
 
