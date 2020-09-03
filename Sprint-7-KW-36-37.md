@@ -8,7 +8,8 @@
   * Anja Bertels
   * Dominik Deimel
   * Benjamin Pagelsdorf
-* Abwesenheiten: keine
+* Abwesenheiten:
+  * Alex Strutz: 14.09. bis 19.09.
 
 # Planning
 | # | Issue | geschätzter Aufwand | tatsächlicher Aufwand | Status |
