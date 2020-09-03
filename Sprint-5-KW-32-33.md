@@ -44,6 +44,8 @@ Gesamtaufwand: **102h30m**
 Summe: **351h30m**
 
 # Retrospektive
+* Entscheidende Elemente der Retrospektive werden mit in die Dokumentation aufgenommen.
 * Bugs werden geschätzt.
 * Nach Merge in Develop werden Features getestet, um Regression sicher zu stellen.
 * Der Freitag als Sprinttag ist bis Mittag gesetzt.
+* Eine Evaluation des Arbeitsprozesses ist [hier](https://github.com/BenPag/cranach/projects/9) zu finden.
