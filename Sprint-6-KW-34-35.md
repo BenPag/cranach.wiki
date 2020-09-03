@@ -43,3 +43,9 @@ Gesamtaufwand: **83h**
 Summe: **434h30m**
 
 # Retrospektive
+
+* Pull Requests sollen schneller bearbeitet werden, auf Kommentare dazu sollte reagiert werden (diese können zu einem späteren Zeitpunkt wieder aufgegriffen werden).
+* täglicher Austausch zu aktuellen Issues.
+* Im Laufe des nächsten Sprints soll sich gemeinsam ein Überblick über den aktuellen Status des Projekts, die nächsten Schritte und das Ziel verschafft werden.
+* Die Issues "On Hold" können aufgrund fehlender Datenstrukturen aktuell nicht bearbeitet werden.
+* Eine Evaluation des Arbeitsprozesses ist [hier](https://github.com/BenPag/cranach/projects/10) zu finden.
