@@ -1,6 +1,6 @@
 # Allgemein
 
-* Mittwoch, den 02.09.2020 18.00 Uhr
+* Mittwoch, den 16.09.2020 18.00 Uhr
 * Scrum-Master: Benjamin Pagelsdorf
 * Dauer der Planung: 1h
 * Dauer der Dokumentation: ***
