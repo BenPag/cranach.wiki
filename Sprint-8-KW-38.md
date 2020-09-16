@@ -3,8 +3,7 @@
 * Mittwoch, den 02.09.2020 18.00 Uhr
 * Scrum-Master: Benjamin Pagelsdorf
 * Dauer der Planung: 1h
-* Dauer der Dokumentation: 1h30m
-  * Anlegen von Issues: 1h30
+* Dauer der Dokumentation: ***
 * Beteiligte Personen:
   * Anja Bertels
   * Dominik Deimel
