@@ -15,6 +15,7 @@
 * [Konzept Filterung](https://github.com/BenPag/cranach/wiki/Konzept-Filterung)
 * [Konzept Suche](https://github.com/BenPag/cranach/wiki/Konzept-Suche)
 * [Projekt 2 Roadmap](https://github.com/BenPag/cranach/wiki/Projekt-2-Roadmap)
+* [Bewertung der unbearbeiteten Issues](https://github.com/BenPag/cranach/wiki/Bewertung-der-unbearbeiteten-Issues)
 
 ### Konzept
 * [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
