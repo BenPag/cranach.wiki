@@ -3,7 +3,7 @@
 * Mittwoch, den 02.09.2020 18.00 Uhr
 * Scrum-Master: Dominik Deimel
 * Dauer der Planung: 1h45m
-* Dauer der Dokumentation: 1h30m
+* Dauer der Dokumentation: 2h15m
   * Anlegen von Issues: 1h30
 * Beteiligte Personen:
   * Anja Bertels
