@@ -3,7 +3,7 @@
 * Mittwoch, den 16.09.2020 18.00 Uhr
 * Scrum-Master: Benjamin Pagelsdorf
 * Dauer der Planung: 1h
-* Dauer der Dokumentation: 2h
+* Dauer der Dokumentation: 3h
 * Beteiligte Personen:
   * Anja Bertels
   * Dominik Deimel
@@ -40,10 +40,10 @@ Summe geschätzter Aufwand: **40h**
 
 Summe tatsächlicher Aufwand: **35h**
 
-Aufwand für Planung und Dokumentation: 7h
+Aufwand für Planung und Dokumentation: 6h
 
-Gesamtaufwand: **42h**
+Gesamtaufwand: **41h**
 
-Summe: **579h30m**
+Summe: **578h30m**
 
 # Retrospektive
