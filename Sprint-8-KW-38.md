@@ -17,24 +17,24 @@
 | [12](https://github.com/BenPag/cranach/issues/12) | Weiterleitung zum CDA | 3h | - | On Hold |
 | [26](https://github.com/BenPag/cranach/issues/26) | Materialien und Techniken anzeigen | 2h | - | On Hold |
 | [29](https://github.com/BenPag/cranach/issues/29) | Filterung nach Ort | 3h | - | On Hold |
-| [34](https://github.com/BenPag/cranach/issues/34) | Browsersupport | 5h | - | open |
-| [43](https://github.com/BenPag/cranach/issues/43) | Feedback  | 5h | - | open |
+| [34](https://github.com/BenPag/cranach/issues/34) | Browsersupport | 5h | 3h | Closed |
+| [43](https://github.com/BenPag/cranach/issues/43) | Feedback  | 5h | 6h | Closed |
 | [58](https://github.com/BenPag/cranach/issues/58) | Darstellung auf dem Tablet | 8h | - | open |
 | [67](https://github.com/BenPag/cranach/issues/67) | Suche nach Beschaffenheit | 3h | - | On Hold |
 | [70](https://github.com/BenPag/cranach/issues/70) | Filterung nach Stakeholder/Zielgruppe | 3h | - | On Hold |
 | [71](https://github.com/BenPag/cranach/issues/71) | Filterung nach Religion | 3h | - | On Hold |
-| [153](https://github.com/BenPag/cranach/issues/153) | Alternative Anzeige, wenn keine Such-/Filterergebnisse gefunden werden | 5h | - | open |
-| [162](https://github.com/BenPag/cranach/issues/162) | Parsing von Geodaten | 20h | - | CodeReview |
-| [167](https://github.com/BenPag/cranach/issues/167) | Skalierung von Items in der Chart | 5h | - | CodeReview |
-| [168](https://github.com/BenPag/cranach/issues/168) | Timeline Daten PopUp wird abgeschnitten | 3h | - | InProgress |
-| [170](https://github.com/BenPag/cranach/issues/170) | Zoom mit dem Rangefilter koppeln | 20h | - | InProgress |
-| [171](https://github.com/BenPag/cranach/issues/171) | Konsistente Benennung innerhalb der Kategorien | 2h | - | open |
+| [153](https://github.com/BenPag/cranach/issues/153) | Alternative Anzeige, wenn keine Such-/Filterergebnisse gefunden werden | 5h | 3h | Closed |
+| [162](https://github.com/BenPag/cranach/issues/162) | Parsing von Geodaten | 20h | 18h | Closed |
+| [167](https://github.com/BenPag/cranach/issues/167) | Skalierung von Items in der Chart | 5h | 5h | Closed |
+| [168](https://github.com/BenPag/cranach/issues/168) | Timeline Daten PopUp wird abgeschnitten | 3h | 3h | Closed |
+| [170](https://github.com/BenPag/cranach/issues/170) | Zoom mit dem Rangefilter koppeln | 20h | 15h | Closed |
+| [171](https://github.com/BenPag/cranach/issues/171) | Konsistente Benennung innerhalb der Kategorien | 2h | 2h | Closed |
 | [180](https://github.com/BenPag/cranach/issues/180) | SpecialEventTimeline zeigt immer mindestens ein Element an | 5h | - | open |
-| [181](https://github.com/BenPag/cranach/issues/181) | Falsche Komponenten Bennenung | 2h | - | open |
-| [182](https://github.com/BenPag/cranach/issues/182) | Verbleibende Issues bewerten | 8h | - | open |
-| [183](https://github.com/BenPag/cranach/issues/183) | Ordnerstruktur anpassen | 2h | - | open |
+| [181](https://github.com/BenPag/cranach/issues/181) | Falsche Komponenten Bennenung | 2h | 2h | Closed |
+| [182](https://github.com/BenPag/cranach/issues/182) | Verbleibende Issues bewerten | 8h | 8h | Closed |
+| [183](https://github.com/BenPag/cranach/issues/183) | Ordnerstruktur anpassen | 2h | 2h | Closed |
 | [184](https://github.com/BenPag/cranach/issues/184) | Skalierung der SpecialEventTimeline ist fehlerhaft | 5h | - | open |
-| [185](https://github.com/BenPag/cranach/issues/185) | Fehlende ADRs ergänzen | 3h | - | open |
+| [185](https://github.com/BenPag/cranach/issues/185) | Fehlende ADRs ergänzen | 3h | 4h | Closed |
 
 Summe geschätzter Aufwand: **40h**
 
