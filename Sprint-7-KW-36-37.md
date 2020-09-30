@@ -27,22 +27,22 @@
 | [153](https://github.com/BenPag/cranach/issues/153) | Alternative Anzeige, wenn keine Such-/Filterergebnisse gefunden werden | 5h | 3h | Done |
 | [154](https://github.com/BenPag/cranach/issues/154) | Zeitfilter mit halboffenem Intervall | 5h | 6h | Done |
 | [159](https://github.com/BenPag/cranach/issues/159) | Zentrale Funktion für eigene Exceptions | 3h | 3h | Done |
-| [162](https://github.com/BenPag/cranach/issues/162) | Parsing von Geodaten | 20h | - | Code Review |
+| [162](https://github.com/BenPag/cranach/issues/162) | Parsing von Geodaten | 20h | 18h | Done |
 | [166](https://github.com/BenPag/cranach/issues/166) | Zoom in der Chart zurücksetzten | 3h | 5h | Done |
 | [167](https://github.com/BenPag/cranach/issues/167) | Skalierung von Items in der Chart | 5h | 5h | Done |
-| [168](https://github.com/BenPag/cranach/issues/168) | Timeline Daten PopUp wird abgeschnitten | 3h | - | Code Review |
+| [168](https://github.com/BenPag/cranach/issues/168) | Timeline Daten PopUp wird abgeschnitten | 3h | 3h | Done |
 | [169](https://github.com/BenPag/cranach/issues/169) | Timeline Achse nicht über die komplette Zeitachse angezeigen | 5h | 7h | Done |
-| [170](https://github.com/BenPag/cranach/issues/170) | Zoom mit dem Rangefilter koppeln | 20h | - | Code Review |
+| [170](https://github.com/BenPag/cranach/issues/170) | Zoom mit dem Rangefilter koppeln | 20h | 15h | Done |
 
 Summe geschätzter Aufwand: **95h**
 
-Summe tatsächlicher Aufwand: **58**
+Summe tatsächlicher Aufwand: **94h**
 
 Aufwand für Planung und Dokumentation: 9h
 
-Gesamtaufwand: **67**
+Gesamtaufwand: **103h**
 
-Summe: **501h30m**
+Summe: **537h30m**
 
 # Retrospektive
 
