@@ -12,13 +12,13 @@
 # Planning
 | # | Issue | geschätzter Aufwand | tatsächlicher Aufwand | Status |
 |---|-------|---------------------|-----------------------|--------|
-| [26](https://github.com/BenPag/cranach/issues/26) | Materialien und Techniken anzeigen | Schätzung: 2h | - | OnHold |
-| [56](https://github.com/BenPag/cranach/issues/56) | Suchmaschinenoptimierung | - | - | OnHold |
-| [58](https://github.com/BenPag/cranach/issues/58) | Darstellung auf dem Tablet | Schätzung: 8h | - | OnHold |
+| [26](https://github.com/BenPag/cranach/issues/26) | Materialien und Techniken anzeigen | Schätzung: 2h | - | On Hold |
+| [56](https://github.com/BenPag/cranach/issues/56) | Suchmaschinenoptimierung | - | - | On Hold |
+| [58](https://github.com/BenPag/cranach/issues/58) | Darstellung auf dem Tablet | Schätzung: 8h | - | On Hold |
 | [65](https://github.com/BenPag/cranach/issues/65) | Farbgebung durch Nutzer konfigurierbar machen | Schätzung: 5h | - | open |
-| [67](https://github.com/BenPag/cranach/issues/67) | Suche nach Beschaffenheit | Schätzung: 3h | - | OnHold |
-| [70](https://github.com/BenPag/cranach/issues/70) | Filterung nach Stakeholder/Zielgruppe | Schätzung: 3h | - | OnHold |
-| [71](https://github.com/BenPag/cranach/issues/71) | Filterung nach Religion | Schätzung: 3h | - | OnHold  |
+| [67](https://github.com/BenPag/cranach/issues/67) | Suche nach Beschaffenheit | Schätzung: 3h | - | On Hold |
+| [70](https://github.com/BenPag/cranach/issues/70) | Filterung nach Stakeholder/Zielgruppe | Schätzung: 3h | - | On Hold |
+| [71](https://github.com/BenPag/cranach/issues/71) | Filterung nach Religion | Schätzung: 3h | - | On Hold  |
 | [193](https://github.com/BenPag/cranach/issues/193) | Show Thumbnail at specific Zoomlevel | Schätzung: 5h | - | open |
 | [194](https://github.com/BenPag/cranach/issues/194) | Zuordnung der angezeigten Metadaten in Tooltip ändern | Schätzung: 5h | - | open |
 | [195](https://github.com/BenPag/cranach/issues/195) | Sortierung der Werke ändern | Schätzung: 8h | - | open |
