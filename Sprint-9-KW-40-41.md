@@ -29,11 +29,11 @@
 
 Summe geschätzter Aufwand: **113h**
 
-Summe tatsächlicher Aufwand: ****
+Summe tatsächlicher Aufwand: **85h**
 
 Aufwand für Planung und Dokumentation: 6h
 
-Gesamtaufwand: ****
+Gesamtaufwand: **91h**
 
 Summe: ****
 
