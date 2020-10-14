@@ -38,3 +38,4 @@ Gesamtaufwand: **95h**
 Summe: **673h30m**
 
 # Retrospektive
+* Eine Evaluation des Arbeitsprozesses ist [hier](https://github.com/BenPag/cranach/projects/13) zu finden.
