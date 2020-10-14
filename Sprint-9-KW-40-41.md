@@ -12,7 +12,7 @@
 # Planning
 | # | Issue | geschätzter Aufwand | tatsächlicher Aufwand | Status |
 |---|-------|---------------------|-----------------------|--------|
-| [12](https://github.com/BenPag/cranach/issues/12) | Weiterleitung zum CDA | 3h | - | Done |
+| [12](https://github.com/BenPag/cranach/issues/12) | Weiterleitung zum CDA | 3h | 4h | Done |
 | [16](https://github.com/BenPag/cranach/issues/16) | Integration CDA | 13h | - | Code Review |
 | [20](https://github.com/BenPag/cranach/issues/20) | Nutzung ohne Erklärungen | 13h | 10h | Code Review |
 | [26](https://github.com/BenPag/cranach/issues/26) | Materialien und Techniken anzeigen | 2h | - | On Hold |
@@ -29,12 +29,12 @@
 
 Summe geschätzter Aufwand: **113h**
 
-Summe tatsächlicher Aufwand: **85h**
+Summe tatsächlicher Aufwand: **89h**
 
 Aufwand für Planung und Dokumentation: 6h
 
-Gesamtaufwand: **91h**
+Gesamtaufwand: **95h**
 
-Summe: **669h30m**
+Summe: **673h30m**
 
 # Retrospektive
