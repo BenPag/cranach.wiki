@@ -1,6 +1,6 @@
 # Allgemein
 * Mittwoch, den 14.10.2020 15.00 Uhr
-* Scrum-Master: Alex Strutz
+* Scrum-Master: Anja Bertels
 * Dauer der Planung: 1h 15m
 * Dauer der Dokumentation: 2h
 * Beteiligte Personen:
