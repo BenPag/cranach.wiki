@@ -8,6 +8,9 @@
   * Dominik Deimel
   * Alex Strutz
   * Benjamin Pagelsdorf
+* Abwesenheiten:
+  * Benjamin Pagelsdorf: 19.10. - 23.10.
+  * Dominik Deimel: 21.10. - 22.10.
 
 # Planning
 | # | Issue | geschätzter Aufwand | tatsächlicher Aufwand | Status |
