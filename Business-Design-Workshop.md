@@ -1,4 +1,4 @@
-Im Rahmen des Projektes fand zu Beginn der Business Design Workshop statt. Im Rahmen eines viertägigen Workshops wurden drei verschiedene Templates bearbeitet, welche aufbauend aufeinander verschiedene Überlegungen zum jeweiligen Projektthema anregen sollten. Die ursprüngliche Vision des Projekts lag dabei in erster Linie auf der Anreicherung von historischem Kontext als Ergänzung zum [Cranach Digital Archive](lucascranach.org), was sich im Laufe des Projektes änderte. Im Folgenden werden die wichtigsten Punkte der erstellten Templates behandelt. Weitere Aspekte können den Grafiken entnommen werden.
+Im Rahmen des Projektes fand zu Beginn der Business Design Workshop statt. Im Rahmen eines viertägigen Workshops wurden drei verschiedene Templates bearbeitet, welche aufbauend aufeinander verschiedene Überlegungen zum jeweiligen Projektthema anregen sollten. Die ursprüngliche Vision des Projekts lag dabei in erster Linie auf der Anreicherung von historischem Kontext als Ergänzung zum [Cranach Digital Archive](http://lucascranach.org), was sich im Laufe des Projektes änderte. Im Folgenden werden die wichtigsten Punkte der erstellten Templates behandelt. Weitere Aspekte können den Grafiken entnommen werden.
 
 # Business Model
 
@@ -47,8 +47,8 @@ Die wichtigsten Anforderungen entsprechen der ursprünglichen Vision des Projekt
 
 # Artefakte
 
-Neben den Modellen wurde eine [Landing Page](https://benpag.github.io/cranach/) zu dem Projekt erstellt, die ein Video zur Projektidee enthält, in dem die Ziele der Anwendung anhand einer User Story veranschaulicht werden.
+Neben den Modellen wurde eine Landing Page zu dem Projekt erstellt, die ein Video zur Projektidee enthält, in dem die Ziele der Anwendung anhand einer User Story veranschaulicht werden.
 
 Des Weiteren wurden zwei Experimente durchgeführt. Das erste Experiment bestand aus einem Experteninterview mit dem Restaurator und Kunsthistoriker Prof. Dr. Gunnar Heydenreich, dem Fragen zur Anwendung, einzelnen Funktionen, relevanten Daten und Stakeholdern gestellt wurden. Das zweite Experiment beinhaltete ein Interview mit dem wissenschaftlichen Mitarbeiter Alexander Dobrynin. Ihm wurden in erster Linie Fragen zum Anwendungskontext, einzelnen Funktionen und relevanten Daten gestellt. Die Ergebnisse beider Interviews lassen sich [hier](https://github.com/BenPag/cranach/wiki/Interviews) einsehen.
 
-Die Artefakte wurden in Form einer [Präsentation](https://github.com/BenPag/cranach/blob/master/presentations/Business%20Design%20Pr%C3%A4sentation.pdf) vorgestellt.
+Die Artefakte wurden in Form einer [Präsentation](https://github.com/BenPag/cranach/blob/projekt-1/presentations/Business%20Design%20Pr%C3%A4sentation.pdf) vorgestellt.
