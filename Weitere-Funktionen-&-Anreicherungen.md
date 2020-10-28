@@ -34,7 +34,7 @@ Aus den Attributen **exhibitionHistory** und **locations** lässt sich die Auste
 
 ## Aktuelle Literatur & Forschung
 
-Zu einigen Werken wurden im Laufe der Zeit neue Erkenntnisse gesammelt, woraufhin diese in aktueller Literatur und Forschungsdokumentationen festgehalten wurden. Solche Schriften sind auch für die Nutzer dieser Anwendung interessant, da sie wichtige Hintergrundinformationen zu dem Werk beinhalten können. Für eine Anreicherung kann hier das **publications**-Attribut genutzt werden, welches auf Einträge der Datenstruktur [literaturereferences](https://raw.githubusercontent.com/lucascranach/importer/master/docs/json/cda-literaturereferences.json) verweist. Weiterhin können öffentliche APIs wie [SciGraph](https://www.springernature.com/gp/researchers/scigraph) oder [DBPedia](https://wiki.dbpedia.org/) genutzt werden.
+Zu einigen Werken wurden im Laufe der Zeit neue Erkenntnisse gesammelt, woraufhin diese in aktueller Literatur und Forschungsdokumentationen festgehalten wurden. Solche Schriften sind auch für die Nutzer dieser Anwendung interessant, da sie wichtige Hintergrundinformationen zu dem Werk beinhalten können. Für eine Anreicherung kann hier das **publications**-Attribut genutzt werden, welches auf Einträge der Datenstruktur [literaturereferences](https://raw.githubusercontent.com/lucascranach/importer/master/docs/20201009/cda-literaturereferences-v2.json) verweist. Weiterhin können öffentliche APIs wie [SciGraph](https://www.springernature.com/gp/researchers/scigraph) oder [DBPedia](https://wiki.dbpedia.org/) genutzt werden.
 
 ## Hintergrundinformationen zu Motiven
 
@@ -56,7 +56,7 @@ Für einen genaueren Einblick in die Geschichte einzelner Werke sind verschieden
 
 ## Restaurationsgeschichte
 
-Gerade für Kunsthistoriker oder Restauratoren ist die Restaurationsgeschichte eines Werks interessant. Für Grafiken finden sich hier Informationen in dem [Restaurationsdatensatz](https://github.com/lucascranach/importer/blob/master/docs/json/cda-graphics-restoration.json), welcher jedoch in dieser Form auch für Gemälde und andere Kategorien erscheinen soll. Weiterhin werden solche Details häufig in den Attributen **markings**, **additionalTextInformation**, **inscription**, **description**, **dimensions** und **provenance** genannt.
+Gerade für Kunsthistoriker oder Restauratoren ist die Restaurationsgeschichte eines Werks interessant. Für Grafiken finden sich hier Informationen in dem [Restaurationsdatensatz](https://github.com/lucascranach/importer/blob/master/docs/20191122/cda-graphics-restoration-v2.de.json), welcher jedoch in dieser Form auch für Gemälde und andere Kategorien erscheinen soll. Weiterhin werden solche Details häufig in den Attributen **markings**, **additionalTextInformation**, **inscription**, **description**, **dimensions** und **provenance** genannt.
 
 ## Verbundene Werke des Datensatzes
 
