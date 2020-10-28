@@ -36,6 +36,6 @@ Im Anschluss an die visuelle Gestaltung wurden verschiedene Daten und Attribute 
 * Erhaltungszustand
 * Restaurierungsgeschichte
 
-Die bereits vorhandenen Daten aus dem [Cranach Digital Archive](lucascranach.org) sollen mit weiteren Informationen angereichert werden. Der Fokus liegt dabei besonders auf dem historischen Kontext. Zudem können ähnliche Werke sowie Informationen zu Zeitgenossen bereitgestellt werden. Weitere Inhalte müssen in den folgenden [Interviews](https://github.com/BenPag/cranach/wiki/Interviews) spezifiziert werden.
+Die bereits vorhandenen Daten aus dem [Cranach Digital Archive](http://lucascranach.org) sollen mit weiteren Informationen angereichert werden. Der Fokus liegt dabei besonders auf dem historischen Kontext. Zudem können ähnliche Werke sowie Informationen zu Zeitgenossen bereitgestellt werden. Weitere Inhalte müssen in den folgenden [Interviews](https://github.com/BenPag/cranach/wiki/Interviews) spezifiziert werden.
 
 Abschließend wird der Bereich der Barrierefreiheit betrachtet. Texte könnten mit Text-To-Speech vorgelesen werden. Zudem könnte die Schriftgröße und allgemeine Darstellungsgröße frei wählbar sein.
