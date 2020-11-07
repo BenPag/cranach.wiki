@@ -39,7 +39,7 @@ Die Messung wurde mit [performance.now()](https://developer.mozilla.org/en-US/do
 
 Aus dem Diagramm lässt sich ableiten, dass die for-Schleife von Beginn an am längsten läuft und ist daher, auch aufgrund ihrer umfangreicheren Syntax und [dem für airbnb schlechten Stil](https://github.com/airbnb/javascript#iterators--nope) zu vernachlässigen. Die **geringste Laufzeit haben Array.filter und Array.forEach** mit übergebener Filterfunktion. Die Funktion filter() wird vorgezogen, da sie weniger Code bedeutet und explizit zum Filtern entwickelt wurde. Im Falle von problematischen Filterfunktionen (z.B. aufgrund von Asynchronität) wird Array.forEach vorgezogen.
 
-![Performancetest](https://github.com/BenPag/cranach/raw/master/docs/performancetest/vergleich.PNG)
+![Performancetest](https://github.com/BenPag/cranach/master/docs/performancetest/filter/vergleich.PNG)
 
 
 ## Material/Quellen
