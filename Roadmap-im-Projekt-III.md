@@ -1,4 +1,5 @@
-Aufgliederung in drei Teilprojekte
+* Aufgliederung erfolgt in drei Teilprojekte
+* Jeder arbeitet an jedem Teilprojekt, jedes TP hat einen Leiter/Kümmerer
 
 #### Teilprojekt 1: Continous Integration
 
