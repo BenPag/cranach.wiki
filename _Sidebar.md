@@ -1,4 +1,14 @@
-### Sprints
+### Projekt III: Evaluation
+
+### Projekt II: Entwicklung
+* [Code Conventions](https://github.com/BenPag/cranach/wiki/Code-Conventions)
+* [Benennung der graphischen Elemente](http://github.com/BenPag/cranach/wiki/Benennung-der-graphischen-Elemente)
+* [Konzept Filterung](https://github.com/BenPag/cranach/wiki/Konzept-Filterung)
+* [Konzept Suche](https://github.com/BenPag/cranach/wiki/Konzept-Suche)
+* [Projekt 2 Roadmap](https://github.com/BenPag/cranach/wiki/Projekt-2-Roadmap)
+* [Bewertung der unbearbeiteten Issues](https://github.com/BenPag/cranach/wiki/Bewertung-der-unbearbeiteten-Issues)
+
+#### Sprints
 
 * [Sprint 1 KW 24/25](https://github.com/BenPag/cranach/wiki/Sprint-1-KW-24-25)
 * [Sprint 2 KW 26/27](https://github.com/BenPag/cranach/wiki/Sprint-2-KW-26-27)
@@ -11,15 +21,7 @@
 * [Sprint 9 KW 40/41](https://github.com/BenPag/cranach/wiki/Sprint-9-KW-40-41)
 * [Sprint 10 KW 42/43](https://github.com/BenPag/cranach/wiki/Sprint-10-KW-42-43)
 
-### Entwicklung
-* [Code Conventions](https://github.com/BenPag/cranach/wiki/Code-Conventions)
-* [Benennung der graphischen Elemente](http://github.com/BenPag/cranach/wiki/Benennung-der-graphischen-Elemente)
-* [Konzept Filterung](https://github.com/BenPag/cranach/wiki/Konzept-Filterung)
-* [Konzept Suche](https://github.com/BenPag/cranach/wiki/Konzept-Suche)
-* [Projekt 2 Roadmap](https://github.com/BenPag/cranach/wiki/Projekt-2-Roadmap)
-* [Bewertung der unbearbeiteten Issues](https://github.com/BenPag/cranach/wiki/Bewertung-der-unbearbeiteten-Issues)
-
-### Konzept
+### Projekt I: Konzept
 * [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
 * [Stakeholder](https://github.com/BenPag/cranach/wiki/Stakeholder)
 * [Anforderungen](https://github.com/BenPag/cranach/wiki/Anforderungen)
