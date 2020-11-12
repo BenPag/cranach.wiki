@@ -1,7 +1,12 @@
-### Projekt III: Evaluation
-* [Roadmap](https://github.com/BenPag/cranach/wiki/Roadmap-im-Projekt-III)
+## Projekt I: Konzept
+* [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
+* [Stakeholder](https://github.com/BenPag/cranach/wiki/Stakeholder)
+* [Anforderungen](https://github.com/BenPag/cranach/wiki/Anforderungen)
+* [Struktur & Design](https://github.com/BenPag/cranach/wiki/Struktur-&-Design) 
+* [Architektur & Technologie-Stack](https://github.com/BenPag/cranach/wiki/Architektur-&-Technologie-Stack)
+* [Fazit / Ausblick](https://github.com/BenPag/cranach/wiki/Fazit)
 
-### Projekt II: Entwicklung
+## Projekt II: Entwicklung
 * [Code Conventions](https://github.com/BenPag/cranach/wiki/Code-Conventions)
 * [Benennung der graphischen Elemente](http://github.com/BenPag/cranach/wiki/Benennung-der-graphischen-Elemente)
 * [Konzept Filterung](https://github.com/BenPag/cranach/wiki/Konzept-Filterung)
@@ -9,8 +14,7 @@
 * [Projekt 2 Roadmap](https://github.com/BenPag/cranach/wiki/Projekt-2-Roadmap)
 * [Bewertung der unbearbeiteten Issues](https://github.com/BenPag/cranach/wiki/Bewertung-der-unbearbeiteten-Issues)
 
-#### Sprints
-
+### Sprints
 * [Sprint 1 KW 24/25](https://github.com/BenPag/cranach/wiki/Sprint-1-KW-24-25)
 * [Sprint 2 KW 26/27](https://github.com/BenPag/cranach/wiki/Sprint-2-KW-26-27)
 * [Sprint 3 KW 28/29](https://github.com/BenPag/cranach/wiki/Sprint-3-KW-28-29)
@@ -22,15 +26,10 @@
 * [Sprint 9 KW 40/41](https://github.com/BenPag/cranach/wiki/Sprint-9-KW-40-41)
 * [Sprint 10 KW 42/43](https://github.com/BenPag/cranach/wiki/Sprint-10-KW-42-43)
 
-### Projekt I: Konzept
-* [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
-* [Stakeholder](https://github.com/BenPag/cranach/wiki/Stakeholder)
-* [Anforderungen](https://github.com/BenPag/cranach/wiki/Anforderungen)
-* [Struktur & Design](https://github.com/BenPag/cranach/wiki/Struktur-&-Design) 
-* [Architektur & Technologie-Stack](https://github.com/BenPag/cranach/wiki/Architektur-&-Technologie-Stack)
-* [Fazit / Ausblick](https://github.com/BenPag/cranach/wiki/Fazit)
+## Projekt III: Evaluation
+* [Roadmap](https://github.com/BenPag/cranach/wiki/Roadmap-im-Projekt-III)
 
-### Anhang
+## Anhang
 * [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming)
 * [Business Design Workshop](https://github.com/BenPag/cranach/wiki/Business-Design-Workshop)
 * [Vollständige Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
