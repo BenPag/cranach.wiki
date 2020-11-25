@@ -14,7 +14,7 @@
 * Umschreiben des Nutzerfeedbacks in Stories/Issues
 * Umsetzung der Issues
 
-## Teilprojekt 2: Continous Integration
+## Teilprojekt 2: Continuous Integration
 
 ### Build-Pipeline
 * Skizzierung und Priorisierung der Pipeline
