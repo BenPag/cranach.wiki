@@ -28,7 +28,7 @@
 
 ## Projekt III: Evaluation
 * [Roadmap](https://github.com/BenPag/cranach/wiki/Roadmap-im-Projekt-III)
-* [Verbleibende Issues](https://github.com/BenPag/cranach/wiki/Verbleibende-Issues)
+* [Issues und Aufgaben](https://github.com/BenPag/cranach/wiki/Issues-und-Aufgaben)
 
 ## Anhang
 * [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming)
