@@ -39,19 +39,9 @@
 - Filterung nach Stakeholder/Zielgruppe
 - Filterung nach Religion
 
-### Aktualität
-- Aktuelle Daten
-- Hervorhebung von neu hinzugefügten Werken
-
 ### Erleichterte Bedienung
 - Responsiveness
 - Barrierefreiheit
 - Mobile Darstellung (Handy)
 - Darstellung auf dem Tablet
 - Suchmaschinenoptimierung
-
-### Glossar
-- Fachbegriffe
-- Maltechniken
-- Materialien
-- Restaurationstechniken
