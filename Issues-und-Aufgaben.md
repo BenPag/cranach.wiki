@@ -35,7 +35,7 @@
 ## Teilprojekt 3: Verbleibende Issues
 
 ### Suche und Filter
-- Suche nach Beschaffenheit
+- Filterung nach Beschaffenheit
 - Filterung nach Stakeholder/Zielgruppe
 - Filterung nach Religion
 
