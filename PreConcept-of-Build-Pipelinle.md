@@ -24,12 +24,28 @@
 * some other plugins
 
 ## GitLab CI
+* Need GitLab (self or cloud hosting)
 * Yml config files
 * good documentation
 * Testing is possible
 * Code quality tools
 * Docker integration
 * different pipelines for branch/tags/pull requests
+* free option is possible
+
+## Circle CI
+* free oprion is possible, but only cloud
+* Good documentation
+* yml config
+* GitHub integration
+* Multiply deployment options e.g, AWS, Heroku
+
+## Bamboo
+* no free option, min 10 USD
+* Bitbucket should be used
+* Plugins
+* Git support
+* yml support
 
 ## Travis CI
 * open source and free ti use
@@ -44,4 +60,6 @@
 * https://www.katalon.com/resources-center/blog/ci-cd-tools/
 * https://www.jetbrains.com/help/teamcity/teamcity-documentation.html
 * https://docs.gitlab.com/ee/ci/
+* https://circleci.com/docs/2.0/deployment-examples/#section=deployment
+* https://confluence.atlassian.com/bamboo/bamboo-documentation-289276551.html
 * https://travis-ci.org/
