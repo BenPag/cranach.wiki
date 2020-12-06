@@ -1,4 +1,4 @@
-# Posssible Tools
+# Posssible CI/CD Tools
 * Jenkins
 * TeamCity
 * GitLab CI
@@ -56,7 +56,7 @@
 * build config YML-files can saved in repository
 * GitHUb connector
 
-## Links
+### Links
 * https://www.katalon.com/resources-center/blog/ci-cd-tools/
 * https://www.jetbrains.com/help/teamcity/teamcity-documentation.html
 * https://docs.gitlab.com/ee/ci/
