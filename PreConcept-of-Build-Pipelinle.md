@@ -1,3 +1,7 @@
+# Stages
+* Live
+* Develop
+
 # Posssible CI/CD Tools
 * Jenkins
 * TeamCity
@@ -5,6 +9,11 @@
 * Circle CI
 * Bamboo
 * Travis CI
+
+# Build Tools
+* Webpack
+* ESLint
+* Jest oder Mocha for Testing
 
 ## Jenkins
 * open source and free to use
