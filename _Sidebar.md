@@ -29,7 +29,7 @@
 ## Projekt III: Evaluation
 * [Roadmap](https://github.com/BenPag/cranach/wiki/Roadmap-im-Projekt-III)
 * [Issues und Aufgaben](https://github.com/BenPag/cranach/wiki/Issues-und-Aufgaben)
-* [Alex ist lit](https://github.com/BenPag/cranach/wiki/Alex-tolle-Ideen)
+* [Konzept CI](https://github.com/BenPag/cranach/wiki/Konzept-CI)
 
 ## Anhang
 * [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming)
