@@ -1,5 +1,4 @@
 ## Stages
-* Nutzung von AWS Lambda mit API Gateway
 
 #### DEV
 * Entwicklungsstage außerhalb von Localhost
@@ -17,8 +16,8 @@
  
 ## Deployment
 * Vermeidung von Docker (Performance und Speicher)
-* Auslieferung über S3-Buckets an Lambda
-* Nutzung der AWS CLI zum Deployment (innerhalb des Node Packages)
+* Auslieferung über S3-Buckets
+* Nutzung der AWS CLI zum Deployment
 * Logging via Cloudwatch
 
 ## Build Pipeline
@@ -36,3 +35,15 @@
 * npm Skript, um aktuellen Branch als Stage auszurollen
 * Jedes feature hat eine eigene Stage zur Präsentation -> könnte Review-Branch ersetzen
 
+## CI Tool
+* Jenkins @ dev.pagelsdorf.de
+
+### Jenkins
+* open source and free to use
+* large community
+* many plugins
+* self-host option
+* Support multiply VCS
+* has a documentation
+* Jenkins BlueOcean
+* Have to use a lot of plugins
