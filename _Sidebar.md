@@ -13,6 +13,7 @@
 * [Konzept Suche](https://github.com/BenPag/cranach/wiki/Konzept-Suche)
 * [Projekt 2 Roadmap](https://github.com/BenPag/cranach/wiki/Projekt-2-Roadmap)
 * [Bewertung der unbearbeiteten Issues](https://github.com/BenPag/cranach/wiki/Bewertung-der-unbearbeiteten-Issues)
+* [UI Test Feedback](https://github.com/BenPag/cranach/wiki/UI-Test-Feedback)
 
 ### Sprints
 * [Sprint 1 KW 24/25](https://github.com/BenPag/cranach/wiki/Sprint-1-KW-24-25)
