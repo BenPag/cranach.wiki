@@ -31,6 +31,7 @@
 * [Issues und Aufgaben](https://github.com/BenPag/cranach/wiki/Issues-und-Aufgaben)
 * [Konzept CI](https://github.com/BenPag/cranach/wiki/Konzept-CI)
 * [UI Test Feedback](https://github.com/BenPag/cranach/wiki/UI-Test-Feedback)
+* [Verbleibende Features](https://github.com/BenPag/cranach/wiki/Verbleibende-Features)
 
 ## Anhang
 * [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming)
