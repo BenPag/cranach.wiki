@@ -1,0 +1,27 @@
+- Design abstimmen
+- Icon Sonne ändern
+- aktuell ausgewählte Sprache hervorheben
+- Filter Status zeigen
+- Volltextsuche Vervollständigung
+- initial alle Kategorien im Filter anwählen
+- Platzhalter für Archivalien anpassen
+- Thumbnails bei größter Zoomstufe / Best Of
+- Abstände zwischen Elementen bei Zoom kleiner machen
+- Elemente ohne Preview Bild anders darstellen
+- Farbauswahl Visualisierung anpassen
+- Suchkriterium in Tooltips hervorheben
+- Namen der Personen in Event Timeline Tooltip einbinden
+- Infos zu Personen in Legende / Begründung der Auswahl
+- Event Timeline Legende als Filter
+- Volltextsuche auf Special Event Timeline ausweiten
+- Pfeile zwischen Bildern im Slider sichtbarer machen
+- Interaktion mit Slider verdeutlichen / erklären
+- Zoom per Mausrad deaktivieren
+- Filteroptionen außerhalb der Filterleiste implementieren
+- visuelle Verbindung zu Cranach
+- Keybindings für Zoom
+- Slider Synchronisierung bei allen Filtern
+- Bug nach Autovervollständigung in Ortsfilter
+- Tooltips sind zu hoch
+- Zeichnungen umbenennen in Druckgrafiken
+- Full HD Optimierung
