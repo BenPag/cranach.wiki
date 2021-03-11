@@ -16,4 +16,4 @@ Im Folgenden werden aus den UI Tests abgeleitete Features aufgeführt, die aus z
 * bei Zeiteinschränkung durch Volltextsuche sollte ein Pan über die Zeitspanne hinaus möglich sein
 * Zeichnungen als Kategorie hinzufügen
 
-Die zu konsolidierenden Features sind als Issues im Repository angelegt und werden im Rahmen eines [Projects](https://github.com/BenPag/cranach/projects/15) bearbeitet.
+Die zu konsolidierenden Features, die sich aus Projekt 2 sowie den UI Tests ergeben haben sind als Issues im Repository angelegt und werden im Rahmen eines [Projects](https://github.com/BenPag/cranach/projects/15) bearbeitet.
