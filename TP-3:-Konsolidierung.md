@@ -1,4 +1,4 @@
-Im Folgenden werden aus den UI Tests abgeleitete Features aufgeführt, die aus zeitlichen Gründen sowie aufgrund des Aufwands nicht in die weitere Planung mit aufgenommen wurden und somit nicht als Issues aufgeführt sind.
+Im Folgenden werden Features aufgeführt, die aus zeitlichen Gründen sowie aufgrund des Aufwands nicht in die weitere Planung mit aufgenommen wurden und somit nicht als Issues aufgeführt sind.
 
 * Design mit CDA abstimmen
 * Vervollständigung in der Volltextsuche
