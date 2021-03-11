@@ -15,7 +15,7 @@
 * Schreiben von Tests
 * Integration in die Build-Pipeline
 
-## Teilprojekt 2: UI-Evaluation und Nutzertests
+## Teilprojekt 2: UI Tests
 
 ### Auswahl
 * Auswahl und Begründung einer Testingmethode
@@ -31,16 +31,9 @@
 * Umschreiben des Nutzerfeedbacks in Stories/Issues
 * Umsetzung der Issues
 
-## Teilprojekt 3: Verbleibende Issues
+## Teilprojekt 3: Konsolidierung
 
-### Suche und Filter
-- Filterung nach Beschaffenheit
-- Filterung nach Stakeholder/Zielgruppe
-- Filterung nach Religion
-
-### Erleichterte Bedienung
-- Responsiveness
-- Barrierefreiheit
-- Mobile Darstellung (Handy)
-- Darstellung auf dem Tablet
-- Suchmaschinenoptimierung
+- Sichten aller genannten Issues aus TP 2 und vorherigem Projekt
+- Kategorisierung
+- Priorisierung
+- Implementierung
