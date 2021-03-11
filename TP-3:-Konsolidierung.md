@@ -15,3 +15,5 @@ Im Folgenden werden aus den UI Tests abgeleitete Features aufgeführt, die aus z
 * Spacing zwischen Visualisierung und Event Timeline vergrößern (10px)
 * bei Zeiteinschränkung durch Volltextsuche sollte ein Pan über die Zeitspanne hinaus möglich sein
 * Zeichnungen als Kategorie hinzufügen
+
+Die zu konsolidierenden Features sind als Issues im Repository angelegt und werden im Rahmen eines [Projects](https://github.com/BenPag/cranach/projects/15) bearbeitet.
