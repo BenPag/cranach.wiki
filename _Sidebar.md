@@ -29,9 +29,9 @@
 ## Projekt III: Evaluation
 * [Roadmap](https://github.com/BenPag/cranach/wiki/Roadmap-im-Projekt-III)
 * [Issues und Aufgaben](https://github.com/BenPag/cranach/wiki/Issues-und-Aufgaben)
-* [Konzept CI](https://github.com/BenPag/cranach/wiki/Konzept-CI)
-* [UI Test Feedback](https://github.com/BenPag/cranach/wiki/UI-Test-Feedback)
-* [Verbleibende Features](https://github.com/BenPag/cranach/wiki/Verbleibende-Features)
+* [TP 1: Continuous Integration](https://github.com/BenPag/cranach/wiki/TP-1:-Continuous-Integration)
+* [TP 2: UI Evaluation](https://github.com/BenPag/cranach/wiki/TP-2:-UI-Evaluation)
+* [TP 3: Konsolidierung](https://github.com/BenPag/cranach/wiki/TP-3:-Konsolidierung)
 
 ## Anhang
 * [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming)
