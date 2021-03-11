@@ -2,7 +2,7 @@
 * Jeder arbeitet an jedem Teilprojekt, jedes TP hat einen Leiter
 * Teilprojekt 3 hat aufgrund des Umfangs zwei Leiter
 
-#### Teilprojekt 1: Continuous Integration
+## Teilprojekt 1: Continuous Integration
 
 * Leiter: Benjamin Pagelsdorf
 * Ziele:
@@ -12,7 +12,7 @@
   * DEV und PROD Staging
   * Tooling gezielt einsetzen
 
-#### Teilprojekt 2: UI Evaluation
+## Teilprojekt 2: UI Evaluation
 
 * Leiter: Anja Bertels
 * Ziele:
@@ -21,7 +21,7 @@
   * Implementation des Feedbacks
   * Mehrere Durchläufe zur stetigen UI-Verbesserung
 
-#### Teilprojekt 3: Konsolidierung
+## Teilprojekt 3: Konsolidierung
 
 * Leiter: Alexander Strutz / Dominik Deimel
 * Ziele:
