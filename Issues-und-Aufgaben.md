@@ -1,20 +1,4 @@
-## Teilprojekt 1: UI-Evaluation und Nutzertests
-
-### Auswahl
-* Auswahl und Begründung einer Testingmethode
-* Dokumentationsmöglichkeiten der UI Tests
-* Begründung der Methodenauswahl mittels ADR o.ä.
-
-### Testing
-* Auswahl und Terminfindung mit Nutzern (ggf. Heydenreich, ggf. externe)
-* Durchführung und Dokumentation der Tests
-* ggf. mehrfache Iteration dieser Tests
-
-### Umsetzung
-* Umschreiben des Nutzerfeedbacks in Stories/Issues
-* Umsetzung der Issues
-
-## Teilprojekt 2: Continuous Integration
+## Teilprojekt 1: Continuous Integration
 
 ### Build-Pipeline
 * Skizzierung und Priorisierung der Pipeline
@@ -31,6 +15,21 @@
 * Schreiben von Tests
 * Integration in die Build-Pipeline
 
+## Teilprojekt 2: UI-Evaluation und Nutzertests
+
+### Auswahl
+* Auswahl und Begründung einer Testingmethode
+* Dokumentationsmöglichkeiten der UI Tests
+* Begründung der Methodenauswahl mittels ADR o.ä.
+
+### Testing
+* Auswahl und Terminfindung mit Nutzern (ggf. Heydenreich, ggf. externe)
+* Durchführung und Dokumentation der Tests
+* ggf. mehrfache Iteration dieser Tests
+
+### Umsetzung
+* Umschreiben des Nutzerfeedbacks in Stories/Issues
+* Umsetzung der Issues
 
 ## Teilprojekt 3: Verbleibende Issues
 
