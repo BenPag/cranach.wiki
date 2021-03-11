@@ -15,7 +15,7 @@
 * Schreiben von Tests
 * Integration in die Build-Pipeline
 
-## Teilprojekt 2: UI Tests
+## Teilprojekt 2: UI Evaluation
 
 ### Auswahl
 * Auswahl und Begründung einer Testingmethode
