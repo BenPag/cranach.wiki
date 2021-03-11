@@ -31,7 +31,8 @@
 * [Roadmap](https://github.com/BenPag/cranach/wiki/Roadmap)
 * [Issues und Aufgaben](https://github.com/BenPag/cranach/wiki/Issues-und-Aufgaben)
 * [TP 1: Continuous Integration](https://github.com/BenPag/cranach/wiki/TP-1:-Continuous-Integration)
-* [TP 2: UI Evaluation](https://github.com/BenPag/cranach/wiki/TP-2:-UI-Evaluation)
+* [TP 2: UI Evaluation - Ergebnisse](https://github.com/BenPag/cranach/wiki/TP-2:-UI-Evaluation---Ergebnisse)
+* [TP 2: UI Evaluation - Issues](https://github.com/BenPag/cranach/wiki/TP-2:-UI-Evaluation---Issues)
 * [TP 3: Konsolidierung](https://github.com/BenPag/cranach/wiki/TP-3:-Konsolidierung)
 
 ## Anhang
