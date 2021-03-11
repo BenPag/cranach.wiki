@@ -27,7 +27,7 @@
 * [Sprint 10 KW 42/43](https://github.com/BenPag/cranach/wiki/Sprint-10-KW-42-43)
 
 ## Projekt III: Evaluation
-* [Roadmap](https://github.com/BenPag/cranach/wiki/Roadmap-im-Projekt-III)
+* [Roadmap](https://github.com/BenPag/cranach/wiki/Roadmap)
 * [Issues und Aufgaben](https://github.com/BenPag/cranach/wiki/Issues-und-Aufgaben)
 * [TP 1: Continuous Integration](https://github.com/BenPag/cranach/wiki/TP-1:-Continuous-Integration)
 * [TP 2: UI Evaluation](https://github.com/BenPag/cranach/wiki/TP-2:-UI-Evaluation)
