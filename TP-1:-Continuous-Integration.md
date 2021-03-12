@@ -1,16 +1,18 @@
 ## Stages
 
-#### DEV
+Dynamischer Stageansatz: Jeder PR/Branch erhält eine eigene Stage nach einem Namingpattern.
+
+#### develop / branch
 * Entwicklungsstage außerhalb von Localhost
 * Kollaboratives Arbeiten und gemeinsames Bearbeiten von Bugs
 * Team-intern
 
-#### Review
+#### pr
 * Bereitstellung von Code Reviews und PRs
 * Gleicher Stand für jeden ohne selbst klonen zu müssen
 * Team-intern
 
-#### Live
+#### master
 * Bereitstellung von Teilreleases/Releases
 * Nutzung für Präsentationen, UX-Tests und die finale Abgabe 
  
@@ -18,7 +20,7 @@
 * Vermeidung von Docker (Performance und Speicher)
 * Auslieferung über S3-Buckets
 * Nutzung der AWS CLI zum Deployment
-* Logging via Cloudwatch
+* Logging via AWS Cloudwatch
 
 ## Build Pipeline
 1. ESLint
@@ -28,12 +30,7 @@
 
 ## Github Integration
 
-#### Vorgehen bei gemergten Pull Requests
-* Build und Deployment des gemergten Code via Github Action auf Live
-
-### ggf: Feature-Stages per Command
-* npm Skript, um aktuellen Branch als Stage auszurollen
-* Jedes feature hat eine eigene Stage zur Präsentation -> könnte Review-Branch ersetzen
+Jenkins Github Plugin -> Hook auf Erstellung von PRs und Branches.
 
 ## CI Tool
 * Jenkins @ dev.pagelsdorf.de
