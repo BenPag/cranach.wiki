@@ -1,6 +1,6 @@
 ## Stages
 
-Dynamischer Stageansatz: Jeder PR/Branch erhält eine eigene Stage nach einem Namingpattern.
+Dynamischer Stageansatz: Jeder PR/Branch erhält eine eigene Stage nach einem Namingpattern. Sammlung aller aktiven Stages auf [cranach.pagelsdorf.de](https://cranach.pagelsdorf.de).
 
 #### develop / branch
 * Entwicklungsstage außerhalb von Localhost
@@ -24,6 +24,7 @@ Dynamischer Stageansatz: Jeder PR/Branch erhält eine eigene Stage nach einem Na
 
 ## Build Pipeline
 1. ESLint
+1. Testing
 1. Minify JS _(nur auf PROD)_
 1. Build als statisches HTML
 1. Packen als zip
@@ -36,11 +37,10 @@ Jenkins Github Plugin -> Hook auf Erstellung von PRs und Branches.
 * Jenkins @ dev.pagelsdorf.de
 
 ### Jenkins
-* open source and free to use
-* large community
-* many plugins
-* self-host option
-* Support multiply VCS
-* has a documentation
+* Open source
+* Große Community
+* Viele Plugins
+* Kann selbst gehostet werden
+* Unterstützt git
+* Ist gut dokumentiert
 * Jenkins BlueOcean
-* Have to use a lot of plugins
