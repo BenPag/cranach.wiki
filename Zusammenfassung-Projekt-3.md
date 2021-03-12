@@ -17,4 +17,4 @@ Im letzten Teilprojekt galt es, das gesammelte Feedback und mögliche Issues zu 
 
 ## Ergebnis
 
-Das Ergebnis der drei Teilprojekte ist die implementierte [Anwendung]().
+Das Ergebnis der drei Teilprojekte ist die implementierte [Anwendung](https://cranach.pagelsdorf.de).
