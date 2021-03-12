@@ -5,7 +5,7 @@ Für Projekt III wurden drei verschiedene unabhängige Teilprojekte umgesetzt, d
 
 ## Teilprojekt 1: Continuous Integration
 
-Im Rahmen von Teilprojekt 1 wurde eine Build-Pipeline entwickelt und implementiert, außerdem wurden verschiedene Stages zum parallelen Arbeiten außerhalb von localhost eingerichtet. Anschließend wurden Tests geschrieben. Zu jedem dieser Schritte erfolgte eine [Auswahl und Entscheidung](https://github.com/BenPag/cranach/tree/master/docs/adr) sowie die [Dokumentation der Ergebnisse](https://github.com/BenPag/cranach/wiki/TP-1:-Continuous-Integration). Schlussendlich wurde sich für drei parallele Stages zu verschiedenen Zwecken entschieden, AWS CLI wurde für das Deployment gewählt und Jenkins als CI Tool integriert.
+Im Rahmen von Teilprojekt 1 wurde eine Build-Pipeline entwickelt und implementiert, außerdem wurden verschiedene Stages zum parallelen Arbeiten außerhalb von localhost eingerichtet. Anschließend wurden Tests geschrieben. Zu jedem dieser Schritte erfolgte eine [Auswahl und Entscheidung](https://github.com/BenPag/cranach/tree/master/docs/adr) sowie die [Dokumentation der Ergebnisse](https://github.com/BenPag/cranach/wiki/TP-1:-Continuous-Integration). Schlussendlich wurde ein dynamischer Stageansatz implementiert (eine Stage pro Branch und PR), AWS CLI wurde für das Deployment gewählt und Jenkins als CI Tool integriert.
 
 ## Teilprojekt 2: UI Evaluation
 
